@@ -1,0 +1,166 @@
+/* 全站移动端导航与社课资料修复 */
+@media (max-width: 768px) {
+  .site-nav {
+    min-height: 76px;
+    padding: 16px 5vw !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+  .nav-toggle {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    padding: 10px !important;
+    margin: -10px;
+    position: fixed;
+    top: 26px;
+    right: 5vw;
+    transform: translate(10px, -50%);
+    z-index: 1002;
+    flex-shrink: 0;
+  }
+  .nav-toggle span {
+    width: 22px;
+    height: 2px;
+    margin: 0 !important;
+    flex: none;
+    transform-origin: center;
+  }
+  .nav-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .nav-toggle.open span:nth-child(2) { opacity: 0; }
+  .nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+  body:has(.nav-links.open)::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 99;
+    background: rgba(2, 6, 18, .72);
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+  }
+  .nav-links {
+    position: fixed !important;
+    inset: 0 0 0 auto !important;
+    width: min(82vw, 320px) !important;
+    max-width: none !important;
+    height: 100vh !important;
+    height: 100dvh !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 92px 28px 32px !important;
+    display: flex !important;
+    flex-direction: column;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    gap: 12px !important;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background: rgba(7, 15, 36, .985) !important;
+    border-left: 1px solid rgba(157, 184, 232, .25) !important;
+    box-shadow: -16px 0 40px rgba(0, 0, 0, .45);
+    transform: translateX(105%) !important;
+    visibility: hidden;
+    pointer-events: none;
+    opacity: 1 !important;
+    z-index: 1000;
+  }
+  .nav-links.open {
+    transform: translateX(0) !important;
+    visibility: visible;
+    pointer-events: auto;
+  }
+  .nav-links > .nav-item {
+    width: 100%;
+    flex: none;
+  }
+  .nav-links > .nav-item > a,
+  .nav-links > .nav-item > .nav-dropdown-btn {
+    display: flex;
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 0 !important;
+    text-align: left;
+    white-space: normal;
+    font-size: 15px;
+  }
+  .nav-links .dropdown-menu {
+    display: none !important;
+    position: static !important;
+    inset: auto !important;
+    transform: none !important;
+    opacity: 1 !important;
+    visibility: visible;
+    pointer-events: auto;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    margin: 0 0 8px !important;
+    padding: 4px 0 4px 16px !important;
+    overflow: visible !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-left: 1px solid rgba(157, 184, 232, .25) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+  .nav-links .nav-item.dropdown-open .dropdown-menu {
+    display: block !important;
+    transform: none !important;
+  }
+  .nav-links .dropdown-menu a {
+    display: block !important;
+    min-height: 40px;
+    padding: 10px 0 !important;
+    text-align: left !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+  }
+  .nav-lang-item { margin-top: 12px !important; }
+}
+
+/* PDF 默认不加载，展开后才请求文件；手机使用系统 PDF 阅读器。 */
+.pdf-disclosure {
+  height: auto;
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+}
+.pdf-disclosure > summary {
+  padding: 18px 20px;
+  color: #c9d9f6;
+  font-size: 14px;
+  cursor: pointer;
+  list-style-position: inside;
+}
+.pdf-disclosure[open] { height: 560px; }
+.pdf-disclosure[open] > summary {
+  height: 52px;
+  border-bottom: 1px solid rgba(157, 184, 232, .18);
+}
+.pdf-disclosure .pdf-viewer-frame { height: calc(100% - 52px); }
+.pdf-mobile-open { display: none; }
+@media (max-width: 768px) {
+  .pdf-disclosure { display: none; }
+  .pdf-mobile-open {
+    display: flex;
+    min-height: 92px;
+    padding: 18px 20px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 1px solid rgba(157, 184, 232, .18);
+    border-radius: 6px;
+    background: rgba(4, 10, 26, .85);
+    color: #e8eefb;
+    text-decoration: none;
+    text-align: center;
+    font-size: 14px;
+  }
+}

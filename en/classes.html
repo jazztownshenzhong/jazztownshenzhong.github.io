@@ -495,15 +495,11 @@
   }
 
 </style>
+<link rel="stylesheet" href="../site-fixes.css">
 </head>
 <body>
     <nav class="site-nav">
     <a href="index.html" class="nav-brand">JAZZTOWN</a>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
     <ul class="nav-links" id="navLinks">
       <li class="nav-item has-dropdown">
         <button class="nav-dropdown-btn" aria-expanded="false">
@@ -535,6 +531,11 @@
       </li>
     </ul>
   </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
 
     <main class="page-container">
     <div class="page-tag">Club Sessions</div>
@@ -557,9 +558,11 @@
               </a>
             </div>
           </div>
-          <div class="pdf-viewer-container">
-            <iframe src="../docs/jazz-origins.pdf#toolbar=1&navpanes=0" class="pdf-viewer-frame" title="Lesson 1 - Origins of Jazz Slides" loading="lazy"></iframe>
-          </div>
+          <details class="pdf-viewer-container pdf-disclosure">
+            <summary>Load online PDF preview</summary>
+            <iframe data-src="../docs/jazz-origins.pdf#toolbar=1&navpanes=0" class="pdf-viewer-frame" title="Lesson 1 - Origins of Jazz Slides" loading="lazy"></iframe>
+          </details>
+          <a href="../docs/jazz-origins.pdf" target="_blank" rel="noopener" class="pdf-mobile-open">Open PDF in a new tab</a>
         </article>
 
         <!-- Topic: Gospel Music -->
@@ -573,9 +576,11 @@
               </a>
             </div>
           </div>
-          <div class="pdf-viewer-container">
-            <iframe src="../docs/gospel-music.pdf#toolbar=1&navpanes=0" class="pdf-viewer-frame" title="Gospel Music Special Slides" loading="lazy"></iframe>
-          </div>
+          <details class="pdf-viewer-container pdf-disclosure">
+            <summary>Load online PDF preview</summary>
+            <iframe data-src="../docs/gospel-music.pdf#toolbar=1&navpanes=0" class="pdf-viewer-frame" title="Gospel Music Special Slides" loading="lazy"></iframe>
+          </details>
+          <a href="../docs/gospel-music.pdf" target="_blank" rel="noopener" class="pdf-mobile-open">Open PDF in a new tab</a>
         </article>
 
         <!-- WWII Jazz 1939 -->
@@ -589,9 +594,11 @@
               </a>
             </div>
           </div>
-          <div class="pdf-viewer-container">
-            <iframe src="../docs/jazz-in-1939.pdf#toolbar=1&navpanes=0" class="pdf-viewer-frame" title="Jazz in WWII · 1939 Slides" loading="lazy"></iframe>
-          </div>
+          <details class="pdf-viewer-container pdf-disclosure">
+            <summary>Load online PDF preview</summary>
+            <iframe data-src="../docs/jazz-in-1939.pdf#toolbar=1&navpanes=0" class="pdf-viewer-frame" title="Jazz in WWII · 1939 Slides" loading="lazy"></iframe>
+          </details>
+          <a href="../docs/jazz-in-1939.pdf" target="_blank" rel="noopener" class="pdf-mobile-open">Open PDF in a new tab</a>
         </article>
 
         <!-- WWII Jazz Jim Crow -->
@@ -609,9 +616,11 @@
               </a>
             </div>
           </div>
-          <div class="pdf-viewer-container">
-            <iframe src="../docs/jim-crow/lesson.pdf#toolbar=1&navpanes=0" class="pdf-viewer-frame" title="Dismantling Segregation Lesson Slides" loading="lazy"></iframe>
-          </div>
+          <details class="pdf-viewer-container pdf-disclosure">
+            <summary>Load online PDF preview</summary>
+            <iframe data-src="../docs/jim-crow/lesson.pdf#toolbar=1&navpanes=0" class="pdf-viewer-frame" title="Dismantling Segregation Lesson Slides" loading="lazy"></iframe>
+          </details>
+          <a href="../docs/jim-crow/lesson.pdf" target="_blank" rel="noopener" class="pdf-mobile-open">Open PDF in a new tab</a>
           <details class="lesson-plan">
             <summary>View Lesson Plan Manuscripts (5 pages, click to expand)</summary>
             <div class="lesson-plan-grid">
@@ -635,9 +644,11 @@
               </a>
             </div>
           </div>
-          <div class="pdf-viewer-container">
-            <iframe src="../docs/christmas-jazz.pdf#toolbar=1&navpanes=0" class="pdf-viewer-frame" title="Christmas Jazz Special Slides" loading="lazy"></iframe>
-          </div>
+          <details class="pdf-viewer-container pdf-disclosure">
+            <summary>Load online PDF preview</summary>
+            <iframe data-src="../docs/christmas-jazz.pdf#toolbar=1&navpanes=0" class="pdf-viewer-frame" title="Christmas Jazz Special Slides" loading="lazy"></iframe>
+          </details>
+          <a href="../docs/christmas-jazz.pdf" target="_blank" rel="noopener" class="pdf-mobile-open">Open PDF in a new tab</a>
         </article>
       </section>
 
@@ -682,5 +693,6 @@
       }
     });
   </script>
+<script src="../site-fixes.js"></script>
 </body>
 </html>

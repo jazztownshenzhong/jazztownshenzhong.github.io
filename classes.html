@@ -495,15 +495,11 @@
   }
 
 </style>
+<link rel="stylesheet" href="site-fixes.css">
 </head>
 <body>
   <nav class="site-nav">
     <a href="index.html" class="nav-brand">JAZZTOWN</a>
-    <button class="nav-toggle" id="navToggle" aria-label="切换菜单">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
     <ul class="nav-links" id="navLinks">
       <li class="nav-item has-dropdown">
         <button class="nav-dropdown-btn" aria-expanded="false"><span>社团愿景与介绍</span> <span class="dropdown-arrow"></span>
@@ -533,6 +529,11 @@
       </li>
     </ul>
   </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="切换菜单">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
 
   <main class="page-container">
     <div class="page-tag">Club Sessions</div>
@@ -557,9 +558,11 @@
           </div>
 
           <!-- PDF 在线浏览窗口 -->
-          <div class="pdf-viewer-container">
-            <iframe src="docs/jazz-origins.pdf#toolbar=1&navpanes=0" class="pdf-viewer-frame" title="第一课 - 爵士乐的起源 PPT 讲义" loading="lazy"></iframe>
-          </div>
+          <details class="pdf-viewer-container pdf-disclosure">
+            <summary>点击加载在线 PDF 预览</summary>
+            <iframe data-src="docs/jazz-origins.pdf#toolbar=1&navpanes=0" class="pdf-viewer-frame" title="第一课 - 爵士乐的起源 PPT 讲义" loading="lazy"></iframe>
+          </details>
+          <a href="docs/jazz-origins.pdf" target="_blank" rel="noopener" class="pdf-mobile-open">在新页面打开 PDF（使用手机系统阅读器）</a>
 
         </article>
 
@@ -574,9 +577,11 @@
               </a>
             </div>
           </div>
-          <div class="pdf-viewer-container">
-            <iframe src="docs/gospel-music.pdf#toolbar=1&navpanes=0" class="pdf-viewer-frame" title="福音音乐专题讲义" loading="lazy"></iframe>
-          </div>
+          <details class="pdf-viewer-container pdf-disclosure">
+            <summary>点击加载在线 PDF 预览</summary>
+            <iframe data-src="docs/gospel-music.pdf#toolbar=1&navpanes=0" class="pdf-viewer-frame" title="福音音乐专题讲义" loading="lazy"></iframe>
+          </details>
+          <a href="docs/gospel-music.pdf" target="_blank" rel="noopener" class="pdf-mobile-open">在新页面打开 PDF（使用手机系统阅读器）</a>
         </article>
 
         <!-- 二战爵士乐系列：第一讲 -->
@@ -590,9 +595,11 @@
               </a>
             </div>
           </div>
-          <div class="pdf-viewer-container">
-            <iframe src="docs/jazz-in-1939.pdf#toolbar=1&navpanes=0" class="pdf-viewer-frame" title="二战中的爵士乐 · 一九三九年讲义" loading="lazy"></iframe>
-          </div>
+          <details class="pdf-viewer-container pdf-disclosure">
+            <summary>点击加载在线 PDF 预览</summary>
+            <iframe data-src="docs/jazz-in-1939.pdf#toolbar=1&navpanes=0" class="pdf-viewer-frame" title="二战中的爵士乐 · 一九三九年讲义" loading="lazy"></iframe>
+          </details>
+          <a href="docs/jazz-in-1939.pdf" target="_blank" rel="noopener" class="pdf-mobile-open">在新页面打开 PDF（使用手机系统阅读器）</a>
         </article>
 
         <!-- 二战爵士乐系列：灭掉种族隔离 -->
@@ -610,9 +617,11 @@
               </a>
             </div>
           </div>
-          <div class="pdf-viewer-container">
-            <iframe src="docs/jim-crow/lesson.pdf#toolbar=1&navpanes=0" class="pdf-viewer-frame" title="灭掉种族隔离社课讲义" loading="lazy"></iframe>
-          </div>
+          <details class="pdf-viewer-container pdf-disclosure">
+            <summary>点击加载在线 PDF 预览</summary>
+            <iframe data-src="docs/jim-crow/lesson.pdf#toolbar=1&navpanes=0" class="pdf-viewer-frame" title="灭掉种族隔离社课讲义" loading="lazy"></iframe>
+          </details>
+          <a href="docs/jim-crow/lesson.pdf" target="_blank" rel="noopener" class="pdf-mobile-open">在新页面打开 PDF（使用手机系统阅读器）</a>
           <details class="lesson-plan">
             <summary>查看教案图片（共 5 张，点击展开）</summary>
             <div class="lesson-plan-grid">
@@ -636,9 +645,11 @@
               </a>
             </div>
           </div>
-          <div class="pdf-viewer-container">
-            <iframe src="docs/christmas-jazz.pdf#toolbar=1&navpanes=0" class="pdf-viewer-frame" title="圣诞爵士专题讲义" loading="lazy"></iframe>
-          </div>
+          <details class="pdf-viewer-container pdf-disclosure">
+            <summary>点击加载在线 PDF 预览</summary>
+            <iframe data-src="docs/christmas-jazz.pdf#toolbar=1&navpanes=0" class="pdf-viewer-frame" title="圣诞爵士专题讲义" loading="lazy"></iframe>
+          </details>
+          <a href="docs/christmas-jazz.pdf" target="_blank" rel="noopener" class="pdf-mobile-open">在新页面打开 PDF（使用手机系统阅读器）</a>
         </article>
       </section>
 
@@ -683,5 +694,6 @@
       }
     });
   </script>
+<script src="site-fixes.js"></script>
 </body>
 </html>
