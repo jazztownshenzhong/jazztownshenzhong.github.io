@@ -8,6 +8,12 @@
 <meta http-equiv="Expires" content="0">
 <title>Jazz Music Shares & Artist Profiles - Shenzhen Middle School JazzTown Jazz Club</title>
 <meta name="description" content="Jazz Music Shares & Artist Profiles - Shenzhen Middle School JazzTown Jazz Club">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jazz Music Shares & Artist Profiles - Shenzhen Middle School JazzTown Jazz Club">
+<meta property="og:description" content="Jazz Music Shares & Artist Profiles - Shenzhen Middle School JazzTown Jazz Club">
+<meta property="og:image" content="https://jazztownsms.de5.net/background.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { min-height: 100%; }
@@ -610,6 +616,88 @@
     }
   }
 
+
+  /* 统一页脚与返回顶部按钮 */
+  .site-footer {
+    position: relative;
+    z-index: 2;
+    margin-top: 64px;
+    padding: 36px 6vw 44px;
+    background: linear-gradient(180deg, rgba(7, 15, 36, 0.55) 0%, rgba(4, 10, 26, 0.92) 100%);
+    border-top: 1px solid rgba(157, 184, 232, 0.16);
+    text-align: center;
+    color: #8ea5ce;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+  .site-footer-brand {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    color: #e8eefb;
+    margin-bottom: 6px;
+  }
+  .site-footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+    margin: 12px 0 10px;
+  }
+  .site-footer-links a {
+    color: #9db8e8;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .site-footer-links a:hover {
+    color: #ffcc66;
+  }
+  .site-footer-copy {
+    font-size: 12px;
+    color: #6f86b2;
+  }
+  .back-to-top {
+    position: fixed;
+    right: 26px;
+    bottom: 28px;
+    z-index: 95;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: rgba(13, 27, 61, 0.88);
+    border: 1px solid rgba(157, 184, 232, 0.35);
+    color: #e8eefb;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(12px);
+    transition: opacity 0.25s ease, transform 0.25s ease, border-color 0.2s, color 0.2s;
+  }
+  .back-to-top.visible {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+  .back-to-top:hover {
+    border-color: #ffcc66;
+    color: #ffcc66;
+    transform: translateY(-2px);
+  }
+  @media (max-width: 768px) {
+    .back-to-top {
+      right: 16px;
+      bottom: 20px;
+      width: 40px;
+      height: 40px;
+    }
+  }
+
 </style>
 <link rel="stylesheet" href="../site-fixes.css">
 </head>
@@ -971,7 +1059,7 @@
               <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
               Listen to Full Album on YouTube
             </a>
-              <a href="https://zh.wikipedia.org/wiki/A_Love_Supreme" target="_blank" rel="noopener noreferrer" class="btn-action btn-wiki">
+              <a href="https://en.wikipedia.org/wiki/A_Love_Supreme" target="_blank" rel="noopener noreferrer" class="btn-action btn-wiki">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12.09 13.124l2.621-6.666h2.152l-3.67 8.761c-.347.828-.75 1.408-1.208 1.741-.458.333-1.037.5-1.737.5-.473 0-.913-.075-1.32-.224v-1.63c.324.116.637.174.938.174.407 0 .736-.11.988-.328.252-.218.497-.61.736-1.176l-3.69-7.818h2.17l2.02 6.666zm-7.666-6.666h2.152l2.62 6.666 2.02-6.666h2.17l-3.69 7.818c.24.566.485.958.736 1.176.252.218.581.328.988.328.301 0 .614-.058.938-.174v1.63c-.407.149-.847.224-1.32.224-.7 0-1.28-.167-1.737-.5-.458-.333-.861-.913-1.208-1.741l-3.67-8.761zm-2.02 0h1.847l3.228 8.448-1.282 3.125-3.793-11.573zm17.192 0h1.847l-3.793 11.573-1.282-3.125 3.228-8.448z"/></svg>
                 Wikipedia Profile
               </a>
@@ -1342,6 +1430,23 @@
     </div>
   </main>
 
+  <footer class="site-footer">
+    <div class="site-footer-brand">SHENZHEN MIDDLE SCHOOL · JAZZTOWN JAZZ CLUB</div>
+    <div>Finding freedom and soulful resonance between syncopation and improvisation.</div>
+    <div class="site-footer-links">
+      <a href="vision.html">Club Vision</a>
+      <a href="intro.html">About Us</a>
+      <a href="classes.html">Club Classes</a>
+      <a href="shares.html">Music Shares</a>
+      <a href="genres.html">Genres &amp; Culture</a>
+      <a href="theory.html">Theory Lab</a>
+      <a href="mailto:garfieldtang1@gmail.com">Contact Us</a>
+    </div>
+    <div class="site-footer-copy">© 2026 Shenzhen Middle School JazzTown Jazz Club</div>
+  </footer>
+
+  <button class="back-to-top" id="backToTopBtn" aria-label="Back to top" title="Back to top">↑</button>
+
   <script>
     const navToggle = document.getElementById('navToggle');
     const navLinks = document.getElementById('navLinks');
@@ -1379,6 +1484,18 @@
         });
       }
     });
+  
+  (function initBackToTop() {
+    const btn = document.getElementById('backToTopBtn');
+    if (!btn) return;
+    window.addEventListener('scroll', () => {
+      btn.classList.toggle('visible', window.scrollY > 360);
+    }, { passive: true });
+    btn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  })();
+
   </script>
 <script src="../site-fixes.js"></script>
 </body>

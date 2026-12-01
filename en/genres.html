@@ -8,6 +8,12 @@
 <meta http-equiv="Expires" content="0">
 <title>Jazz Genres, Theory & Culture - Shenzhen Middle School JazzTown Jazz Club</title>
 <meta name="description" content="A comprehensive guide across a century of jazz: mainstream genres, crossovers, interactive music theory, jargon lore, and standard repertoire.">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jazz Genres, Theory & Culture - Shenzhen Middle School JazzTown Jazz Club">
+<meta property="og:description" content="A comprehensive guide across a century of jazz: mainstream genres, crossovers, interactive music theory, jargon lore, and standard repertoire.">
+<meta property="og:image" content="https://jazztownsms.de5.net/background.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { min-height: 100%; scroll-behavior: smooth; }
@@ -684,121 +690,7 @@
     }
   }
 
-  /* ========================================== */
-  /* 专栏五：互动爵士乐理速查卡样式 */
-  /* ========================================== */
-  .theory-hero-card {
-    background: linear-gradient(135deg, rgba(13, 27, 61, .88) 0%, rgba(22, 40, 80, .75) 50%, rgba(7, 15, 36, .95) 100%);
-    border: 1px solid rgba(157, 184, 232, .28);
-    border-radius: 12px;
-    padding: 28px 32px;
-    margin-bottom: 28px;
-    box-shadow: 0 12px 36px rgba(0, 0, 0, .45);
-    position: relative;
-    overflow: hidden;
-  }
-  .theory-hero-card::after {
-    content: "ii - V - I";
-    position: absolute;
-    right: 20px;
-    bottom: -15px;
-    font-size: 72px;
-    font-weight: 900;
-    font-family: "Georgia", serif;
-    color: rgba(157, 184, 232, .05);
-    pointer-events: none;
-    letter-spacing: .08em;
-  }
-  .theory-hero-badge {
-    display: inline-block;
-    padding: 4px 12px;
-    background: rgba(255, 204, 102, .15);
-    border: 1px solid rgba(255, 204, 102, .4);
-    color: #ffcc66;
-    border-radius: 20px;
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: .12em;
-    margin-bottom: 12px;
-    text-transform: uppercase;
-  }
-  .theory-hero-title {
-    font-size: clamp(20px, 2.5vw, 26px);
-    font-weight: 600;
-    color: #ffffff;
-    margin-bottom: 10px;
-    letter-spacing: .03em;
-  }
-  .theory-hero-desc {
-    font-size: 14px;
-    line-height: 1.8;
-    color: #b8cde8;
-    max-width: 900px;
-  }
 
-  /* 选项卡导航 */
-  .theory-tab-nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-bottom: 24px;
-    border-bottom: 1px solid rgba(157, 184, 232, .18);
-    padding-bottom: 12px;
-  }
-  .theory-tab-btn {
-    background: rgba(13, 27, 61, .6);
-    border: 1px solid rgba(157, 184, 232, .2);
-    color: #c0d3f2;
-    padding: 10px 18px;
-    border-radius: 8px;
-    font-size: 13.5px;
-    font-weight: 500;
-    cursor: pointer;
-    transition: all .22s ease;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    font-family: inherit;
-  }
-  .theory-tab-btn:hover {
-    background: rgba(157, 184, 232, .15);
-    color: #ffffff;
-    border-color: rgba(157, 184, 232, .4);
-    transform: translateY(-1px);
-  }
-  .theory-tab-btn.active {
-    background: linear-gradient(135deg, rgba(157, 184, 232, .25) 0%, rgba(90, 130, 200, .3) 100%);
-    color: #ffffff;
-    border-color: #9db8e8;
-    box-shadow: 0 4px 16px rgba(157, 184, 232, .2);
-  }
-  .theory-tab-panel {
-    display: none;
-    animation: fadeIn .25s ease-out;
-  }
-  .theory-tab-panel.active {
-    display: block;
-  }
-
-  /* 控制面板与选择器 */
-  .theory-panel-box {
-    background: rgba(13, 27, 61, .65);
-    border: 1px solid rgba(157, 184, 232, .2);
-    border-radius: 12px;
-    padding: 24px;
-    backdrop-filter: blur(8px);
-    margin-bottom: 24px;
-  }
-  .control-group-row {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px;
-    margin-bottom: 20px;
-    padding-bottom: 16px;
-    border-bottom: 1px solid rgba(157, 184, 232, .12);
-  }
   .control-label {
     font-size: 13.5px;
     font-weight: 600;
@@ -807,533 +699,6 @@
     align-items: center;
     gap: 6px;
   }
-  .mode-pill-group {
-    display: inline-flex;
-    background: rgba(7, 15, 36, .7);
-    padding: 3px;
-    border-radius: 6px;
-    border: 1px solid rgba(157, 184, 232, .15);
-  }
-  .mode-pill-btn {
-    background: none;
-    border: none;
-    color: #a8bfdf;
-    padding: 6px 14px;
-    border-radius: 4px;
-    font-size: 12.5px;
-    cursor: pointer;
-    transition: all .2s;
-    font-family: inherit;
-  }
-  .mode-pill-btn.active {
-    background: #9db8e8;
-    color: #070f24;
-    font-weight: 600;
-  }
-  .key-selector-grid {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-bottom: 22px;
-  }
-  .key-btn {
-    background: rgba(7, 15, 36, .6);
-    border: 1px solid rgba(157, 184, 232, .18);
-    color: #d1e2fc;
-    min-width: 44px;
-    height: 36px;
-    padding: 0 10px;
-    border-radius: 6px;
-    font-size: 13px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: all .18s ease;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    font-family: inherit;
-  }
-  .key-btn:hover {
-    border-color: #9db8e8;
-    background: rgba(157, 184, 232, .15);
-    color: #ffffff;
-  }
-  .key-btn.active {
-    background: #ffcc66;
-    color: #070f24;
-    border-color: #ffcc66;
-    box-shadow: 0 0 14px rgba(255, 204, 102, .35);
-  }
-
-  /* 和弦卡片流程 (ii-V-I) */
-  .chord-flow-wrap {
-    display: grid;
-    grid-template-columns: 1fr auto 1fr auto 1fr;
-    align-items: stretch;
-    gap: 12px;
-    margin-bottom: 22px;
-  }
-  .chord-flow-arrow {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #9db8e8;
-    font-size: 22px;
-    font-weight: 300;
-    opacity: .6;
-    padding: 0 4px;
-  }
-  .theory-chord-card {
-    background: linear-gradient(180deg, rgba(16, 32, 70, .85) 0%, rgba(8, 18, 42, .92) 100%);
-    border: 1px solid rgba(157, 184, 232, .22);
-    border-radius: 10px;
-    padding: 20px 18px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    transition: all .25s ease;
-    position: relative;
-    cursor: pointer;
-  }
-  .theory-chord-card:hover {
-    border-color: #9db8e8;
-    transform: translateY(-2px);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, .35);
-  }
-  .theory-chord-card.playing {
-    border-color: #ffcc66;
-    box-shadow: 0 0 20px rgba(255, 204, 102, .4);
-  }
-  .chord-card-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 12px;
-  }
-  .chord-role-tag {
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: .08em;
-    padding: 2px 8px;
-    border-radius: 4px;
-    text-transform: uppercase;
-  }
-  .chord-role-ii {
-    background: rgba(90, 160, 255, .15);
-    color: #7ab3ff;
-    border: 1px solid rgba(90, 160, 255, .3);
-  }
-  .chord-role-v {
-    background: rgba(255, 120, 120, .15);
-    color: #ff8585;
-    border: 1px solid rgba(255, 120, 120, .3);
-  }
-  .chord-role-i {
-    background: rgba(100, 220, 140, .15);
-    color: #70e698;
-    border: 1px solid rgba(100, 220, 140, .3);
-  }
-  .chord-play-cue {
-    font-size: 11px;
-    color: #8da4cf;
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-  }
-  .chord-main-name {
-    font-size: 28px;
-    font-weight: 700;
-    color: #ffffff;
-    font-family: "Georgia", serif;
-    letter-spacing: .02em;
-    margin-bottom: 4px;
-  }
-  .chord-sub-func {
-    font-size: 12px;
-    color: #8ea5ce;
-    margin-bottom: 14px;
-  }
-  .chord-detail-row {
-    background: rgba(7, 15, 36, .55);
-    border: 1px solid rgba(157, 184, 232, .1);
-    border-radius: 6px;
-    padding: 8px 10px;
-    margin-bottom: 8px;
-  }
-  .chord-detail-label {
-    font-size: 11px;
-    color: #7b95c2;
-    margin-bottom: 3px;
-    display: flex;
-    justify-content: space-between;
-  }
-  .chord-detail-val {
-    font-size: 12.5px;
-    font-weight: 500;
-    color: #e2edff;
-    letter-spacing: .03em;
-  }
-  .voicing-box {
-    margin-top: 10px;
-    padding-top: 10px;
-    border-top: 1px dashed rgba(157, 184, 232, .18);
-  }
-  .voicing-title {
-    font-size: 11px;
-    color: #ffcc66;
-    font-weight: 600;
-    margin-bottom: 6px;
-    display: flex;
-    align-items: center;
-    gap: 4px;
-  }
-  .voicing-item {
-    font-size: 11.5px;
-    color: #c9dbf8;
-    line-height: 1.5;
-    margin-bottom: 4px;
-  }
-  .voicing-item strong {
-    color: #ffffff;
-  }
-
-  /* 走向操作栏与解析 */
-  .theory-action-bar {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 14px;
-    margin-top: 16px;
-    padding-top: 16px;
-    border-top: 1px solid rgba(157, 184, 232, .14);
-  }
-  .play-prog-btn {
-    background: linear-gradient(135deg, #2b5cb0 0%, #1e4588 100%);
-    border: 1px solid #709be0;
-    color: #ffffff;
-    font-size: 13.5px;
-    font-weight: 600;
-    padding: 10px 22px;
-    border-radius: 6px;
-    cursor: pointer;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    transition: all .2s ease;
-    font-family: inherit;
-  }
-  .play-prog-btn:hover {
-    background: linear-gradient(135deg, #376ed0 0%, #2654a4 100%);
-    box-shadow: 0 4px 16px rgba(43, 92, 176, .45);
-    transform: translateY(-1px);
-  }
-  .play-prog-btn:active {
-    transform: translateY(0);
-  }
-  .theory-hint-text {
-    font-size: 12.5px;
-    color: #8ea5ce;
-  }
-  .theory-insight-card {
-    background: rgba(157, 184, 232, .06);
-    border: 1px solid rgba(157, 184, 232, .18);
-    border-left: 3px solid #ffcc66;
-    border-radius: 0 8px 8px 0;
-    padding: 14px 18px;
-    margin-top: 18px;
-    font-size: 13px;
-    line-height: 1.7;
-    color: #c3d7f5;
-  }
-  .theory-insight-card strong {
-    color: #ffcc66;
-  }
-
-  /* TAB 2: 三全音替代对比 */
-  .tritone-compare-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-    margin-bottom: 24px;
-  }
-  .tritone-card {
-    background: rgba(11, 23, 52, .75);
-    border: 1px solid rgba(157, 184, 232, .2);
-    border-radius: 10px;
-    padding: 22px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-  }
-  .tritone-card-header {
-    margin-bottom: 14px;
-  }
-  .tritone-badge {
-    display: inline-block;
-    padding: 3px 10px;
-    border-radius: 4px;
-    font-size: 11.5px;
-    font-weight: 600;
-    margin-bottom: 8px;
-  }
-  .tritone-badge-std {
-    background: rgba(157, 184, 232, .15);
-    color: #aecdff;
-    border: 1px solid rgba(157, 184, 232, .25);
-  }
-  .tritone-badge-sub {
-    background: rgba(255, 204, 102, .15);
-    color: #ffcc66;
-    border: 1px solid rgba(255, 204, 102, .3);
-  }
-  .tritone-prog-display {
-    font-size: 22px;
-    font-weight: 700;
-    color: #ffffff;
-    font-family: "Georgia", serif;
-    letter-spacing: .05em;
-    margin-bottom: 14px;
-    padding: 12px;
-    background: rgba(7, 15, 36, .7);
-    border-radius: 6px;
-    text-align: center;
-    border: 1px solid rgba(157, 184, 232, .12);
-  }
-  .tritone-prog-display .highlight {
-    color: #ff8585;
-  }
-  .tritone-prog-display .highlight-sub {
-    color: #ffcc66;
-  }
-  .tritone-feature-list {
-    font-size: 13px;
-    line-height: 1.8;
-    color: #b5cbf0;
-    margin-bottom: 16px;
-  }
-  .tritone-feature-list li {
-    margin-bottom: 6px;
-    list-style: none;
-    position: relative;
-    padding-left: 18px;
-  }
-  .tritone-feature-list li::before {
-    content: "•";
-    position: absolute;
-    left: 4px;
-    color: #9db8e8;
-  }
-  .tritone-feature-list li strong {
-    color: #ffffff;
-  }
-
-  /* TAB 3: 核心调式 */
-  .mode-selector-wrap {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-bottom: 20px;
-  }
-  .mode-select-btn {
-    background: rgba(7, 15, 36, .65);
-    border: 1px solid rgba(157, 184, 232, .2);
-    color: #cadcf8;
-    padding: 8px 16px;
-    border-radius: 6px;
-    font-size: 13px;
-    cursor: pointer;
-    transition: all .2s;
-    font-family: inherit;
-  }
-  .mode-select-btn:hover {
-    background: rgba(157, 184, 232, .15);
-    color: #ffffff;
-  }
-  .mode-select-btn.active {
-    background: #9db8e8;
-    color: #070f24;
-    font-weight: 700;
-    border-color: #9db8e8;
-  }
-  .scale-strip-card {
-    background: rgba(8, 18, 42, .85);
-    border: 1px solid rgba(157, 184, 232, .2);
-    border-radius: 10px;
-    padding: 22px;
-    margin-bottom: 20px;
-  }
-  .scale-header {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 18px;
-  }
-  .scale-name {
-    font-size: 20px;
-    font-weight: 700;
-    color: #ffffff;
-  }
-  .scale-formula-badge {
-    font-size: 12px;
-    padding: 4px 10px;
-    background: rgba(157, 184, 232, .12);
-    color: #9db8e8;
-    border-radius: 4px;
-    letter-spacing: .05em;
-  }
-  .scale-degrees-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-bottom: 18px;
-  }
-  .scale-note-node {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    min-width: 52px;
-    height: 60px;
-    background: rgba(16, 32, 68, .8);
-    border: 1px solid rgba(157, 184, 232, .25);
-    border-radius: 8px;
-    padding: 4px;
-    transition: all .2s;
-  }
-  .scale-note-node.playing {
-    border-color: #ffcc66;
-    transform: scale(1.08);
-    box-shadow: 0 0 16px rgba(255, 204, 102, .45);
-  }
-  .scale-note-node.color-node {
-    border-color: #ffcc66;
-    background: rgba(255, 204, 102, .12);
-  }
-  .scale-node-degree {
-    font-size: 11px;
-    color: #8da4cf;
-    margin-bottom: 2px;
-  }
-  .scale-note-node.color-node .scale-node-degree {
-    color: #ffcc66;
-    font-weight: 700;
-  }
-  .scale-node-name {
-    font-size: 15px;
-    font-weight: 700;
-    color: #ffffff;
-  }
-  .scale-usage-desc {
-    font-size: 13px;
-    line-height: 1.7;
-    color: #c4d7f5;
-  }
-  .scale-usage-desc strong {
-    color: #ffcc66;
-  }
-
-  /* TAB 4: 和弦构成矩阵 */
-  .chord-formula-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: 16px;
-  }
-  .formula-card {
-    background: rgba(11, 23, 52, .75);
-    border: 1px solid rgba(157, 184, 232, .2);
-    border-radius: 8px;
-    padding: 16px;
-    transition: all .2s;
-    cursor: pointer;
-  }
-  .formula-card:hover {
-    border-color: #9db8e8;
-    transform: translateY(-2px);
-    background: rgba(16, 32, 70, .85);
-  }
-  .formula-card.playing {
-    border-color: #ffcc66;
-    box-shadow: 0 0 16px rgba(255, 204, 102, .35);
-  }
-  .formula-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 8px;
-  }
-  .formula-title {
-    font-size: 18px;
-    font-weight: 700;
-    color: #ffffff;
-    font-family: "Georgia", serif;
-  }
-  .formula-zh-name {
-    font-size: 11.5px;
-    color: #8ea5ce;
-  }
-  .formula-row {
-    font-size: 12.5px;
-    color: #cadbf5;
-    margin-bottom: 6px;
-    line-height: 1.5;
-  }
-  .formula-row strong {
-    color: #9db8e8;
-  }
-  .formula-row .avoid-tag {
-    color: #ff7878;
-  }
-  .formula-row .tension-tag {
-    color: #70e698;
-  }
-
-  /* 响应式适配 */
-  @media (max-width: 768px) {
-    .theory-hero-card {
-      padding: 20px 18px;
-    }
-    .theory-tab-nav {
-      gap: 6px;
-    }
-    .theory-tab-btn {
-      flex: 1 1 calc(50% - 6px);
-      padding: 8px 10px;
-      font-size: 12px;
-      justify-content: center;
-    }
-    .control-group-row {
-      flex-direction: column;
-      align-items: flex-start;
-    }
-    .chord-flow-wrap {
-      grid-template-columns: 1fr;
-      gap: 10px;
-    }
-    .chord-flow-arrow {
-      transform: rotate(90deg);
-      height: 24px;
-    }
-    .tritone-compare-grid {
-      grid-template-columns: 1fr;
-    }
-    .scale-degrees-row {
-      gap: 6px;
-    }
-    .scale-note-node {
-      min-width: 38px;
-      height: 52px;
-    }
-    .scale-node-name {
-      font-size: 13px;
-    }
-    .chord-formula-grid {
-      grid-template-columns: 1fr;
-    }
-  }
-
 
   /* ========================================== */
   /* 专栏六：爵士黑话、大师轶事与标准曲速查指南 */
@@ -1845,6 +1210,88 @@
     }
   }
 
+
+  /* 统一页脚与返回顶部按钮 */
+  .site-footer {
+    position: relative;
+    z-index: 2;
+    margin-top: 64px;
+    padding: 36px 6vw 44px;
+    background: linear-gradient(180deg, rgba(7, 15, 36, 0.55) 0%, rgba(4, 10, 26, 0.92) 100%);
+    border-top: 1px solid rgba(157, 184, 232, 0.16);
+    text-align: center;
+    color: #8ea5ce;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+  .site-footer-brand {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    color: #e8eefb;
+    margin-bottom: 6px;
+  }
+  .site-footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+    margin: 12px 0 10px;
+  }
+  .site-footer-links a {
+    color: #9db8e8;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .site-footer-links a:hover {
+    color: #ffcc66;
+  }
+  .site-footer-copy {
+    font-size: 12px;
+    color: #6f86b2;
+  }
+  .back-to-top {
+    position: fixed;
+    right: 26px;
+    bottom: 28px;
+    z-index: 95;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: rgba(13, 27, 61, 0.88);
+    border: 1px solid rgba(157, 184, 232, 0.35);
+    color: #e8eefb;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(12px);
+    transition: opacity 0.25s ease, transform 0.25s ease, border-color 0.2s, color 0.2s;
+  }
+  .back-to-top.visible {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+  .back-to-top:hover {
+    border-color: #ffcc66;
+    color: #ffcc66;
+    transform: translateY(-2px);
+  }
+  @media (max-width: 768px) {
+    .back-to-top {
+      right: 16px;
+      bottom: 20px;
+      width: 40px;
+      height: 40px;
+    }
+  }
+
 </style>
 <link rel="stylesheet" href="../site-fixes.css">
 </head>
@@ -1916,7 +1363,7 @@
           Featured Column: Eight Jazz Masters & Their Sonic Legacies
         </h3>
         <p class="portal-desc">
-          社团在<strong>“爵士乐内容分享”</strong>主专栏中，已系统整理了横跨半个多世纪的 8 位爵士巨匠（迈尔斯·戴维斯、比尔·埃文斯、塞隆尼斯·蒙克、查理·帕克、约翰·柯川、杜克·埃灵顿、路易斯·阿姆斯特朗、切特·贝克）的详尽三语生平传记、高清历史肖像以及精选 YouTube 经典现场录像与维基百科权威条目。
+          In our <strong>Music Shares</strong> section, we have curated detailed biographies, archival portraits, classic YouTube live performances, and Wikipedia references for 8 jazz legends spanning over half a century (Miles Davis, Bill Evans, Thelonious Monk, Charlie Parker, John Coltrane, Duke Ellington, Louis Armstrong, and Chet Baker).
         </p>
         <a href="shares.html#musicians" class="btn-portal">
           Explore the 8 Jazz Masters & Classic Live Performances →
@@ -2077,8 +1524,8 @@
         <img src="../images/genre-swing.jpg" alt="Jazz genre illustration" class="genre-cover" loading="lazy">
         <div class="genre-content">
           <div class="genre-header">
-          <h3 class="genre-title">3. 大乐队摇摆乐时代 (Swing & The Big Band Era)</h3>
-          <div class="genre-meta">1930s ~ 1940s · 十余人大编制齐奏 · 华丽配器与四四拍跳动摇摆</div>
+          <h3 class="genre-title">3. Swing & The Big Band Era</h3>
+          <div class="genre-meta">1930s ~ 1940s · Large Ensembles · Lush Arrangements & Driving 4/4 Swing</div>
         </div>
         <div class="starter-playlist">
           <div class="starter-playlist-title">Starter Tracks · Essential Listening</div>
@@ -2112,8 +1559,8 @@
         <img src="../images/genre-bebop.jpg" alt="Jazz genre illustration" class="genre-cover" loading="lazy">
         <div class="genre-content">
           <div class="genre-header">
-          <h3 class="genre-title">4. 比波普 / 咆哮乐 (Bebop)</h3>
-          <div class="genre-meta">Mid-1940s · 极速即兴与延伸和弦 · 爵士乐晋身严肃艺术之转折点</div>
+          <h3 class="genre-title">4. Bebop</h3>
+          <div class="genre-meta">Mid-1940s · Blistering Improvisation & Extended Harmony · Jazz as High Art</div>
         </div>
         <div class="starter-playlist">
           <div class="starter-playlist-title">Starter Tracks · Essential Listening</div>
@@ -2134,7 +1581,7 @@
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
             Listen on YouTube (Parker & Gillespie - Hot House)
           </a>
-          <a href="https://zh.wikipedia.org/wiki/波普爵士乐" target="_blank" rel="noopener noreferrer" class="btn-action btn-wiki">
+          <a href="https://en.wikipedia.org/wiki/Bebop" target="_blank" rel="noopener noreferrer" class="btn-action btn-wiki">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12.09 13.124l2.621-6.666h2.152l-3.67 8.761c-.347.828-.75 1.408-1.208 1.741-.458.333-1.037.5-1.737.5-.473 0-.913-.075-1.32-.224v-1.63c.324.116.637.174.938.174.407 0 .736-.11.988-.328.252-.218.497-.61.736-1.176l-3.69-7.818h2.17l2.02 6.666zm-7.666-6.666h2.152l2.62 6.666 2.02-6.666h2.17l-3.69 7.818c.24.566.485.958.736 1.176.252.218.581.328.988.328.301 0 .614-.058.938-.174v1.63c-.407.149-.847.224-1.32.224-.7 0-1.28-.167-1.737-.5-.458-.333-.861-.913-1.208-1.741l-3.67-8.761zm-2.02 0h1.847l3.228 8.448-1.282 3.125-3.793-11.573zm17.192 0h1.847l-3.793 11.573-1.282-3.125 3.228-8.448z"/></svg>
             Wikipedia Article
           </a>
@@ -2147,8 +1594,8 @@
         <img src="../images/genre-cool-jazz.jpg" alt="Jazz genre illustration" class="genre-cover" loading="lazy">
         <div class="genre-content">
           <div class="genre-header">
-          <h3 class="genre-title">5. 冷爵士 / 酷派爵士 (Cool Jazz)</h3>
-          <div class="genre-meta">1940s 末 ~ 1950s · 典雅克制音色 · 古典对位与内省诗意</div>
+          <h3 class="genre-title">5. Cool Jazz</h3>
+          <div class="genre-meta">Late 1940s ~ 1950s · Restrained Tone · Classical Counterpoint & Lyrical Poise</div>
         </div>
         <div class="starter-playlist">
           <div class="starter-playlist-title">Starter Tracks · Essential Listening</div>
@@ -2169,7 +1616,7 @@
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
             Listen on YouTube (The Dave Brubeck Quartet - Take Five)
           </a>
-          <a href="https://en.wikipedia.org/wiki/Cool_jazz乐" target="_blank" rel="noopener noreferrer" class="btn-action btn-wiki">
+          <a href="https://en.wikipedia.org/wiki/Cool_jazz" target="_blank" rel="noopener noreferrer" class="btn-action btn-wiki">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12.09 13.124l2.621-6.666h2.152l-3.67 8.761c-.347.828-.75 1.408-1.208 1.741-.458.333-1.037.5-1.737.5-.473 0-.913-.075-1.32-.224v-1.63c.324.116.637.174.938.174.407 0 .736-.11.988-.328.252-.218.497-.61.736-1.176l-3.69-7.818h2.17l2.02 6.666zm-7.666-6.666h2.152l2.62 6.666 2.02-6.666h2.17l-3.69 7.818c.24.566.485.958.736 1.176.252.218.581.328.988.328.301 0 .614-.058.938-.174v1.63c-.407.149-.847.224-1.32.224-.7 0-1.28-.167-1.737-.5-.458-.333-.861-.913-1.208-1.741l-3.67-8.761zm-2.02 0h1.847l3.228 8.448-1.282 3.125-3.793-11.573zm17.192 0h1.847l-3.793 11.573-1.282-3.125 3.228-8.448z"/></svg>
             Wikipedia Article
           </a>
@@ -2182,8 +1629,8 @@
         <img src="../images/genre-hard-bop.jpg" alt="Jazz genre illustration" class="genre-cover" loading="lazy">
         <div class="genre-content">
           <div class="genre-header">
-          <h3 class="genre-title">6. 硬波普 / 硬咆哮爵士 (Hard Bop)</h3>
-          <div class="genre-meta">1950s 中叶 · 蓝调与福音回潮 · 滚烫热烈之东岸律动</div>
+          <h3 class="genre-title">6. Hard Bop</h3>
+          <div class="genre-meta">Mid-1950s · Blues & Gospel Revival · Fiery East Coast Groove</div>
         </div>
         <div class="starter-playlist">
           <div class="starter-playlist-title">Starter Tracks · Essential Listening</div>
@@ -2204,7 +1651,7 @@
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
             Listen on YouTube (Art Blakey & The Jazz Messengers - Moanin')
           </a>
-          <a href="https://en.wikipedia.org/wiki/Hard_bop乐" target="_blank" rel="noopener noreferrer" class="btn-action btn-wiki">
+          <a href="https://en.wikipedia.org/wiki/Hard_bop" target="_blank" rel="noopener noreferrer" class="btn-action btn-wiki">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12.09 13.124l2.621-6.666h2.152l-3.67 8.761c-.347.828-.75 1.408-1.208 1.741-.458.333-1.037.5-1.737.5-.473 0-.913-.075-1.32-.224v-1.63c.324.116.637.174.938.174.407 0 .736-.11.988-.328.252-.218.497-.61.736-1.176l-3.69-7.818h2.17l2.02 6.666zm-7.666-6.666h2.152l2.62 6.666 2.02-6.666h2.17l-3.69 7.818c.24.566.485.958.736 1.176.252.218.581.328.988.328.301 0 .614-.058.938-.174v1.63c-.407.149-.847.224-1.32.224-.7 0-1.28-.167-1.737-.5-.458-.333-.861-.913-1.208-1.741l-3.67-8.761zm-2.02 0h1.847l3.228 8.448-1.282 3.125-3.793-11.573zm17.192 0h1.847l-3.793 11.573-1.282-3.125 3.228-8.448z"/></svg>
             Wikipedia Article
           </a>
@@ -2217,8 +1664,8 @@
         <img src="../images/genre-modal-jazz.jpg" alt="Jazz genre illustration" class="genre-cover" loading="lazy">
         <div class="genre-content">
           <div class="genre-header">
-          <h3 class="genre-title">7. Key式爵士 (Modal Jazz)</h3>
-          <div class="genre-meta">1950s 末 · 摆脱频繁和弦桎梏 · 空灵写意与单调式即兴冥想</div>
+          <h3 class="genre-title">7. Modal Jazz</h3>
+          <div class="genre-meta">Late 1950s · Breaking Free of Dense Changes · Meditative Modal Scales</div>
         </div>
         <div class="starter-playlist">
           <div class="starter-playlist-title">Starter Tracks · Essential Listening</div>
@@ -2253,7 +1700,7 @@
         <div class="genre-content">
           <div class="genre-header">
           <h3 class="genre-title">8. Jazz Fusion</h3>
-          <div class="genre-meta">1960s 末 ~ 1970s · 电子乐器革新 · 摇滚力量与复杂爵士和声共铸</div>
+          <div class="genre-meta">Late 1960s ~ 1970s · Electric Innovation · Rock Power Meets Jazz Harmony</div>
         </div>
         <div class="starter-playlist">
           <div class="starter-playlist-title">Starter Tracks · Essential Listening</div>
@@ -2274,7 +1721,7 @@
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
             Listen on YouTube (Weather Report - Birdland)
           </a>
-          <a href="https://en.wikipedia.org/wiki/Jazz_fusion乐" target="_blank" rel="noopener noreferrer" class="btn-action btn-wiki">
+          <a href="https://en.wikipedia.org/wiki/Jazz_fusion" target="_blank" rel="noopener noreferrer" class="btn-action btn-wiki">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12.09 13.124l2.621-6.666h2.152l-3.67 8.761c-.347.828-.75 1.408-1.208 1.741-.458.333-1.037.5-1.737.5-.473 0-.913-.075-1.32-.224v-1.63c.324.116.637.174.938.174.407 0 .736-.11.988-.328.252-.218.497-.61.736-1.176l-3.69-7.818h2.17l2.02 6.666zm-7.666-6.666h2.152l2.62 6.666 2.02-6.666h2.17l-3.69 7.818c.24.566.485.958.736 1.176.252.218.581.328.988.328.301 0 .614-.058.938-.174v1.63c-.407.149-.847.224-1.32.224-.7 0-1.28-.167-1.737-.5-.458-.333-.861-.913-1.208-1.741l-3.67-8.761zm-2.02 0h1.847l3.228 8.448-1.282 3.125-3.793-11.573zm17.192 0h1.847l-3.793 11.573-1.282-3.125 3.228-8.448z"/></svg>
             Wikipedia Article
           </a>
@@ -2287,15 +1734,15 @@
     <!-- 专栏三：小流派爵士乐 (Sub-genres & Crossover) -->
     <!-- ========================================== -->
     <section class="article-section" id="column-3">
-      <h2 class="section-main-title">专栏三：小流派与跨界爵士乐 (Sub-genres & Crossover Jazz)</h2>
+      <h2 class="section-main-title">Column 3: Sub-genres & Crossover Jazz</h2>
 
       <!-- 1. 福音爵士与圣乐根源 -->
       <article class="genre-card">
         <img src="../images/genre-gospel.jpg" alt="Jazz genre illustration" class="genre-cover" loading="lazy">
         <div class="genre-content">
           <div class="genre-header">
-          <h3 class="genre-title">1. 福音爵士与圣乐根源 (Gospel & Sacred Jazz)</h3>
-          <div class="genre-meta">非裔教堂灵歌 · 炽热击掌呼应与精神超拔</div>
+          <h3 class="genre-title">1. Gospel & Sacred Jazz</h3>
+          <div class="genre-meta">African American Church Spirituals · Fiery Call-and-Response & Transcendence</div>
         </div>
         <div class="starter-playlist">
           <div class="starter-playlist-title">Starter Tracks · Essential Listening</div>
@@ -2326,9 +1773,9 @@
         <div class="contrast-panel">
           <div class="contrast-title">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffcc66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
-            深度对比赏析：从欧洲民谣流行到黑人福音爵士的升华重构
+            Comparative Listening: From British Pop Ballad to Gospel Jazz Reharmonization
           </div>
-          <div class="contrast-sub">经典案例：披头士原版《Yesterday》 vs. 科里·亨利（Cory Henry）钢琴“福音化（Gospel-ify）”重配版</div>
+          <div class="contrast-sub">Case Study: The Beatles' Original "Yesterday" vs. Cory Henry's Gospel-ified Piano Reharmonization</div>
 
           
 
@@ -2358,8 +1805,8 @@
         <img src="../images/genre-acid-jazz.jpg" alt="Jazz genre illustration" class="genre-cover" loading="lazy">
         <div class="genre-content">
           <div class="genre-header">
-          <h3 class="genre-title">2. 酸爵士 (Acid Jazz)</h3>
-          <div class="genre-meta">1980s 末英伦发端 · 黑胶采样 · 放克舞曲与灵魂乐摩登熔铸</div>
+          <h3 class="genre-title">2. Acid Jazz</h3>
+          <div class="genre-meta">Late 1980s UK Club Roots · Vinyl Sampling · Funk, Soul & Groove Fusion</div>
         </div>
         <div class="starter-playlist">
           <div class="starter-playlist-title">Starter Tracks · Essential Listening</div>
@@ -2393,8 +1840,8 @@
         <img src="../images/genre-bossa-nova.jpg" alt="Jazz genre illustration" class="genre-cover" loading="lazy">
         <div class="genre-content">
           <div class="genre-header">
-          <h3 class="genre-title">3. 波萨诺瓦与拉丁爵士 (Bossa Nova & Latin Jazz)</h3>
-          <div class="genre-meta">1950s 末巴西海岸 · 桑巴摇曳微醺律动 · 印象派温润爵士和弦</div>
+          <h3 class="genre-title">3. Bossa Nova & Latin Jazz</h3>
+          <div class="genre-meta">Late 1950s Brazilian Coast · Swaying Samba Rhythm · Warm Impressionist Chords</div>
         </div>
         <div class="starter-playlist">
           <div class="starter-playlist-title">Starter Tracks · Essential Listening</div>
@@ -2415,7 +1862,7 @@
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
             Listen on YouTube (The Girl From Ipanema)
           </a>
-          <a href="https://zh.wikipedia.org/wiki/巴萨诺瓦" target="_blank" rel="noopener noreferrer" class="btn-action btn-wiki">
+          <a href="https://en.wikipedia.org/wiki/Bossa_nova" target="_blank" rel="noopener noreferrer" class="btn-action btn-wiki">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12.09 13.124l2.621-6.666h2.152l-3.67 8.761c-.347.828-.75 1.408-1.208 1.741-.458.333-1.037.5-1.737.5-.473 0-.913-.075-1.32-.224v-1.63c.324.116.637.174.938.174.407 0 .736-.11.988-.328.252-.218.497-.61.736-1.176l-3.69-7.818h2.17l2.02 6.666zm-7.666-6.666h2.152l2.62 6.666 2.02-6.666h2.17l-3.69 7.818c.24.566.485.958.736 1.176.252.218.581.328.988.328.301 0 .614-.058.938-.174v1.63c-.407.149-.847.224-1.32.224-.7 0-1.28-.167-1.737-.5-.458-.333-.861-.913-1.208-1.741l-3.67-8.761zm-2.02 0h1.847l3.228 8.448-1.282 3.125-3.793-11.573zm17.192 0h1.847l-3.793 11.573-1.282-3.125 3.228-8.448z"/></svg>
             Wikipedia Article
           </a>
@@ -2428,8 +1875,8 @@
         <img src="../images/genre-free-jazz.jpg" alt="Jazz genre illustration" class="genre-cover" loading="lazy">
         <div class="genre-content">
           <div class="genre-header">
-          <h3 class="genre-title">4. 自由爵士与前卫先锋 (Free Jazz & Avant-Garde)</h3>
-          <div class="genre-meta">1960s · 抛弃预设和弦走向与规整节拍 · 纯粹声音探索与None界即兴</div>
+          <h3 class="genre-title">4. Free Jazz & Avant-Garde</h3>
+          <div class="genre-meta">1960s · Abandoning Fixed Changes & Meter · Pure Sonic Exploration & Boundless Improvisation</div>
         </div>
         <div class="starter-playlist">
           <div class="starter-playlist-title">Starter Tracks · Essential Listening</div>
@@ -2450,7 +1897,7 @@
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
             Listen on YouTube (Ornette Coleman - Lonely Woman)
           </a>
-          <a href="https://zh.wikipedia.org/wiki/自由爵士乐" target="_blank" rel="noopener noreferrer" class="btn-action btn-wiki">
+          <a href="https://en.wikipedia.org/wiki/Free_jazz" target="_blank" rel="noopener noreferrer" class="btn-action btn-wiki">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12.09 13.124l2.621-6.666h2.152l-3.67 8.761c-.347.828-.75 1.408-1.208 1.741-.458.333-1.037.5-1.737.5-.473 0-.913-.075-1.32-.224v-1.63c.324.116.637.174.938.174.407 0 .736-.11.988-.328.252-.218.497-.61.736-1.176l-3.69-7.818h2.17l2.02 6.666zm-7.666-6.666h2.152l2.62 6.666 2.02-6.666h2.17l-3.69 7.818c.24.566.485.958.736 1.176.252.218.581.328.988.328.301 0 .614-.058.938-.174v1.63c-.407.149-.847.224-1.32.224-.7 0-1.28-.167-1.737-.5-.458-.333-.861-.913-1.208-1.741l-3.67-8.761zm-2.02 0h1.847l3.228 8.448-1.282 3.125-3.793-11.573zm17.192 0h1.847l-3.793 11.573-1.282-3.125 3.228-8.448z"/></svg>
             Wikipedia Article
           </a>
@@ -2463,8 +1910,8 @@
         <img src="../images/genre-smooth-jazz.jpg" alt="Jazz genre illustration" class="genre-cover" loading="lazy">
         <div class="genre-content">
           <div class="genre-header">
-          <h3 class="genre-title">5. 平滑爵士 / 轻柔爵士 (Smooth Jazz)</h3>
-          <div class="genre-meta">1980s · 都会电台黄金风潮 · 优美舒缓旋律与温润声学质感</div>
+          <h3 class="genre-title">5. Smooth Jazz</h3>
+          <div class="genre-meta">1980s · Golden Era of Urban Radio · Polished Melodies & Warm Acoustic Textures</div>
         </div>
         <div class="starter-playlist">
           <div class="starter-playlist-title">Starter Tracks · Essential Listening</div>
@@ -2495,18 +1942,18 @@
     </section>
 
     <!-- ========================================== -->
-    <!-- 专栏四：爵士乐影响 (Jazz Influence & Legacy) -->
+    <!-- Column 4: Jazz Influence & Legacy -->
     <!-- ========================================== -->
     <section class="article-section" id="column-4">
-      <h2 class="section-main-title">专栏四：爵士乐影响 (Jazz Influence & Legacy)</h2>
+      <h2 class="section-main-title">Column 4: Jazz Influence & Legacy</h2>
 
       <!-- 1. 灵魂乐 -->
       <article class="genre-card">
         <img src="../images/genre-soul.jpg" alt="Jazz genre illustration" class="genre-cover" loading="lazy">
         <div class="genre-content">
           <div class="genre-header">
-          <h3 class="genre-title">1. 灵魂乐之催生 (Soul Music)</h3>
-          <div class="genre-meta">爵士管乐配器 · 布鲁斯音阶与福音情感的伟大交汇</div>
+          <h3 class="genre-title">1. The Birth of Soul Music</h3>
+          <div class="genre-meta">Jazz Horn Sections · Blues Scales & Gospel Passion United</div>
         </div>
         <div class="starter-playlist">
           <div class="starter-playlist-title">Starter Tracks · Essential Listening</div>
@@ -2540,8 +1987,8 @@
         <img src="../images/genre-rnb.jpg" alt="Jazz genre illustration" class="genre-cover" loading="lazy">
         <div class="genre-content">
           <div class="genre-header">
-          <h3 class="genre-title">2. 节奏布鲁斯与当代 R&B / 新灵魂乐 (R&B & Neo-Soul)</h3>
-          <div class="genre-meta">大七与延伸和弦美学 · 自由声乐跑音与深沉后波普律动</div>
+          <h3 class="genre-title">2. R&B & Neo-Soul</h3>
+          <div class="genre-meta">Major 7th & Extended Harmony · Melismatic Vocals & Deep Post-Bop Pockets</div>
         </div>
         <div class="starter-playlist">
           <div class="starter-playlist-title">Starter Tracks · Essential Listening</div>
@@ -2562,7 +2009,7 @@
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
             Listen on YouTube (Stevie Wonder - Sir Duke)
           </a>
-          <a href="https://zh.wikipedia.org/wiki/当代节奏布鲁斯" target="_blank" rel="noopener noreferrer" class="btn-action btn-wiki">
+          <a href="https://en.wikipedia.org/wiki/Contemporary_R%26B" target="_blank" rel="noopener noreferrer" class="btn-action btn-wiki">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12.09 13.124l2.621-6.666h2.152l-3.67 8.761c-.347.828-.75 1.408-1.208 1.741-.458.333-1.037.5-1.737.5-.473 0-.913-.075-1.32-.224v-1.63c.324.116.637.174.938.174.407 0 .736-.11.988-.328.252-.218.497-.61.736-1.176l-3.69-7.818h2.17l2.02 6.666zm-7.666-6.666h2.152l2.62 6.666 2.02-6.666h2.17l-3.69 7.818c.24.566.485.958.736 1.176.252.218.581.328.988.328.301 0 .614-.058.938-.174v1.63c-.407.149-.847.224-1.32.224-.7 0-1.28-.167-1.737-.5-.458-.333-.861-.913-1.208-1.741l-3.67-8.761zm-2.02 0h1.847l3.228 8.448-1.282 3.125-3.793-11.573zm17.192 0h1.847l-3.793 11.573-1.282-3.125 3.228-8.448z"/></svg>
             Wikipedia Article
           </a>
@@ -2575,7 +2022,7 @@
         <img src="../images/genre-rock.jpg" alt="Jazz genre illustration" class="genre-cover" loading="lazy">
         <div class="genre-content">
           <div class="genre-header">
-          <h3 class="genre-title">3. 摇滚乐与前卫/数学摇滚 (Rock, Progressive & Math Rock)</h3>
+          <h3 class="genre-title">3. Rock, Progressive & Math Rock</h3>
           <div class="genre-meta">Modal Improvisation · Odd Meters & Jazz Rock Epics</div>
         </div>
         <div class="starter-playlist">
@@ -2647,271 +2094,17 @@
     <section class="article-section" id="column-5">
       <h2 class="section-main-title">Column 5: Interactive Jazz Theory Cheat Sheet</h2>
 
-      <div class="theory-hero-card">
-        <div class="theory-hero-badge">JAZZ HARMONY & MODES INTERACTIVE LAB</div>
-        <h3 class="theory-hero-title">Core Jazz Harmony, Modes & Live Audio Lab</h3>
-        <p class="theory-hero-desc">
-          Crafted for Shenzhen Middle School JazzTown members and jazz students worldwide. Explore <strong>Major & Minor ii-V-I Progressions</strong>, <strong>Tritone Substitution</strong>, <strong>Essential Improvisational Modes</strong>, and <strong>Rootless Voicings</strong>. Instant 10-key transposition with built-in warm Rhodes synth audio!
+      <div class="portal-card">
+        <h3 class="portal-title">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
+          Dedicated Lab: Interactive Jazz Harmony, Modes &amp; Live Audio Synth
+        </h3>
+        <p class="portal-desc">
+          Explore our standalone interactive music theory lab built for JazzTown members and students: transpose <strong>Major &amp; Minor ii-V-I Progressions</strong> across 10 jazz keys, study <strong>Rootless Voicings</strong> and <strong>Tritone Substitution</strong>, audition <strong>5 Essential Improvisational Modes</strong>, and hear 8 core jazz chord formulas live via the built-in Web Audio Rhodes synthesizer.
         </p>
-      </div>
-
-      <!-- 选项卡导航 -->
-      <div class="theory-tab-nav" role="tablist">
-        <button class="theory-tab-btn active" data-tab="tab-251" role="tab" aria-selected="true">
-          <span>🎹</span> ii - V - I Progressions
-        </button>
-        <button class="theory-tab-btn" data-tab="tab-tritone" role="tab" aria-selected="false">
-          <span>⚡</span> Tritone Substitution
-        </button>
-        <button class="theory-tab-btn" data-tab="tab-modes" role="tab" aria-selected="false">
-          <span>🎼</span> Essential Jazz Modes
-        </button>
-        <button class="theory-tab-btn" data-tab="tab-formulas" role="tab" aria-selected="false">
-          <span>📚</span> Jazz Chord Formulas
-        </button>
-      </div>
-
-      <!-- ========================================== -->
-      <!-- TAB 1: ii - V - I Progressions -->
-      <!-- ========================================== -->
-      <div class="theory-tab-panel active" id="tab-251" role="tabpanel">
-        <div class="theory-panel-box">
-          <div class="control-group-row">
-            <div class="control-label">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-              Progression Tonality
-            </div>
-            <div class="mode-pill-group">
-              <button class="mode-pill-btn active" id="btnModeMajor">Major ii - V - I</button>
-              <button class="mode-pill-btn" id="btnModeMinor">Minor iiø7 - V7alt - im7</button>
-            </div>
-          </div>
-
-          <div class="control-label" style="margin-bottom: 10px;">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-            Select Target Key
-          </div>
-          <div class="key-selector-grid" id="keySelector251">
-            <!-- 动态生成按键 -->
-          </div>
-
-          <!-- 和弦走向流动卡片 -->
-          <div class="chord-flow-wrap">
-            <!-- ii Chord -->
-            <div class="theory-chord-card" id="cardChordII" title="Click to audition this chord">
-              <div>
-                <div class="chord-card-header">
-                  <span class="chord-role-tag chord-role-ii" id="tagChordII">ii Chord</span>
-                  <span class="chord-play-cue">🔊 Click to Audition</span>
-                </div>
-                <div class="chord-main-name" id="nameChordII">Dm7</div>
-                <div class="chord-sub-func" id="funcChordII">Pre-dominant (Subdominant)</div>
-                <div class="chord-detail-row">
-                  <div class="chord-detail-label"><span>Chord Tones</span><span id="formulaChordII">1 - ♭3 - 5 - ♭7</span></div>
-                  <div class="chord-detail-val" id="tonesChordII">D · F · A · C</div>
-                </div>
-              </div>
-              <div class="voicing-box">
-                <div class="voicing-title"><span>🎹</span> Rootless Voicings (No Root)</div>
-                <div class="voicing-item"><strong>A型 (3-5-7-9):</strong> <span id="voicingAChordII">F · A · C · E</span></div>
-                <div class="voicing-item"><strong>B型 (7-9-3-5):</strong> <span id="voicingBChordII">C · E · F · A</span></div>
-              </div>
-            </div>
-
-            <div class="chord-flow-arrow">→</div>
-
-            <!-- V 级 -->
-            <div class="theory-chord-card" id="cardChordV" title="Click to audition this chord">
-              <div>
-                <div class="chord-card-header">
-                  <span class="chord-role-tag chord-role-v" id="tagChordV">V7 (Dominant)</span>
-                  <span class="chord-play-cue">🔊 Click to Audition</span>
-                </div>
-                <div class="chord-main-name" id="nameChordV">G7</div>
-                <div class="chord-sub-func" id="funcChordV">Dominant Tension (Tritone)</div>
-                <div class="chord-detail-row">
-                  <div class="chord-detail-label"><span>Chord Tones</span><span id="formulaChordV">1 - 3 - 5 - ♭7</span></div>
-                  <div class="chord-detail-val" id="tonesChordV">G · B · D · F</div>
-                </div>
-              </div>
-              <div class="voicing-box">
-                <div class="voicing-title"><span>🎹</span> Rootless Voicings (No Root)</div>
-                <div class="voicing-item"><strong>A型 (3-13-7-9):</strong> <span id="voicingAChordV">B · E · F · A</span></div>
-                <div class="voicing-item"><strong>B型 (7-9-3-13):</strong> <span id="voicingBChordV">F · A · B · E</span></div>
-              </div>
-            </div>
-
-            <div class="chord-flow-arrow">→</div>
-
-            <!-- I 级 -->
-            <div class="theory-chord-card" id="cardChordI" title="Click to audition this chord">
-              <div>
-                <div class="chord-card-header">
-                  <span class="chord-role-tag chord-role-i" id="tagChordI">Imaj7 (Tonic)</span>
-                  <span class="chord-play-cue">🔊 Click to Audition</span>
-                </div>
-                <div class="chord-main-name" id="nameChordI">Cmaj7</div>
-                <div class="chord-sub-func" id="funcChordI">Tonic Resolution (Imaj7)</div>
-                <div class="chord-detail-row">
-                  <div class="chord-detail-label"><span>Chord Tones</span><span id="formulaChordI">1 - 3 - 5 - 7</span></div>
-                  <div class="chord-detail-val" id="tonesChordI">C · E · G · B</div>
-                </div>
-              </div>
-              <div class="voicing-box">
-                <div class="voicing-title"><span>🎹</span> Rootless Voicings (No Root)</div>
-                <div class="voicing-item"><strong>A型 (3-5-7-9):</strong> <span id="voicingAChordI">E · G · B · D</span></div>
-                <div class="voicing-item"><strong>B型 (7-9-3-5):</strong> <span id="voicingBChordI">B · D · E · G</span></div>
-              </div>
-            </div>
-          </div>
-
-          <!-- 操作栏 -->
-          <div class="theory-action-bar">
-            <button class="play-prog-btn" id="btnPlayProg251">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-              ▶ Play Full ii - V - I Progression
-            </button>
-            <div class="theory-hint-text">💡 Tip: Click any single chord card above to audition its voicing.</div>
-          </div>
-
-          <!-- 乐理洞见 -->
-          <div class="theory-insight-card" id="insight251">
-            <strong>乐理要诀：</strong> ii-V-I 是爵士标准曲（如《Autumn Leaves》《Tune Up》《Satin Doll》）中最核心的和声骨架。爵士钢琴/吉他伴奏广泛采用<strong>None根音把位（Rootless Voicing）</strong>——把根音留给低音提琴（Double Bass），键盘手腾出手指演奏骨干导音（3rd、7音）和色彩引伸音（9音、13rd），既饱满通透又避免低频浑浊。
-          </div>
-        </div>
-      </div>
-
-      <!-- ========================================== -->
-      <!-- TAB 2: 三全音替代原理 (Tritone Substitution) -->
-      <!-- ========================================== -->
-      <div class="theory-tab-panel" id="tab-tritone" role="tabpanel">
-        <div class="theory-panel-box">
-          <div class="control-label" style="margin-bottom: 12px;">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-            Select Demonstration Key
-          </div>
-          <div class="key-selector-grid" id="keySelectorTritone">
-            <!-- 动态按键 -->
-          </div>
-
-          <!-- 对比卡片网格 -->
-          <div class="tritone-compare-grid">
-            <!-- 传统五度循环走向 -->
-            <div class="tritone-card">
-              <div>
-                <div class="tritone-card-header">
-                  <span class="tritone-badge tritone-badge-std">Standard Resolution · Down a 5th</span>
-                  <h4 style="color:#ffffff; font-size:16px;">Standard: ii - V7 - Imaj7</h4>
-                </div>
-                <div class="tritone-prog-display" id="tritoneProgStd">
-                  Dm7 → <span class="highlight">G7</span> → Cmaj7
-                </div>
-                <ul class="tritone-feature-list" id="tritoneListStd">
-                  <li><strong>Dominant Core:</strong> <span class="std-v-name">G7</span> contains <strong>3rd (B)</strong> 与 <strong>♭7th (F)</strong> forming a tense tritone interval.</li>
-                  <li><strong>Bassline:</strong> D → G → C (Down a Perfect 5th).</li>
-                  <li><strong>Voice Leading:</strong> B resolves up by half-step to C; F resolves down by half-step to E.</li>
-                </ul>
-              </div>
-              <button class="play-prog-btn" style="width: 100%; justify-content: center;" id="btnPlayTritoneStd">
-                ▶ Audition Standard Progression
-              </button>
-            </div>
-
-            <!-- 三全音替代走向 -->
-            <div class="tritone-card" style="border-color: rgba(255, 204, 102, .35);">
-              <div>
-                <div class="tritone-card-header">
-                  <span class="tritone-badge tritone-badge-sub">Tritone Sub · Chromatic Bass</span>
-                  <h4 style="color:#ffcc66; font-size:16px;">Substitution: ii - ♭II7 - Imaj7</h4>
-                </div>
-                <div class="tritone-prog-display" id="tritoneProgSub">
-                  Dm7 → <span class="highlight-sub">D♭7</span> → Cmaj7
-                </div>
-                <ul class="tritone-feature-list" id="tritoneListSub">
-                  <li><strong>Enharmonic Magic:</strong> <span class="sub-v-name">D♭7</span> contains <strong>3rd (F)</strong> 与 <strong>♭7th (C♭/B)</strong> 恰好完全相同！仅角色互换！</li>
-                  <li><strong>Bassline:</strong> D → D♭ → C（极度丝滑的半音级进下行）。</li>
-                  <li><strong>风格色彩：</strong> 波普（Bebop）与Cool Jazz最标志性的和声重新编配（Reharmonization）技巧。</li>
-                </ul>
-              </div>
-              <button class="play-prog-btn" style="width: 100%; justify-content: center; background: linear-gradient(135deg, #a67c1e 0%, #7d590d 100%); border-color: #ffcc66;" id="btnPlayTritoneSub">
-                ⚡ Audition Tritone Sub Progression
-              </button>
-            </div>
-          </div>
-
-          <div class="theory-insight-card">
-            <strong>核心原理解析：</strong> 什么是三全音（Tritone）？在十二平均律中，一个八度由 12 个半音组成，其正中间恰好是 <strong>6 个半音（三个全音，增四度或减五度）</strong>。因为两个相距三全音的属七和弦（例如 G7 与 D♭7）天然共享完全相同的两个骨干导音（3rd 与 ♭7th），因此可以None缝互换，不仅保持了同样强烈的解决冲动，还创造出了半音级进（D → D♭ → C）的迷人低音声部！
-          </div>
-        </div>
-      </div>
-
-      <!-- ========================================== -->
-      <!-- TAB 3: 爵士必修核心调式 (Essential Modes) -->
-      <!-- ========================================== -->
-      <div class="theory-tab-panel" id="tab-modes" role="tabpanel">
-        <div class="theory-panel-box">
-          <div class="control-label" style="margin-bottom: 12px;">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/><path d="M12 8v8"/></svg>
-            Select Essential Jazz Mode / Scale
-          </div>
-          <div class="mode-selector-wrap" id="modeTypeSelector">
-            <button class="mode-select-btn active" data-mode="dorian">Dorian Mode</button>
-            <button class="mode-select-btn" data-mode="mixolydian">Mixolydian Mode</button>
-            <button class="mode-select-btn" data-mode="lydian">Lydian Mode</button>
-            <button class="mode-select-btn" data-mode="altered">Altered Scale</button>
-            <button class="mode-select-btn" data-mode="blues">Blues Scale</button>
-          </div>
-
-          <div class="control-label" style="margin-bottom: 10px;">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-            Select Root Note
-          </div>
-          <div class="key-selector-grid" id="keySelectorModes">
-            <!-- 动态主音选择 -->
-          </div>
-
-          <!-- 音阶条形展示卡 -->
-          <div class="scale-strip-card">
-            <div class="scale-header">
-              <div>
-                <span class="scale-name" id="displayScaleName">D Dorian</span>
-                <span style="font-size: 13px; color: #8da4cf; margin-left: 8px;" id="displayScaleAlias">自然小调升高6音 · Key式爵士灵魂</span>
-              </div>
-              <span class="scale-formula-badge" id="displayScaleFormula">1 - 2 - ♭3 - 4 - 5 - 6 - ♭7</span>
-            </div>
-
-            <div class="scale-degrees-row" id="scaleDegreesRow">
-              <!-- 动态音符节点 -->
-            </div>
-
-            <div class="scale-usage-desc" id="scaleUsageDesc">
-              <!-- 用途与经典曲目 -->
-            </div>
-          </div>
-
-          <div class="theory-action-bar">
-            <button class="play-prog-btn" id="btnPlayScale">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-              ▶ Play Ascending Scale
-            </button>
-            <div class="theory-hint-text">Gold nodes highlight the <strong>Characteristic Color Notes</strong> of each mode, essential for improvising distinctive jazz flavors!</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- ========================================== -->
-      <!-- TAB 4: Jazz Chord Formulas -->
-      <!-- ========================================== -->
-      <div class="theory-tab-panel" id="tab-formulas" role="tabpanel">
-        <div class="theory-panel-box">
-          <p style="font-size: 13.5px; color: #b8cde8; margin-bottom: 18px; line-height: 1.6;">
-            In jazz harmony, 7th chords form the bedrock while 9th, 11th, and 13th extensions supply modern coloration. <strong>Click any chord card below to audition its polyphonic voicing:</strong>
-          </p>
-
-          <div class="chord-formula-grid" id="chordFormulaGrid">
-            <!-- 动态生成 8 种核心爵士和弦卡片 -->
-          </div>
-        </div>
+        <a href="theory.html" class="portal-btn">
+          Launch Interactive Jazz Theory Lab →
+        </a>
       </div>
     </section>
 
@@ -2982,7 +2175,7 @@
           <div class="jargon-card">
             <div>
               <div class="jargon-header">
-                <span class="jargon-term">A "Clinker" (错音)</span>
+                <span class="jargon-term">A "Clinker"</span>
                 <span class="jargon-tag">Philosophy</span>
               </div>
               <div class="jargon-translation">Literal: Clinker | Meaning: A wrong note waiting to be resolved</div>
@@ -3012,7 +2205,7 @@
           <div class="jargon-card">
             <div>
               <div class="jargon-header">
-                <span class="jargon-term">The Head (乐曲头部)</span>
+                <span class="jargon-term">The Head</span>
                 <span class="jargon-tag">Form</span>
               </div>
               <div class="jargon-translation">Literal: The Head | Meaning: Main written melody of a tune</div>
@@ -3027,7 +2220,7 @@
           <div class="jargon-card">
             <div>
               <div class="jargon-header">
-                <span class="jargon-term">Comping (切音伴奏)</span>
+                <span class="jargon-term">Comping</span>
                 <span class="jargon-tag">Comping</span>
               </div>
               <div class="jargon-translation">From Accompanying & Complementing</div>
@@ -3125,7 +2318,7 @@
               </div>
             </div>
             <div class="trivia-body">
-              小号对嘴唇和牙齿的要求极高。1966 年切特·贝克在旧金山街头冲突中被打落门牙，几乎丧失吹奏能力。在加油站打工数年后，他装上假牙，硬是靠肌肉记忆重新摸索出了一种更贴近麦克风、气声迷离、脆弱深情的独特音色，反而铸就了晚年None可复制的传奇。
+              Trumpet playing demands immaculate embouchure. After losing his front teeth in a 1966 San Francisco assault, Chet Baker worked at a gas station for years before adapting to dentures—sculpting an intimate, breathy, fragile tone that defined his late-career legend.
             </div>
           </div>
 
@@ -3139,7 +2332,7 @@
               </div>
             </div>
             <div class="trivia-body">
-              埃文斯把德彪西和拉威尔的古典印象派色彩完全带入了爵士乐。当录制《Kind of Blue》contains《Blue in Green》时，戴维斯只写了两个和弦草稿，埃文斯却在五分钟内谱写出了如林间晨雾般的四度和声开篇。他是最孤独的诗人，弹琴时头低得几乎贴到琴键上。
+              Evans infused jazz with Debussy and Ravel's impressionism. While recording <em>Blue in Green</em> for <em>Kind of Blue</em>, Miles handed him two chords on a scrap of paper, and Evans sculpted its misty quartal harmonies in five minutes, hunching low over the keys.
             </div>
           </div>
 
@@ -3198,6 +2391,23 @@
 
   </main>
 
+  <footer class="site-footer">
+    <div class="site-footer-brand">SHENZHEN MIDDLE SCHOOL · JAZZTOWN JAZZ CLUB</div>
+    <div>Finding freedom and soulful resonance between syncopation and improvisation.</div>
+    <div class="site-footer-links">
+      <a href="vision.html">Club Vision</a>
+      <a href="intro.html">About Us</a>
+      <a href="classes.html">Club Classes</a>
+      <a href="shares.html">Music Shares</a>
+      <a href="genres.html">Genres &amp; Culture</a>
+      <a href="theory.html">Theory Lab</a>
+      <a href="mailto:garfieldtang1@gmail.com">Contact Us</a>
+    </div>
+    <div class="site-footer-copy">© 2026 Shenzhen Middle School JazzTown Jazz Club</div>
+  </footer>
+
+  <button class="back-to-top" id="backToTopBtn" aria-label="Back to top" title="Back to top">↑</button>
+
   <script>
     const navToggle = document.getElementById('navToggle');
     const navLinks = document.getElementById('navLinks');
@@ -3235,909 +2445,6 @@
         });
       }
     });
-
-  // ==========================================
-  // 专栏五：互动爵士乐理速查卡交互与音频引擎
-  // ==========================================
-  (function initJazzTheoryCheatSheet() {
-    // 1. Web Audio API 音频引擎 (Warm Electric Piano / Synth)
-    let audioCtx = null;
-    function getAudioContext() {
-      if (!audioCtx) {
-        const AudioCtxClass = window.AudioContext || window.webkitAudioContext;
-        if (AudioCtxClass) {
-          audioCtx = new AudioCtxClass();
-        }
-      }
-      if (audioCtx && audioCtx.state === 'suspended') {
-        audioCtx.resume();
-      }
-      return audioCtx;
-    }
-
-    function midiToFreq(midi) {
-      return 440 * Math.pow(2, (midi - 69) / 12);
-    }
-
-    function playPolyChord(midis, duration = 1.3, timeOffset = 0, onPlay = null) {
-      const ctx = getAudioContext();
-      if (!ctx) return;
-      const start = ctx.currentTime + timeOffset;
-
-      if (onPlay) {
-        setTimeout(onPlay, timeOffset * 1000);
-      }
-
-      midis.forEach((midi, idx) => {
-        const osc = ctx.createOscillator();
-        const gain = ctx.createGain();
-        const filter = ctx.createBiquadFilter();
-
-        osc.type = 'triangle';
-        osc.frequency.setValueAtTime(midiToFreq(midi), start);
-
-        filter.type = 'lowpass';
-        const isBass = idx === 0;
-        filter.frequency.setValueAtTime(isBass ? 850 : 1700, start);
-        filter.frequency.exponentialRampToValueAtTime(isBass ? 280 : 500, start + duration);
-
-        const baseGain = isBass ? 0.22 : 0.13 / Math.sqrt(midis.length);
-        gain.gain.setValueAtTime(0.0001, start);
-        gain.gain.linearRampToValueAtTime(baseGain, start + 0.025);
-        gain.gain.exponentialRampToValueAtTime(0.0001, start + duration);
-
-        osc.connect(filter);
-        filter.connect(gain);
-        gain.connect(ctx.destination);
-
-        osc.start(start);
-        osc.stop(start + duration + 0.05);
-      });
-    }
-
-    function playScaleArpeggio(midis, interval = 0.24, noteDuration = 0.55, onNoteStep = null) {
-      const ctx = getAudioContext();
-      if (!ctx) return;
-      const now = ctx.currentTime;
-
-      midis.forEach((midi, idx) => {
-        const start = now + idx * interval;
-        const osc = ctx.createOscillator();
-        const gain = ctx.createGain();
-        const filter = ctx.createBiquadFilter();
-
-        osc.type = 'triangle';
-        osc.frequency.setValueAtTime(midiToFreq(midi), start);
-
-        filter.type = 'lowpass';
-        filter.frequency.setValueAtTime(1900, start);
-        filter.frequency.exponentialRampToValueAtTime(650, start + noteDuration);
-
-        gain.gain.setValueAtTime(0.0001, start);
-        gain.gain.linearRampToValueAtTime(0.18, start + 0.02);
-        gain.gain.exponentialRampToValueAtTime(0.0001, start + noteDuration);
-
-        osc.connect(filter);
-        filter.connect(gain);
-        gain.connect(ctx.destination);
-
-        osc.start(start);
-        osc.stop(start + noteDuration + 0.05);
-
-        if (onNoteStep) {
-          setTimeout(() => onNoteStep(idx), idx * interval * 1000);
-        }
-      });
-
-      if (onNoteStep) {
-        setTimeout(() => onNoteStep(-1), midis.length * interval * 1000);
-      }
-    }
-
-    // 2. 乐理数据：Major ii - V - I
-    const DATA_MAJOR_251 = {
-      "C": {
-        keyLabel: "C Major",
-        ii: { name: "Dm7", tones: "D · F · A · C", formula: "1 - ♭3 - 5 - ♭7", voicingA: "F · A · C · E (3-5-7-9)", voicingB: "C · E · F · A (7-9-3-5)", midis: [50, 53, 57, 60, 64] },
-        V:  { name: "G7", tones: "G · B · D · F", formula: "1 - 3 - 5 - ♭7", voicingA: "B · E · F · A (3-13-7-9)", voicingB: "F · A · B · E (7-9-3-13)", midis: [43, 53, 57, 59, 64] },
-        I:  { name: "Cmaj7", tones: "C · E · G · B", formula: "1 - 3 - 5 - 7", voicingA: "E · G · B · D (3-5-7-9)", voicingB: "B · D · E · G (7-9-3-5)", midis: [48, 52, 55, 59, 62] }
-      },
-      "F": {
-        keyLabel: "F Major",
-        ii: { name: "Gm7", tones: "G · B♭ · D · F", formula: "1 - ♭3 - 5 - ♭7", voicingA: "B♭ · D · F · A (3-5-7-9)", voicingB: "F · A · B♭ · D (7-9-3-5)", midis: [43, 55, 58, 62, 65] },
-        V:  { name: "C7", tones: "C · E · G · B♭", formula: "1 - 3 - 5 - ♭7", voicingA: "E · A · B♭ · D (3-13-7-9)", voicingB: "B♭ · D · E · A (7-9-3-13)", midis: [48, 52, 57, 58, 62] },
-        I:  { name: "Fmaj7", tones: "F · A · C · E", formula: "1 - 3 - 5 - 7", voicingA: "A · C · E · G (3-5-7-9)", voicingB: "E · G · A · C (7-9-3-5)", midis: [41, 53, 57, 60, 64] }
-      },
-      "Bb": {
-        keyLabel: "B♭ Major",
-        ii: { name: "Cm7", tones: "C · E♭ · G · B♭", formula: "1 - ♭3 - 5 - ♭7", voicingA: "E♭ · G · B♭ · D (3-5-7-9)", voicingB: "B♭ · D · E♭ · G (7-9-3-5)", midis: [48, 51, 55, 58, 62] },
-        V:  { name: "F7", tones: "F · A · C · E♭", formula: "1 - 3 - 5 - ♭7", voicingA: "A · D · E♭ · G (3-13-7-9)", voicingB: "E♭ · G · A · D (7-9-3-13)", midis: [41, 53, 57, 62, 63] },
-        I:  { name: "B♭maj7", tones: "B♭ · D · F · A", formula: "1 - 3 - 5 - 7", voicingA: "D · F · A · C (3-5-7-9)", voicingB: "A · C · D · F (7-9-3-5)", midis: [46, 50, 53, 57, 60] }
-      },
-      "Eb": {
-        keyLabel: "E♭ Major",
-        ii: { name: "Fm7", tones: "F · A♭ · C · E♭", formula: "1 - ♭3 - 5 - ♭7", voicingA: "A♭ · C · E♭ · G (3-5-7-9)", voicingB: "E♭ · G · A♭ · C (7-9-3-5)", midis: [41, 53, 56, 60, 63] },
-        V:  { name: "B♭7", tones: "B♭ · D · F · A♭", formula: "1 - 3 - 5 - ♭7", voicingA: "D · G · A♭ · C (3-13-7-9)", voicingB: "A♭ · C · D · G (7-9-3-13)", midis: [46, 50, 55, 56, 60] },
-        I:  { name: "E♭maj7", tones: "E♭ · G · B♭ · D", formula: "1 - 3 - 5 - 7", voicingA: "G · B♭ · D · F (3-5-7-9)", voicingB: "D · F · G · B♭ (7-9-3-5)", midis: [51, 55, 58, 62, 65] }
-      },
-      "Ab": {
-        keyLabel: "A♭ Major",
-        ii: { name: "B♭m7", tones: "B♭ · D♭ · F · A♭", formula: "1 - ♭3 - 5 - ♭7", voicingA: "D♭ · F · A♭ · C (3-5-7-9)", voicingB: "A♭ · C · D♭ · F (7-9-3-5)", midis: [46, 49, 53, 56, 60] },
-        V:  { name: "E♭7", tones: "E♭ · G · B♭ · D♭", formula: "1 - 3 - 5 - ♭7", voicingA: "G · C · D♭ · F (3-13-7-9)", voicingB: "D♭ · F · G · C (7-9-3-13)", midis: [51, 55, 60, 61, 65] },
-        I:  { name: "A♭maj7", tones: "A♭ · C · E♭ · G", formula: "1 - 3 - 5 - 7", voicingA: "C · E♭ · G · B♭ (3-5-7-9)", voicingB: "G · B♭ · C · E♭ (7-9-3-5)", midis: [44, 48, 51, 55, 58] }
-      },
-      "Db": {
-        keyLabel: "D♭ Major",
-        ii: { name: "E♭m7", tones: "E♭ · G♭ · B♭ · D♭", formula: "1 - ♭3 - 5 - ♭7", voicingA: "G♭ · B♭ · D♭ · F (3-5-7-9)", voicingB: "D♭ · F · G♭ · B♭ (7-9-3-5)", midis: [51, 54, 58, 61, 65] },
-        V:  { name: "A♭7", tones: "A♭ · C · E♭ · G♭", formula: "1 - 3 - 5 - ♭7", voicingA: "C · F · G♭ · B♭ (3-13-7-9)", voicingB: "G♭ · B♭ · C · F (7-9-3-13)", midis: [44, 48, 53, 54, 58] },
-        I:  { name: "D♭maj7", tones: "D♭ · F · A♭ · C", formula: "1 - 3 - 5 - 7", voicingA: "F · A♭ · C · E♭ (3-5-7-9)", voicingB: "C · E♭ · F · A♭ (7-9-3-5)", midis: [49, 53, 56, 60, 63] }
-      },
-      "G": {
-        keyLabel: "G Major",
-        ii: { name: "Am7", tones: "A · C · E · G", formula: "1 - ♭3 - 5 - ♭7", voicingA: "C · E · G · B (3-5-7-9)", voicingB: "G · B · C · E (7-9-3-5)", midis: [45, 48, 52, 55, 59] },
-        V:  { name: "D7", tones: "D · F♯ · A · C", formula: "1 - 3 - 5 - ♭7", voicingA: "F♯ · B · C · E (3-13-7-9)", voicingB: "C · E · F♯ · B (7-9-3-13)", midis: [50, 54, 59, 60, 64] },
-        I:  { name: "Gmaj7", tones: "G · B · D · F♯", formula: "1 - 3 - 5 - 7", voicingA: "B · D · F♯ · A (3-5-7-9)", voicingB: "F♯ · A · B · D (7-9-3-5)", midis: [43, 55, 59, 62, 66] }
-      },
-      "D": {
-        keyLabel: "D Major",
-        ii: { name: "Em7", tones: "E · G · B · D", formula: "1 - ♭3 - 5 - ♭7", voicingA: "G · B · D · F♯ (3-5-7-9)", voicingB: "D · F♯ · G · B (7-9-3-5)", midis: [52, 55, 59, 62, 66] },
-        V:  { name: "A7", tones: "A · C♯ · E · G", formula: "1 - 3 - 5 - ♭7", voicingA: "C♯ · F♯ · G · B (3-13-7-9)", voicingB: "G · B · C♯ · F♯ (7-9-3-13)", midis: [45, 49, 54, 55, 59] },
-        I:  { name: "Dmaj7", tones: "D · F♯ · A · C♯", formula: "1 - 3 - 5 - 7", voicingA: "F♯ · A · C♯ · E (3-5-7-9)", voicingB: "C♯ · E · F♯ · A (7-9-3-5)", midis: [50, 54, 57, 61, 64] }
-      },
-      "A": {
-        keyLabel: "A Major",
-        ii: { name: "Bm7", tones: "B · D · F♯ · A", formula: "1 - ♭3 - 5 - ♭7", voicingA: "D · F♯ · A · C♯ (3-5-7-9)", voicingB: "A · C♯ · D · F♯ (7-9-3-5)", midis: [47, 50, 54, 57, 61] },
-        V:  { name: "E7", tones: "E · G♯ · B · D", formula: "1 - 3 - 5 - ♭7", voicingA: "G♯ · C♯ · D · F♯ (3-13-7-9)", voicingB: "D · F♯ · G♯ · C♯ (7-9-3-13)", midis: [52, 56, 61, 62, 66] },
-        I:  { name: "Amaj7", tones: "A · C♯ · E · G♯", formula: "1 - 3 - 5 - 7", voicingA: "C♯ · E · G♯ · B (3-5-7-9)", voicingB: "G♯ · B · C♯ · E (7-9-3-5)", midis: [45, 49, 52, 56, 59] }
-      },
-      "E": {
-        keyLabel: "E Major",
-        ii: { name: "F♯m7", tones: "F♯ · A · C♯ · E", formula: "1 - ♭3 - 5 - ♭7", voicingA: "A · C♯ · E · G♯ (3-5-7-9)", voicingB: "E · G♯ · A · C♯ (7-9-3-5)", midis: [54, 57, 61, 64, 68] },
-        V:  { name: "B7", tones: "B · D♯ · F♯ · A", formula: "1 - 3 - 5 - ♭7", voicingA: "D♯ · G♯ · A · C♯ (3-13-7-9)", voicingB: "A · C♯ · D♯ · G♯ (7-9-3-13)", midis: [47, 51, 56, 57, 61] },
-        I:  { name: "Emaj7", tones: "E · G♯ · B · D♯", formula: "1 - 3 - 5 - 7", voicingA: "G♯ · B · D♯ · F♯ (3-5-7-9)", voicingB: "D♯ · F♯ · G♯ · B (7-9-3-5)", midis: [52, 56, 59, 63, 66] }
-      }
-    };
-
-    // 3. 乐理数据：Minor iiø7 - V7alt - im7
-    const DATA_MINOR_251 = {
-      "C": {
-        keyLabel: "C Minor",
-        ii: { name: "Dm7(♭5)", tones: "D · F · A♭ · C", formula: "1 - ♭3 - ♭5 - ♭7", voicingA: "F · A♭ · C · E♭ (3-♭5-7-♭9)", voicingB: "C · E♭ · F · A♭ (7-♭9-3-♭5)", midis: [50, 53, 56, 60, 63] },
-        V:  { name: "G7(alt)", tones: "G · B · D♭/E♭ · F", formula: "1 - 3 - (♭5/♯5) - ♭7", voicingA: "B · E♭ · F · A♭ (3-♭13-7-♭9)", voicingB: "F · A♭ · B · E♭ (7-♭9-3-♭13)", midis: [43, 53, 56, 59, 63] },
-        I:  { name: "Cm7", tones: "C · E♭ · G · B♭", formula: "1 - ♭3 - 5 - ♭7", voicingA: "E♭ · G · B♭ · D (3-5-7-9)", voicingB: "B♭ · D · E♭ · G (7-9-3-5)", midis: [48, 51, 55, 58, 62] }
-      },
-      "F": {
-        keyLabel: "F Minor",
-        ii: { name: "Gm7(♭5)", tones: "G · B♭ · D♭ · F", formula: "1 - ♭3 - ♭5 - ♭7", voicingA: "B♭ · D♭ · F · A♭ (3-♭5-7-♭9)", voicingB: "F · A♭ · B♭ · D♭ (7-♭9-3-♭5)", midis: [43, 55, 58, 61, 65] },
-        V:  { name: "C7(alt)", tones: "C · E · G♭/A♭ · B♭", formula: "1 - 3 - (♭5/♯5) - ♭7", voicingA: "E · A♭ · B♭ · D♭ (3-♭13-7-♭9)", voicingB: "B♭ · D♭ · E · A♭ (7-♭9-3-♭13)", midis: [48, 52, 56, 58, 61] },
-        I:  { name: "Fm7", tones: "F · A♭ · C · E♭", formula: "1 - ♭3 - 5 - ♭7", voicingA: "A♭ · C · E♭ · G (3-5-7-9)", voicingB: "E♭ · G · A♭ · C (7-9-3-5)", midis: [41, 53, 56, 60, 63] }
-      },
-      "Bb": {
-        keyLabel: "B♭ Minor",
-        ii: { name: "Cm7(♭5)", tones: "C · E♭ · G♭ · B♭", formula: "1 - ♭3 - ♭5 - ♭7", voicingA: "E♭ · G♭ · B♭ · D♭ (3-♭5-7-♭9)", voicingB: "B♭ · D♭ · E♭ · G♭ (7-♭9-3-♭5)", midis: [48, 51, 54, 58, 61] },
-        V:  { name: "F7(alt)", tones: "F · A · C♭/D♭ · E♭", formula: "1 - 3 - (♭5/♯5) - ♭7", voicingA: "A · D♭ · E♭ · G♭ (3-♭13-7-♭9)", voicingB: "E♭ · G♭ · A · D♭ (7-♭9-3-♭13)", midis: [41, 53, 57, 61, 63] },
-        I:  { name: "B♭m7", tones: "B♭ · D♭ · F · A♭", formula: "1 - ♭3 - 5 - ♭7", voicingA: "D♭ · F · A♭ · C (3-5-7-9)", voicingB: "A♭ · C · D♭ · F (7-9-3-5)", midis: [46, 49, 53, 56, 60] }
-      },
-      "Eb": {
-        keyLabel: "E♭ Minor",
-        ii: { name: "Fm7(♭5)", tones: "F · A♭ · C♭ · E♭", formula: "1 - ♭3 - ♭5 - ♭7", voicingA: "A♭ · C♭ · E♭ · G♭ (3-♭5-7-♭9)", voicingB: "E♭ · G♭ · A♭ · C♭ (7-♭9-3-♭5)", midis: [41, 53, 56, 59, 63] },
-        V:  { name: "B♭7(alt)", tones: "B♭ · D · F♭/G♭ · A♭", formula: "1 - 3 - (♭5/♯5) - ♭7", voicingA: "D · G♭ · A♭ · C♭ (3-♭13-7-♭9)", voicingB: "A♭ · C♭ · D · G♭ (7-♭9-3-♭13)", midis: [46, 50, 54, 56, 59] },
-        I:  { name: "E♭m7", tones: "E♭ · G♭ · B♭ · D♭", formula: "1 - ♭3 - 5 - ♭7", voicingA: "G♭ · B♭ · D♭ · F (3-5-7-9)", voicingB: "D♭ · F · G♭ · B♭ (7-9-3-5)", midis: [51, 54, 58, 61, 65] }
-      },
-      "Ab": {
-        keyLabel: "A♭ Minor",
-        ii: { name: "B♭m7(♭5)", tones: "B♭ · D♭ · F♭ · A♭", formula: "1 - ♭3 - ♭5 - ♭7", voicingA: "D♭ · F♭ · A♭ · C♭", voicingB: "A♭ · C♭ · D♭ · F♭", midis: [46, 49, 52, 56, 59] },
-        V:  { name: "E♭7(alt)", tones: "E♭ · G · A/B · D♭", formula: "1 - 3 - (♭5/♯5) - ♭7", voicingA: "G · C♭ · D♭ · F♭", voicingB: "D♭ · F♭ · G · C♭", midis: [51, 55, 59, 61, 64] },
-        I:  { name: "A♭m7", tones: "A♭ · C♭ · E♭ · G♭", formula: "1 - ♭3 - 5 - ♭7", voicingA: "C♭ · E♭ · G♭ · B♭", voicingB: "G♭ · B♭ · C♭ · E♭", midis: [44, 47, 51, 54, 58] }
-      },
-      "Db": {
-        keyLabel: "D♭ Minor",
-        ii: { name: "E♭m7(♭5)", tones: "E♭ · G♭ · B♭♭ · D♭", formula: "1 - ♭3 - ♭5 - ♭7", voicingA: "G♭ · A · D♭ · F♭", voicingB: "D♭ · F♭ · G♭ · A", midis: [51, 54, 57, 61, 64] },
-        V:  { name: "A♭7(alt)", tones: "A♭ · C · D/E · G♭", formula: "1 - 3 - (♭5/♯5) - ♭7", voicingA: "C · E · G♭ · A", voicingB: "G♭ · A · C · E", midis: [44, 48, 52, 54, 57] },
-        I:  { name: "D♭m7", tones: "D♭ · F♭ · A♭ · C♭", formula: "1 - ♭3 - 5 - ♭7", voicingA: "F♭ · A♭ · C♭ · E♭", voicingB: "C♭ · E♭ · F♭ · A♭", midis: [49, 52, 56, 59, 63] }
-      },
-      "G": {
-        keyLabel: "G Minor",
-        ii: { name: "Am7(♭5)", tones: "A · C · E♭ · G", formula: "1 - ♭3 - ♭5 - ♭7", voicingA: "C · E♭ · G · B♭ (3-♭5-7-♭9)", voicingB: "G · B♭ · C · E♭ (7-♭9-3-♭5)", midis: [45, 48, 51, 55, 58] },
-        V:  { name: "D7(alt)", tones: "D · F♯ · A♭/B♭ · C", formula: "1 - 3 - (♭5/♯5) - ♭7", voicingA: "F♯ · B♭ · C · E♭ (3-♭13-7-♭9)", voicingB: "C · E♭ · F♯ · B♭ (7-♭9-3-♭13)", midis: [50, 54, 58, 60, 63] },
-        I:  { name: "Gm7", tones: "G · B♭ · D · F", formula: "1 - ♭3 - 5 - ♭7", voicingA: "B♭ · D · F · A (3-5-7-9)", voicingB: "F · A · B♭ · D (7-9-3-5)", midis: [43, 55, 58, 62, 65] }
-      },
-      "D": {
-        keyLabel: "D Minor",
-        ii: { name: "Em7(♭5)", tones: "E · G · B♭ · D", formula: "1 - ♭3 - ♭5 - ♭7", voicingA: "G · B♭ · D · F (3-♭5-7-♭9)", voicingB: "D · F · G · B♭ (7-♭9-3-♭5)", midis: [52, 55, 58, 62, 65] },
-        V:  { name: "A7(alt)", tones: "A · C♯ · E♭/F · G", formula: "1 - 3 - (♭5/♯5) - ♭7", voicingA: "C♯ · F · G · B♭ (3-♭13-7-♭9)", voicingB: "G · B♭ · C♯ · F (7-♭9-3-♭13)", midis: [45, 49, 53, 55, 58] },
-        I:  { name: "Dm7", tones: "D · F · A · C", formula: "1 - ♭3 - 5 - ♭7", voicingA: "F · A · C · E (3-5-7-9)", voicingB: "C · E · F · A (7-9-3-5)", midis: [50, 53, 57, 60, 64] }
-      },
-      "A": {
-        keyLabel: "A Minor",
-        ii: { name: "Bm7(♭5)", tones: "B · D · F · A", formula: "1 - ♭3 - ♭5 - ♭7", voicingA: "D · F · A · C (3-♭5-7-♭9)", voicingB: "A · C · D · F (7-♭9-3-♭5)", midis: [47, 50, 53, 57, 60] },
-        V:  { name: "E7(alt)", tones: "E · G♯ · B♭/C · D", formula: "1 - 3 - (♭5/♯5) - ♭7", voicingA: "G♯ · C · D · F (3-♭13-7-♭9)", voicingB: "D · F · G♯ · C (7-9-3-♭13)", midis: [52, 56, 60, 62, 65] },
-        I:  { name: "Am7", tones: "A · C · E · G", formula: "1 - ♭3 - 5 - ♭7", voicingA: "C · E · G · B (3-5-7-9)", voicingB: "G · B · C · E (7-9-3-5)", midis: [45, 48, 52, 55, 59] }
-      },
-      "E": {
-        keyLabel: "E Minor",
-        ii: { name: "F♯m7(♭5)", tones: "F♯ · A · C · E", formula: "1 - ♭3 - ♭5 - ♭7", voicingA: "A · C · E · G (3-♭5-7-♭9)", voicingB: "E · G · A · C (7-♭9-3-♭5)", midis: [54, 57, 60, 64, 67] },
-        V:  { name: "B7(alt)", tones: "B · D♯ · F/G · A", formula: "1 - 3 - (♭5/♯5) - ♭7", voicingA: "D♯ · G · A · C (3-♭13-7-♭9)", voicingB: "A · C · D♯ · G (7-9-3-♭13)", midis: [47, 51, 55, 57, 60] },
-        I:  { name: "Em7", tones: "E · G · B · D", formula: "1 - ♭3 - 5 - ♭7", voicingA: "G · B · D · F♯ (3-5-7-9)", voicingB: "D · F♯ · G · B (7-9-3-5)", midis: [52, 55, 59, 62, 66] }
-      }
-    };
-
-    // 4. 乐理数据：三全音替代
-    const DATA_TRITONE = {
-      "C": {
-        keyLabel: "C Key",
-        stdProg: 'Dm7 → <span class="highlight">G7</span> → Cmaj7',
-        subProg: 'Dm7 → <span class="highlight-sub">D♭7</span> → Cmaj7',
-        vStdName: "G7",
-        vSubName: "D♭7",
-        stdTones: "3rd (B) · ♭7th (F)",
-        subTones: "3rd (F) · ♭7th (C♭/B)",
-        bassStd: "D → G → C (Down a Perfect 5th)",
-        bassSub: "D → D♭ → C (Smooth Chromatic Bassline)",
-        midisStd: [
-          [50, 53, 57, 60, 64], // Dm7
-          [43, 53, 57, 59, 64], // G7
-          [48, 52, 55, 59, 62]  // Cmaj7
-        ],
-        midisSub: [
-          [50, 53, 57, 60, 64], // Dm7
-          [49, 53, 56, 59, 65], // Db7
-          [48, 52, 55, 59, 62]  // Cmaj7
-        ]
-      },
-      "F": {
-        keyLabel: "F Key",
-        stdProg: 'Gm7 → <span class="highlight">C7</span> → Fmaj7',
-        subProg: 'Gm7 → <span class="highlight-sub">G♭7</span> → Fmaj7',
-        vStdName: "C7",
-        vSubName: "G♭7",
-        stdTones: "3rd (E) · ♭7th (B♭)",
-        subTones: "3rd (B♭) · ♭7th (F♭/E)",
-        bassStd: "G → C → F (Down a Perfect 5th)",
-        bassSub: "G → G♭ → F (Smooth Chromatic Bassline)",
-        midisStd: [
-          [43, 55, 58, 62, 65], // Gm7
-          [48, 52, 57, 58, 62], // C7
-          [41, 53, 57, 60, 64]  // Fmaj7
-        ],
-        midisSub: [
-          [43, 55, 58, 62, 65], // Gm7
-          [42, 54, 58, 61, 64], // Gb7
-          [41, 53, 57, 60, 64]  // Fmaj7
-        ]
-      },
-      "Bb": {
-        keyLabel: "B♭ Key",
-        stdProg: 'Cm7 → <span class="highlight">F7</span> → B♭maj7',
-        subProg: 'Cm7 → <span class="highlight-sub">B7</span> → B♭maj7',
-        vStdName: "F7",
-        vSubName: "B7",
-        stdTones: "3rd (A) · ♭7th (E♭)",
-        subTones: "3rd (D♯/E♭) · ♭7th (A)",
-        bassStd: "C → F → B♭ (Down a Perfect 5th)",
-        bassSub: "C → B → B♭ (Smooth Chromatic Bassline)",
-        midisStd: [
-          [48, 51, 55, 58, 62],
-          [41, 53, 57, 62, 63],
-          [46, 50, 53, 57, 60]
-        ],
-        midisSub: [
-          [48, 51, 55, 58, 62],
-          [47, 51, 54, 57, 63], // B7
-          [46, 50, 53, 57, 60]
-        ]
-      },
-      "Eb": {
-        keyLabel: "E♭ Key",
-        stdProg: 'Fm7 → <span class="highlight">B♭7</span> → E♭maj7',
-        subProg: 'Fm7 → <span class="highlight-sub">E7</span> → E♭maj7',
-        vStdName: "B♭7",
-        vSubName: "E7",
-        stdTones: "3rd (D) · ♭7th (A♭)",
-        subTones: "3rd (G♯/A♭) · ♭7th (D)",
-        bassStd: "F → B♭ → E♭ (Down a Perfect 5th)",
-        bassSub: "F → E → E♭ (Smooth Chromatic Bassline)",
-        midisStd: [
-          [41, 53, 56, 60, 63],
-          [46, 50, 55, 56, 60],
-          [51, 55, 58, 62, 65]
-        ],
-        midisSub: [
-          [41, 53, 56, 60, 63],
-          [40, 52, 56, 59, 62], // E7
-          [51, 55, 58, 62, 65]
-        ]
-      },
-      "G": {
-        keyLabel: "G Key",
-        stdProg: 'Am7 → <span class="highlight">D7</span> → Gmaj7',
-        subProg: 'Am7 → <span class="highlight-sub">A♭7</span> → Gmaj7',
-        vStdName: "D7",
-        vSubName: "A♭7",
-        stdTones: "3rd (F♯) · ♭7th (C)",
-        subTones: "3rd (C) · ♭7th (G♭/F♯)",
-        bassStd: "A → D → G (Down a Perfect 5th)",
-        bassSub: "A → A♭ → G (Smooth Chromatic Bassline)",
-        midisStd: [
-          [45, 48, 52, 55, 59],
-          [50, 54, 59, 60, 64],
-          [43, 55, 59, 62, 66]
-        ],
-        midisSub: [
-          [45, 48, 52, 55, 59],
-          [44, 48, 52, 54, 60], // Ab7
-          [43, 55, 59, 62, 66]
-        ]
-      },
-      "D": {
-        keyLabel: "D Key",
-        stdProg: 'Em7 → <span class="highlight">A7</span> → Dmaj7',
-        subProg: 'Em7 → <span class="highlight-sub">E♭7</span> → Dmaj7',
-        vStdName: "A7",
-        vSubName: "E♭7",
-        stdTones: "3rd (C♯) · ♭7th (G)",
-        subTones: "3rd (G) · ♭7th (D♭/C♯)",
-        bassStd: "E → A → D (Down a Perfect 5th)",
-        bassSub: "E → E♭ → D (Smooth Chromatic Bassline)",
-        midisStd: [
-          [52, 55, 59, 62, 66],
-          [45, 49, 54, 55, 59],
-          [50, 54, 57, 61, 64]
-        ],
-        midisSub: [
-          [52, 55, 59, 62, 66],
-          [51, 55, 58, 61, 65], // Eb7
-          [50, 54, 57, 61, 64]
-        ]
-      }
-    };
-
-    // 5. 乐理数据：核心调式音阶
-    const NOTE_FLAT = ["C", "D♭", "D", "E♭", "E", "F", "G♭", "G", "A♭", "A", "B♭", "B"];
-    const NOTE_SHARP = ["C", "C♯", "D", "D♯", "E", "F", "F♯", "G", "G♯", "A", "A♯", "B"];
-    const MODE_KEYS = [
-      { id: "C", name: "C", midiRoot: 60, useSharp: false },
-      { id: "D", name: "D", midiRoot: 62, useSharp: true },
-      { id: "Eb", name: "E♭", midiRoot: 63, useSharp: false },
-      { id: "F", name: "F", midiRoot: 53, useSharp: false },
-      { id: "G", name: "G", midiRoot: 55, useSharp: false },
-      { id: "A", name: "A", midiRoot: 57, useSharp: true },
-      { id: "Bb", name: "B♭", midiRoot: 58, useSharp: false }
-    ];
-
-    const DATA_MODES_DEF = {
-      "dorian": {
-        name: "Dorian Mode",
-        alias: "自然小调升高6音 · Key式爵士灵魂",
-        formula: "1 - 2 - ♭3 - 4 - 5 - 6 - ♭7",
-        intervals: [0, 2, 3, 5, 7, 9, 10, 12],
-        degreeNames: ["1", "2", "♭3", "4", "5", "6", "♭7", "8"],
-        colorIndexes: [5], // 6
-        desc: "<strong>即兴首选：</strong>小调七和弦（m7）或大调 ii Chord和弦。避开了自然小调阴暗沉闷的小六度（♭6），改以明朗高贵的大六度（6），具有空灵而甘醇的调式感。<br><strong>代表曲目：</strong>Miles Davis《So What》、John Coltrane《Impressions》、Herbie Hancock《Maiden Voyage》。"
-      },
-      "mixolydian": {
-        name: "Mixolydian Mode",
-        alias: "自然Major scale with flat 7th · Dominant 7th & Blues bedrock",
-        formula: "1 - 2 - 3 - 4 - 5 - 6 - ♭7",
-        intervals: [0, 2, 4, 5, 7, 9, 10, 12],
-        degreeNames: ["1", "2", "3", "4", "5", "6", "♭7", "8"],
-        colorIndexes: [6], // ♭7
-        desc: "<strong>即兴首选：</strong>未变化的属七和弦（V7）。结合了自然大调大三度的明朗与小七度的布鲁斯倾向，是爵士、布鲁斯与摇滚交汇处最通用的即兴法宝。<br><strong>代表曲目：</strong>Herbie Hancock《Watermelon Man》、Lee Morgan《The Sidewinder》。"
-      },
-      "lydian": {
-        name: "Lydian Mode",
-        alias: "Major scale with raised 4th · Dreamy with zero Avoid Notes",
-        formula: "1 - 2 - 3 - ♯4 - 5 - 6 - 7",
-        intervals: [0, 2, 4, 6, 7, 9, 11, 12],
-        degreeNames: ["1", "2", "3", "♯4", "5", "6", "7", "8"],
-        colorIndexes: [3], // ♯4
-        desc: "<strong>即兴首选：</strong>大七和弦（maj7）或 IV 级和弦。在自然大调中第4音与3rd形成半音冲突（称为避免音 Avoid Note）；而利底亚升高半音变为 ♯4/♯11，彻底消除了冲突，带来悬浮飘逸的现代爵士声响。<br><strong>代表曲目：</strong>George Russell《The Lydian Chromatic Concept》、Wayne Shorter 作品。"
-      },
-      "altered": {
-        name: "Altered Scale (属变化音阶 / Super Locrian)",
-        alias: "All-altered tensions · Maximum modern Bebop tension",
-        formula: "1 - ♭9 - ♯9 - 3 - ♭5 - ♯5 - ♭7",
-        intervals: [0, 1, 3, 4, 6, 8, 10, 12],
-        degreeNames: ["1", "♭9", "♯9", "3", "♭5", "♯5", "♭7", "8"],
-        colorIndexes: [1, 2, 4, 5],
-        desc: "<strong>Best Over:</strong> Altered Dominant (V7alt) resolving to I. Contains ♭9, ♯9, ♭5, ♯5 for maximum tension.<br><strong>Classics:</strong> Thelonious Monk, Wayne Shorter, Chick Corea."
-      },
-      "blues": {
-        name: "Blues Scale (布鲁斯六声音阶)",
-        alias: "Classic 6-note Blues Scale · The Blue Note",
-        formula: "1 - ♭3 - 4 - ♭5 - 5 - ♭7",
-        intervals: [0, 3, 5, 6, 7, 10, 12],
-        degreeNames: ["1", "♭3", "4", "♭5", "5", "♭7", "8"],
-        colorIndexes: [3], // ♭5
-        desc: "<strong>即兴首选：</strong>12小节布鲁斯曲式、Hard Bop与 Funk 律动。降五度（♭5）是灵魂所在，None论伴奏是属和弦、小七和弦还是悬挂和弦，布鲁斯音阶总能带来原汁原味的美式草根质感。<br><strong>代表曲目：</strong>Miles Davis《All Blues》、Thelonious Monk《Blue Monk》。"
-      }
-    };
-
-    // 6. 常用爵士和弦构成库 (8种常见和弦)
-    const DATA_CHORD_FORMULAS = [
-      {
-        symbol: "Cmaj7",
-        nameZh: "Major 7th",
-        formula: "1 - 3 - 5 - 7",
-        tones: "C · E · G · B",
-        tensions: "9, ♯11, 13",
-        avoid: "11 (自然4音，与3rd小九度冲突)",
-        usage: "Tonic I or IV chord; bright, stable, and lyrical.",
-        midis: [48, 52, 55, 59, 62] // C E G B D
-      },
-      {
-        symbol: "C7",
-        nameZh: "Dominant 7th",
-        formula: "1 - 3 - 5 - ♭7",
-        tones: "C · E · G · B♭",
-        tensions: "9, 13 (unaltered) / ♭9, ♯9, ♯11, ♭13 (altered)",
-        avoid: "11 (natural 4th)",
-        usage: "V7 dominant chord with strong tritone tension (E & B♭).",
-        midis: [48, 52, 55, 58, 62] // C E G Bb D
-      },
-      {
-        symbol: "Cm7",
-        nameZh: "Minor 7th",
-        formula: "1 - ♭3 - 5 - ♭7",
-        tones: "C · E♭ · G · B♭",
-        tensions: "9, 11, 13",
-        avoid: "None (highly flexible)",
-        usage: "大调 ii Chord、vi 级、iii Chord，小调主和弦，抒情细腻",
-        midis: [48, 51, 55, 58, 62] // C Eb G Bb D
-      },
-      {
-        symbol: "Cm7(♭5)",
-        nameZh: "Half-Diminished (ø7)",
-        formula: "1 - ♭3 - ♭5 - ♭7",
-        tones: "C · E♭ · G♭ · B♭",
-        tensions: "9, 11, ♭13",
-        avoid: "None",
-        usage: "Minor iiø7 chord; dark and suspenseful.",
-        midis: [48, 51, 54, 58, 62] // C Eb Gb Bb D
-      },
-      {
-        symbol: "Cdim7",
-        nameZh: "Full Diminished 7th",
-        formula: "1 - ♭3 - ♭5 - 𝄫7 (6)",
-        tones: "C · E♭ · G♭ · A",
-        tensions: "Any whole step above chord tones (D, F, A♭, B)",
-        avoid: "None",
-        usage: "Symmetrical minor-3rd stack; great passing chord.",
-        midis: [48, 51, 54, 57, 60] // C Eb Gb A
-      },
-      {
-        symbol: "C7sus4",
-        nameZh: "7th Suspended 4th",
-        formula: "1 - 4 - 5 - ♭7",
-        tones: "C · F · G · B♭",
-        tensions: "9, 13",
-        avoid: "3rd (避免冲淡纯四度悬挂感)",
-        usage: "Common in Modal, Fusion, and Gospel; open & floating.",
-        midis: [48, 53, 55, 58, 62] // C F G Bb D
-      },
-      {
-        symbol: "C7(alt)",
-        nameZh: "Altered Dominant",
-        formula: "1 - 3 - (♭5/♯5) - ♭7 + (♭9/♯9)",
-        tones: "C · E · G♭/G♯ · B♭ · D♭/D♯",
-        tensions: "♭9, ♯9, ♯11, ♭13 (all-altered)",
-        avoid: "Natural 5th & Natural 9th",
-        usage: "Bebop climax chord pulling strongly to the tonic.",
-        midis: [48, 52, 54, 58, 61, 64] // C E Gb Bb Db Eb
-      },
-      {
-        symbol: "Cmaj9",
-        nameZh: "Major 9th",
-        formula: "1 - 3 - 5 - 7 - 9",
-        tones: "C · E · G · B · D",
-        tensions: "♯11, 13",
-        avoid: "11",
-        usage: "Richer than maj7; a Bill Evans signature voicing.",
-        midis: [48, 52, 55, 59, 62, 67] // C E G B D G
-      }
-    ];
-
-    // 7. 页面交互逻辑绑定
-    // (1) 选项卡切换
-    const tabButtons = document.querySelectorAll('.theory-tab-btn');
-    const tabPanels = document.querySelectorAll('.theory-tab-panel');
-
-    tabButtons.forEach(btn => {
-      btn.addEventListener('click', () => {
-        tabButtons.forEach(b => {
-          b.classList.remove('active');
-          b.setAttribute('aria-selected', 'false');
-        });
-        tabPanels.forEach(p => p.classList.remove('active'));
-
-        btn.classList.add('active');
-        btn.setAttribute('aria-selected', 'true');
-        const targetId = btn.getAttribute('data-tab');
-        const targetPanel = document.getElementById(targetId);
-        if (targetPanel) {
-          targetPanel.classList.add('active');
-        }
-      });
-    });
-
-    // (2) TAB 1: ii-V-I 走向交互
-    let is251Major = true;
-    let currentKey251 = "C";
-    const keyList251 = ["C", "F", "Bb", "Eb", "Ab", "Db", "G", "D", "A", "E"];
-    const keyDisplayMap = { "C": "C", "F": "F", "Bb": "B♭", "Eb": "E♭", "Ab": "A♭", "Db": "D♭", "G": "G", "D": "D", "A": "A", "E": "E" };
-
-    const keySelector251 = document.getElementById('keySelector251');
-    const btnModeMajor = document.getElementById('btnModeMajor');
-    const btnModeMinor = document.getElementById('btnModeMinor');
-
-    function renderKeyButtons251() {
-      if (!keySelector251) return;
-      keySelector251.innerHTML = "";
-      keyList251.forEach(k => {
-        const btn = document.createElement('button');
-        btn.className = `key-btn ${k === currentKey251 ? 'active' : ''}`;
-        btn.textContent = keyDisplayMap[k];
-        btn.setAttribute('data-key', k);
-        btn.addEventListener('click', () => {
-          currentKey251 = k;
-          updateKeyButtons251();
-          updateView251();
-        });
-        keySelector251.appendChild(btn);
-      });
-    }
-
-    function updateKeyButtons251() {
-      if (!keySelector251) return;
-      keySelector251.querySelectorAll('.key-btn').forEach(btn => {
-        btn.classList.toggle('active', btn.getAttribute('data-key') === currentKey251);
-      });
-    }
-
-    function updateView251() {
-      const dataset = is251Major ? DATA_MAJOR_251 : DATA_MINOR_251;
-      const data = dataset[currentKey251] || dataset["C"];
-
-      // Update Card II
-      document.getElementById('nameChordII').textContent = data.ii.name;
-      document.getElementById('tonesChordII').textContent = data.ii.tones;
-      document.getElementById('formulaChordII').textContent = data.ii.formula;
-      document.getElementById('voicingAChordII').textContent = data.ii.voicingA;
-      document.getElementById('voicingBChordII').textContent = data.ii.voicingB;
-      document.getElementById('tagChordII').textContent = is251Major ? "ii Chord" : "iiø7 (Half-Dim)";
-      document.getElementById('funcChordII').textContent = is251Major ? "Pre-dominant (Subdominant)" : "Minor Pre-dominant (iiø7)";
-
-      // Update Card V
-      document.getElementById('nameChordV').textContent = data.V.name;
-      document.getElementById('tonesChordV').textContent = data.V.tones;
-      document.getElementById('formulaChordV').textContent = data.V.formula;
-      document.getElementById('voicingAChordV').textContent = data.V.voicingA;
-      document.getElementById('voicingBChordV').textContent = data.V.voicingB;
-      document.getElementById('tagChordV').textContent = is251Major ? "V7 (Dominant)" : "V7(alt) Altered";
-      document.getElementById('funcChordV').textContent = is251Major ? "Dominant Tension (Tritone)" : "Altered Dominant Tension (V7alt)";
-
-      // Update Card I
-      document.getElementById('nameChordI').textContent = data.I.name;
-      document.getElementById('tonesChordI').textContent = data.I.tones;
-      document.getElementById('formulaChordI').textContent = data.I.formula;
-      document.getElementById('voicingAChordI').textContent = data.I.voicingA;
-      document.getElementById('voicingBChordI').textContent = data.I.voicingB;
-      document.getElementById('tagChordI').textContent = is251Major ? "Imaj7 (Tonic)" : "im7 (Minor Tonic)";
-      document.getElementById('funcChordI').textContent = is251Major ? "Tonic Resolution (Imaj7)" : "Minor Tonic Resolution (im7)";
-
-      // Update Insight Note
-      const insight = document.getElementById('insight251');
-      if (insight) {
-        if (is251Major) {
-          insight.innerHTML = `<strong>乐理要诀：</strong> Major ii-V-I 是爵士乐的基石（《Autumn Leaves》《Tune Up》《Satin Doll》）。采用<strong>None根音把位（Rootless Voicing）</strong>时，双手演奏 3、7 音（骨干导音）与 9、13 音（色彩引伸音），既通透又把丰厚低频留给贝斯手。`;
-        } else {
-          insight.innerHTML = `<strong>乐理要诀：</strong> Minor iiø7 - V7alt - im7 充满张力与忧郁感。iiø7（m7♭5）自带降五度暗色，V7alt 则密集堆叠 ♭9、♭13 等变化音，当最终滑落进 im7 时，具有令人动容的宣泄感！`;
-        }
-      }
-    }
-
-    if (btnModeMajor && btnModeMinor) {
-      btnModeMajor.addEventListener('click', () => {
-        is251Major = true;
-        btnModeMajor.classList.add('active');
-        btnModeMinor.classList.remove('active');
-        updateView251();
-      });
-      btnModeMinor.addEventListener('click', () => {
-        is251Major = false;
-        btnModeMinor.classList.add('active');
-        btnModeMajor.classList.remove('active');
-        updateView251();
-      });
-    }
-
-    // 单个和弦卡片点击试听
-    const cardChordII = document.getElementById('cardChordII');
-    const cardChordV = document.getElementById('cardChordV');
-    const cardChordI = document.getElementById('cardChordI');
-
-    function flashCard(cardEl, duration = 1200) {
-      if (!cardEl) return;
-      cardEl.classList.add('playing');
-      setTimeout(() => cardEl.classList.remove('playing'), duration);
-    }
-
-    if (cardChordII) {
-      cardChordII.addEventListener('click', () => {
-        const dataset = is251Major ? DATA_MAJOR_251 : DATA_MINOR_251;
-        playPolyChord(dataset[currentKey251].ii.midis, 1.3);
-        flashCard(cardChordII, 1300);
-      });
-    }
-    if (cardChordV) {
-      cardChordV.addEventListener('click', () => {
-        const dataset = is251Major ? DATA_MAJOR_251 : DATA_MINOR_251;
-        playPolyChord(dataset[currentKey251].V.midis, 1.3);
-        flashCard(cardChordV, 1300);
-      });
-    }
-    if (cardChordI) {
-      cardChordI.addEventListener('click', () => {
-        const dataset = is251Major ? DATA_MAJOR_251 : DATA_MINOR_251;
-        playPolyChord(dataset[currentKey251].I.midis, 1.6);
-        flashCard(cardChordI, 1600);
-      });
-    }
-
-    // 连续播放 ii-V-I 走向
-    const btnPlayProg251 = document.getElementById('btnPlayProg251');
-    if (btnPlayProg251) {
-      btnPlayProg251.addEventListener('click', () => {
-        const dataset = is251Major ? DATA_MAJOR_251 : DATA_MINOR_251;
-        const d = dataset[currentKey251];
-
-        // ii Chord (0s)
-        playPolyChord(d.ii.midis, 1.15, 0, () => flashCard(cardChordII, 1100));
-        // V Chord (1.1s)
-        playPolyChord(d.V.midis, 1.15, 1.1, () => flashCard(cardChordV, 1100));
-        // I Chord (2.2s)
-        playPolyChord(d.I.midis, 1.8, 2.2, () => flashCard(cardChordI, 1800));
-      });
-    }
-
-    // (3) TAB 2: 三全音替代对比交互
-    let currentKeyTritone = "C";
-    const keyListTritone = ["C", "F", "Bb", "Eb", "G", "D"];
-    const keySelectorTritone = document.getElementById('keySelectorTritone');
-
-    function renderKeyButtonsTritone() {
-      if (!keySelectorTritone) return;
-      keySelectorTritone.innerHTML = "";
-      keyListTritone.forEach(k => {
-        const btn = document.createElement('button');
-        btn.className = `key-btn ${k === currentKeyTritone ? 'active' : ''}`;
-        btn.textContent = keyDisplayMap[k];
-        btn.setAttribute('data-key', k);
-        btn.addEventListener('click', () => {
-          currentKeyTritone = k;
-          updateKeyButtonsTritone();
-          updateViewTritone();
-        });
-        keySelectorTritone.appendChild(btn);
-      });
-    }
-
-    function updateKeyButtonsTritone() {
-      if (!keySelectorTritone) return;
-      keySelectorTritone.querySelectorAll('.key-btn').forEach(btn => {
-        btn.classList.toggle('active', btn.getAttribute('data-key') === currentKeyTritone);
-      });
-    }
-
-    function updateViewTritone() {
-      const data = DATA_TRITONE[currentKeyTritone] || DATA_TRITONE["C"];
-
-      const stdProgEl = document.getElementById('tritoneProgStd');
-      const subProgEl = document.getElementById('tritoneProgSub');
-      if (stdProgEl) stdProgEl.innerHTML = data.stdProg;
-      if (subProgEl) subProgEl.innerHTML = data.subProg;
-
-      const stdListEl = document.getElementById('tritoneListStd');
-      if (stdListEl) {
-        stdListEl.innerHTML = `
-          <li><strong>Dominant Core:</strong> <span class="std-v-name">${data.vStdName}</span> contains <strong>${data.stdTones}</strong> forming a tense tritone interval.</li>
-          <li><strong>Bassline:</strong> ${data.bassStd}。</li>
-          <li><strong>Resolution:</strong> Guide tones resolve by half-step to the tonic root and 3rd.</li>
-        `;
-      }
-
-      const subListEl = document.getElementById('tritoneListSub');
-      if (subListEl) {
-        subListEl.innerHTML = `
-          <li><strong>Enharmonic Magic:</strong> <span class="sub-v-name">${data.vSubName}</span> contains <strong>${data.subTones}</strong> shares the exact same tritone as ${data.vStdName} —only their 3rd and ♭7th roles swap!</li>
-          <li><strong>Bassline:</strong> ${data.bassSub}。</li>
-          <li><strong>Style:</strong> A signature reharmonization technique of Bebop and Cool Jazz masters.</li>
-        `;
-      }
-    }
-
-    const btnPlayTritoneStd = document.getElementById('btnPlayTritoneStd');
-    const btnPlayTritoneSub = document.getElementById('btnPlayTritoneSub');
-
-    if (btnPlayTritoneStd) {
-      btnPlayTritoneStd.addEventListener('click', () => {
-        const data = DATA_TRITONE[currentKeyTritone];
-        playPolyChord(data.midisStd[0], 1.1, 0);
-        playPolyChord(data.midisStd[1], 1.1, 1.05);
-        playPolyChord(data.midisStd[2], 1.8, 2.1);
-      });
-    }
-
-    if (btnPlayTritoneSub) {
-      btnPlayTritoneSub.addEventListener('click', () => {
-        const data = DATA_TRITONE[currentKeyTritone];
-        playPolyChord(data.midisSub[0], 1.1, 0);
-        playPolyChord(data.midisSub[1], 1.1, 1.05);
-        playPolyChord(data.midisSub[2], 1.8, 2.1);
-      });
-    }
-
-    // (4) TAB 3: 核心调式交互
-    let currentModeId = "dorian";
-    let currentModeKeyId = "D";
-
-    const modeTypeSelector = document.getElementById('modeTypeSelector');
-    const keySelectorModes = document.getElementById('keySelectorModes');
-
-    if (modeTypeSelector) {
-      modeTypeSelector.querySelectorAll('.mode-select-btn').forEach(btn => {
-        btn.addEventListener('click', () => {
-          modeTypeSelector.querySelectorAll('.mode-select-btn').forEach(b => b.classList.remove('active'));
-          btn.classList.add('active');
-          currentModeId = btn.getAttribute('data-mode');
-          updateViewModes();
-        });
-      });
-    }
-
-    function renderKeyButtonsModes() {
-      if (!keySelectorModes) return;
-      keySelectorModes.innerHTML = "";
-      MODE_KEYS.forEach(k => {
-        const btn = document.createElement('button');
-        btn.className = `key-btn ${k.id === currentModeKeyId ? 'active' : ''}`;
-        btn.textContent = k.name;
-        btn.setAttribute('data-key', k.id);
-        btn.addEventListener('click', () => {
-          currentModeKeyId = k.id;
-          updateKeyButtonsModes();
-          updateViewModes();
-        });
-        keySelectorModes.appendChild(btn);
-      });
-    }
-
-    function updateKeyButtonsModes() {
-      if (!keySelectorModes) return;
-      keySelectorModes.querySelectorAll('.key-btn').forEach(btn => {
-        btn.classList.toggle('active', btn.getAttribute('data-key') === currentModeKeyId);
-      });
-    }
-
-    function getScaleMidisAndNames(modeDef, keyObj) {
-      const names = keyObj.useSharp ? NOTE_SHARP : NOTE_FLAT;
-      const rootMidi = keyObj.midiRoot;
-      const rootBaseIndex = names.indexOf(keyObj.name.replace('♭', 'b').replace('♯', '#')) !== -1
-        ? names.indexOf(keyObj.name.replace('♭', 'b').replace('♯', '#'))
-        : (keyObj.id === 'Eb' ? 3 : (keyObj.id === 'Bb' ? 10 : 0));
-
-      const midis = [];
-      const noteNames = [];
-
-      modeDef.intervals.forEach((interval) => {
-        const midi = rootMidi + interval;
-        midis.push(midi);
-        const noteIdx = (names.indexOf(keyObj.name) + interval) % 12;
-        noteNames.push(names[noteIdx >= 0 ? noteIdx : (noteIdx + 12)]);
-      });
-
-      return { midis, noteNames };
-    }
-
-    function updateViewModes() {
-      const modeDef = DATA_MODES_DEF[currentModeId];
-      const keyObj = MODE_KEYS.find(k => k.id === currentModeKeyId) || MODE_KEYS[0];
-      const { midis, noteNames } = getScaleMidisAndNames(modeDef, keyObj);
-
-      const nameEl = document.getElementById('displayScaleName');
-      const aliasEl = document.getElementById('displayScaleAlias');
-      const formulaEl = document.getElementById('displayScaleFormula');
-      const usageEl = document.getElementById('scaleUsageDesc');
-      const rowEl = document.getElementById('scaleDegreesRow');
-
-      if (nameEl) nameEl.textContent = `${keyObj.name} ${modeDef.name}`;
-      if (aliasEl) aliasEl.textContent = modeDef.alias;
-      if (formulaEl) formulaEl.textContent = modeDef.formula;
-      if (usageEl) usageEl.innerHTML = modeDef.desc;
-
-      if (rowEl) {
-        rowEl.innerHTML = "";
-        noteNames.forEach((noteName, idx) => {
-          const isColor = modeDef.colorIndexes.includes(idx);
-          const degreeName = modeDef.degreeNames[idx] || (idx + 1);
-          const node = document.createElement('div');
-          node.className = `scale-note-node ${isColor ? 'color-node' : ''}`;
-          node.id = `scaleNode-${idx}`;
-          node.innerHTML = `
-            <span class="scale-node-degree">${degreeName}${isColor ? ' ★' : ''}</span>
-            <span class="scale-node-name">${noteName}</span>
-          `;
-          node.addEventListener('click', () => {
-            playPolyChord([midis[idx]], 0.8, 0);
-            node.classList.add('playing');
-            setTimeout(() => node.classList.remove('playing'), 800);
-          });
-          rowEl.appendChild(node);
-        });
-      }
-    }
-
-    const btnPlayScale = document.getElementById('btnPlayScale');
-    if (btnPlayScale) {
-      btnPlayScale.addEventListener('click', () => {
-        const modeDef = DATA_MODES_DEF[currentModeId];
-        const keyObj = MODE_KEYS.find(k => k.id === currentModeKeyId) || MODE_KEYS[0];
-        const { midis } = getScaleMidisAndNames(modeDef, keyObj);
-
-        playScaleArpeggio(midis, 0.24, 0.55, (stepIdx) => {
-          document.querySelectorAll('.scale-note-node').forEach((node, i) => {
-            node.classList.toggle('playing', i === stepIdx);
-          });
-        });
-      });
-    }
-
-    // (5) TAB 4: 常用爵士和弦构成矩阵
-    function renderChordFormulaGrid() {
-      const grid = document.getElementById('chordFormulaGrid');
-      if (!grid) return;
-      grid.innerHTML = "";
-
-      DATA_CHORD_FORMULAS.forEach((item, idx) => {
-        const card = document.createElement('div');
-        card.className = "formula-card";
-        card.id = `formulaCard-${idx}`;
-        card.innerHTML = `
-          <div class="formula-header">
-            <span class="formula-title">${item.symbol}</span>
-            <span class="formula-zh-name">${item.nameZh}</span>
-          </div>
-          <div class="formula-row"><strong>Formula:</strong> ${item.formula}</div>
-          <div class="formula-row"><strong>In C:</strong> ${item.tones}</div>
-          <div class="formula-row"><strong>Tensions:</strong> <span class="tension-tag">${item.tensions}</span></div>
-          <div class="formula-row"><strong>Avoid Note:</strong> <span class="avoid-tag">${item.avoid}</span></div>
-          <div class="formula-row" style="font-size: 11.5px; color: #8ea5ce; margin-top: 6px;">${item.usage}</div>
-          <div style="text-align: right; margin-top: 8px;">
-            <span style="font-size: 11px; color: #9db8e8;">🔊 Click to Audition和弦声响</span>
-          </div>
-        `;
-        card.addEventListener('click', () => {
-          playPolyChord(item.midis, 1.4);
-          card.classList.add('playing');
-          setTimeout(() => card.classList.remove('playing'), 1400);
-        });
-        grid.appendChild(card);
-      });
-    }
-
-    // 初始化所有子模块
-    renderKeyButtons251();
-    updateView251();
-
-    renderKeyButtonsTritone();
-    updateViewTritone();
-
-    renderKeyButtonsModes();
-    updateViewModes();
-
-    renderChordFormulaGrid();
-  })();
-
 
   // ==========================================
   // 专栏六：爵士黑话、大师轶事与标准曲速查交互逻辑
@@ -4214,18 +2521,18 @@
         levelText: "🥉 Bronze",
         levelClass: "level-bronze",
         form: "32-Bar AABC Form",
-        key: "G Minor / B♭ Major (调号两降)",
+        key: "G Minor / B♭ Major (2 Flats)",
         tempo: "Medium Swing ~ 120-140 BPM",
-        points: "<strong>排练必修考点：</strong>最经典的大调 ii-V-I 与关系小调 iiø7-V7-i 的None缝切换。新手乐手通关的第一首入门圣经！"
+        points: "<strong>Key Focus:</strong> Seamless transition between Major ii-V-I and relative Minor iiø7-V7-i. Every jazz beginner's essential first standard!"
       },
       {
-        name: "C Jam Blues (C Key布鲁斯)",
+        name: "C Jam Blues",
         composer: "Duke Ellington",
         level: "bronze",
         levelText: "🥉 Bronze",
         levelClass: "level-bronze",
         form: "12-Bar Standard Blues",
-        key: "C Key (C7 - F7 - G7 框架)",
+        key: "Key of C (C7 - F7 - G7)",
         tempo: "Medium / Up Swing ~ 130-180 BPM",
         points: "<strong>Key Focus:</strong> A two-note melody (G & C) that puts pure focus on rhythm, time feel, and blues phrasing."
       },
@@ -4247,9 +2554,9 @@
         levelText: "🥈 Silver",
         levelClass: "level-silver",
         form: "16-Bar Compact Form",
-        key: "C Minor 转向 D♭ Major",
+        key: "C Minor modulating to D♭ Major",
         tempo: "Bossa Nova ~ 130-150 BPM",
-        points: "<strong>排练必修考点：</strong>前 8 小节 C Minor，第 9-12 小节突然半音离调到 D♭ Major ii-V-I，再切回 C Minor。拉美律动与转调控制首选。"
+        points: "<strong>Key Focus:</strong> Smooth Bossa Nova groove with a sudden half-step modulation from C Minor to D♭ Major in bars 9–12."
       },
       {
         name: "Fly Me to the Moon",
@@ -4342,6 +2649,18 @@
     }
 
     renderStandards();
+  })();
+
+  
+  (function initBackToTop() {
+    const btn = document.getElementById('backToTopBtn');
+    if (!btn) return;
+    window.addEventListener('scroll', () => {
+      btn.classList.toggle('visible', window.scrollY > 360);
+    }, { passive: true });
+    btn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
   })();
 
   </script>
