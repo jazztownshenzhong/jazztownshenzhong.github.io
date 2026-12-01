@@ -1,15 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#132552"/>
-      <stop offset="100%" stop-color="#070f24"/>
-    </linearGradient>
-    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ffe08a"/>
-      <stop offset="100%" stop-color="#e5a93c"/>
+    <linearGradient id="bnBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#11265c"/>
+      <stop offset="100%" stop-color="#060d22"/>
     </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
-  <rect x="3" y="3" width="58" height="58" rx="11" fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.65"/>
-  <text x="32" y="42" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="url(#gold)" letter-spacing="1">JT</text>
+  <!-- 圆形深蓝底，完美贴合浏览器圆形快捷方式 -->
+  <circle cx="32" cy="32" r="31" fill="url(#bnBg)"/>
+  <circle cx="32" cy="32" r="29.5" fill="none" stroke="#9db8e8" stroke-opacity="0.22" stroke-width="1"/>
+  <!-- Blue Note 极简几何钢琴白键（带轻微切分律动感） -->
+  <rect x="15" y="18" width="7.5" height="29" rx="1.8" fill="#eaf1ff"/>
+  <rect x="24" y="18" width="7.5" height="29" rx="1.8" fill="#eaf1ff"/>
+  <rect x="33" y="18" width="7.5" height="29" rx="1.8" fill="#eaf1ff"/>
+  <rect x="42" y="18" width="7.5" height="29" rx="1.8" fill="#9db8e8"/>
+  <!-- 几何黑键（深海蓝切分块 + 暖金爵士蓝调点缀） -->
+  <rect x="20.4" y="17.5" width="5.4" height="17" rx="1.2" fill="#07112b"/>
+  <rect x="29.4" y="17.5" width="5.4" height="17" rx="1.2" fill="#07112b"/>
+  <rect x="38.4" y="17.5" width="5.4" height="17" rx="1.2" fill="#ffcc66"/>
+  <!-- 顶部克制的 Blue Note 蓝调色条 -->
+  <rect x="15" y="13" width="34.5" height="2.4" rx="1.2" fill="#9db8e8" opacity="0.75"/>
 </svg>
