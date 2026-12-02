@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1024" height="1024">
+  <defs>
+    <radialGradient id="navyRadial" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#17357a"/>
+      <stop offset="55%" stop-color="#0b1a42"/>
+      <stop offset="100%" stop-color="#050c21"/>
+    </radialGradient>
+    <linearGradient id="navyLinear" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#122961"/>
+      <stop offset="55%" stop-color="#091536"/>
+      <stop offset="100%" stop-color="#040a1c"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe7a3"/>
+      <stop offset="48%" stop-color="#f2c464"/>
+      <stop offset="100%" stop-color="#c9912b"/>
+    </linearGradient>
+    <linearGradient id="catGrad" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#f5f8ff"/>
+      <stop offset="65%" stop-color="#dbe7fd"/>
+      <stop offset="100%" stop-color="#afc5ec"/>
+    </linearGradient>
+    <linearGradient id="iceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cfe0ff"/>
+      <stop offset="100%" stop-color="#88a9e0"/>
+    </linearGradient>
+    <path id="topArc" d="M 69 224 A 190 190 0 0 1 443 224"/>
+    <path id="bottomArc" d="M 62 292 A 198 198 0 0 0 450 292"/>
+  </defs>
+  <circle cx="256" cy="256" r="244" fill="url(#navyRadial)"/>
+  <circle cx="256" cy="256" r="240" fill="none" stroke="url(#goldGrad)" stroke-width="3.2" opacity="0.9"/>
+  <circle cx="256" cy="256" r="231" fill="none" stroke="#9db8e8" stroke-width="1.2" opacity="0.45"/>
+  <circle cx="256" cy="256" r="168" fill="none" stroke="url(#goldGrad)" stroke-width="1.6" opacity="0.55"/>
+  <circle cx="256" cy="256" r="162" fill="none" stroke="#9db8e8" stroke-width="0.9" stroke-dasharray="3 5" opacity="0.4"/>
+
+  <text x="58" y="263" text-anchor="middle" font-size="18" fill="url(#goldGrad)">✦</text>
+  <text x="454" y="263" text-anchor="middle" font-size="18" fill="url(#goldGrad)">✦</text>
+
+  <text font-family="'Playfair Display', 'Georgia', 'Times New Roman', serif" font-size="38" font-weight="700" letter-spacing="8" fill="#eef4ff" text-anchor="middle">
+    <textPath href="#topArc" startOffset="50%">JAZZTOWN</textPath>
+  </text>
+  <text font-family="'Playfair Display', 'Georgia', 'Times New Roman', serif" font-size="16.5" font-weight="600" letter-spacing="3.2" fill="url(#goldGrad)" text-anchor="middle">
+    <textPath href="#bottomArc" startOffset="50%">SHENZHEN MIDDLE SCHOOL · EST. 2026</textPath>
+  </text>
+
+  <g transform="translate(256, 256) scale(0.94) translate(-256, -264)">
+  <g id="jazz-illustration">
+    <!-- Subtle inner halo -->
+    <circle cx="256" cy="254" r="118" fill="#234ba6" opacity="0.2"/>
+
+    <!-- Tail curving gracefully left -->
+    <path d="M 197 322
+             C 154 322, 144 287, 156 265
+             C 164 251, 178 256, 174 268
+             C 170 278, 166 298, 198 304 Z"
+          fill="url(#catGrad)"/>
+
+    <!-- Sitting Cat Body & Head -->
+    <path d="M 192 326
+             C 188 286, 196 250, 212 228
+             C 208 214, 206 196, 210 184
+             L 220 196
+             C 226 193, 234 193, 240 196
+             L 251 182
+             C 255 194, 253 206, 250 212
+             C 256 218, 259 224, 257 229
+             C 254 235, 247 236, 243 238
+             C 246 254, 249 278, 249 326 Z"
+          fill="url(#catGrad)"/>
+
+    <!-- Cute Cat Ears detail, Squinting Eye & Whiskers -->
+    <path d="M 213 190 L 218 198 L 211 198 Z" fill="#0b1a42" opacity="0.55"/>
+    <path d="M 248 189 L 243 198 L 250 197 Z" fill="#0b1a42" opacity="0.55"/>
+    <path d="M 237 215 Q 243 212 248 215" fill="none" stroke="#081330" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M 231 224 L 217 222 M 231 228 L 218 231" stroke="#081330" stroke-width="1.4" stroke-linecap="round" opacity="0.65"/>
+
+    <!-- Stylish Tilted Jazz Fedora Hat -->
+    <g transform="translate(229, 187) rotate(-13)">
+      <path d="M -20 2 L -14 -20 C -11 -24, -4 -22, 0 -20 C 4 -22, 11 -24, 14 -20 L 20 2 Z"
+            fill="#07112b" stroke="#9db8e8" stroke-width="1.3"/>
+      <path d="M -18.8 -3 L 18.8 -3 L 19.6 2 L -19.6 2 Z" fill="url(#goldGrad)"/>
+      <path d="M -32 3 Q 0 -1 32 4 Q 0 8 -32 3 Z" fill="#07112b" stroke="#9db8e8" stroke-width="1.3"/>
+    </g>
+
+    <!-- Champagne Gold Alto Saxophone -->
+    <g id="saxophone">
+      <path d="M 254 226 L 265 224 C 276 222, 281 229, 283 240 L 298 302
+               C 302 318, 322 318, 326 300 L 330 282 L 343 284 L 336 308
+               C 329 332, 294 333, 287 306 L 275 244 C 273 234, 268 230, 262 231 L 254 231 Z"
+            fill="url(#goldGrad)"/>
+      <path d="M 325 284 L 319 272 C 329 266, 344 268, 353 277 L 342 287 Z"
+            fill="url(#goldGrad)"/>
+      <ellipse cx="336" cy="276" rx="15.5" ry="4.5" transform="rotate(14 336 276)"
+               fill="#593a0b" stroke="#ffe7a3" stroke-width="1.5"/>
+      <circle cx="284" cy="256" r="2.2" fill="#eef4ff"/>
+      <circle cx="287" cy="267" r="2.2" fill="#eef4ff"/>
+      <circle cx="290" cy="278" r="2.2" fill="#eef4ff"/>
+      <circle cx="293" cy="289" r="2.2" fill="#eef4ff"/>
+    </g>
+
+    <!-- Smooth Curved Cat Forearm & Soft Paw Holding the Saxophone -->
+    <path d="M 244 262 C 258 267, 270 271, 279 271 C 285 271, 286 279, 279 280 C 268 281, 255 277, 243 272 Z"
+          fill="url(#catGrad)"/>
+
+    <!-- Floating Musical Notes & Sparkles -->
+    <g transform="translate(332, 212) rotate(-8)">
+      <ellipse cx="0" cy="30" rx="6.2" ry="4.5" transform="rotate(-22 0 30)" fill="url(#goldGrad)"/>
+      <ellipse cx="20" cy="25" rx="6.2" ry="4.5" transform="rotate(-22 20 25)" fill="url(#goldGrad)"/>
+      <path d="M 5 29 L 5 4 L 25 -1 L 25 24" fill="none" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 5 4 L 25 -1 L 25 5 L 5 10 Z" fill="url(#goldGrad)"/>
+    </g>
+    <g transform="translate(362, 180) rotate(6)">
+      <ellipse cx="0" cy="22" rx="5.2" ry="3.8" transform="rotate(-22 0 22)" fill="url(#iceGrad)"/>
+      <path d="M 4.2 21 L 4.2 0 C 10 3, 14 7, 13 13 C 11 9, 8 7, 4.2 6" fill="none" stroke="url(#iceGrad)" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+    <path d="M 314 234 L 316 239 L 321 241 L 316 243 L 314 248 L 312 243 L 307 241 L 312 239 Z" fill="#ffe7a3" opacity="0.9"/>
+    <path d="M 164 218 L 165.5 222 L 169.5 223.5 L 165.5 225 L 164 229 L 162.5 225 L 158.5 223.5 L 162.5 222 Z" fill="#9db8e8" opacity="0.8"/>
+
+    <!-- Minimalist Piano Keys Base Strip -->
+    <g id="piano-keys">
+      <rect x="166" y="324" width="180" height="44" rx="5" fill="#060e24" stroke="#9db8e8" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="170" y="327" width="17.2" height="37" rx="2" fill="#f0f5ff"/>
+      <rect x="189.2" y="327" width="17.2" height="37" rx="2" fill="#f0f5ff"/>
+      <rect x="208.4" y="327" width="17.2" height="37" rx="2" fill="#f0f5ff"/>
+      <rect x="227.6" y="327" width="17.2" height="37" rx="2" fill="#f0f5ff"/>
+      <rect x="246.8" y="327" width="17.2" height="37" rx="2" fill="#f0f5ff"/>
+      <rect x="266.0" y="327" width="17.2" height="37" rx="2" fill="#f0f5ff"/>
+      <rect x="285.2" y="327" width="17.2" height="37" rx="2" fill="#f0f5ff"/>
+      <rect x="304.4" y="327" width="17.2" height="37" rx="2" fill="#f0f5ff"/>
+      <rect x="323.6" y="327" width="17.2" height="37" rx="2" fill="#dce8ff"/>
+      <rect x="182.2" y="327" width="11.6" height="22" rx="1.6" fill="#081330" stroke="#1e3c82" stroke-width="0.8"/>
+      <rect x="201.4" y="327" width="11.6" height="22" rx="1.6" fill="#081330" stroke="#1e3c82" stroke-width="0.8"/>
+      <rect x="239.8" y="327" width="11.6" height="22" rx="1.6" fill="#081330" stroke="#1e3c82" stroke-width="0.8"/>
+      <rect x="259.0" y="327" width="11.6" height="22" rx="1.6" fill="#081330" stroke="#1e3c82" stroke-width="0.8"/>
+      <rect x="278.2" y="327" width="11.6" height="22" rx="1.6" fill="#081330" stroke="#1e3c82" stroke-width="0.8"/>
+      <rect x="316.6" y="327" width="11.6" height="22" rx="1.6" fill="#081330" stroke="#1e3c82" stroke-width="0.8"/>
+    </g>
+  </g>
+  </g>
+</svg>
