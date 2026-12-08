@@ -396,6 +396,66 @@
     }
   }
 
+  /* 首页极简大师随机金句 */
+  .hero-quote {
+    margin-top: 28px;
+    max-width: 540px;
+    padding-left: 16px;
+    border-left: 2px solid rgba(243, 201, 107, .55);
+  }
+  .hero-quote-text {
+    font-size: 15px;
+    font-style: italic;
+    line-height: 1.7;
+    color: rgba(232, 238, 251, .86);
+    text-shadow: 0 2px 14px rgba(0, 0, 0, .55);
+    transition: opacity .22s ease;
+  }
+  .hero-quote-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 8px;
+  }
+  .hero-quote-author {
+    font-size: 12.5px;
+    letter-spacing: .06em;
+    color: rgba(243, 201, 107, .85);
+    transition: opacity .22s ease;
+  }
+  .hero-quote-next {
+    background: none;
+    border: none;
+    padding: 2px 4px;
+    color: rgba(157, 184, 232, .62);
+    font-size: 12px;
+    font-family: inherit;
+    letter-spacing: .04em;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    transition: color .2s ease;
+  }
+  .hero-quote-next svg {
+    transition: transform .35s ease;
+  }
+  .hero-quote-next:hover {
+    color: #f3c96b;
+  }
+  .hero-quote-next:hover svg {
+    transform: rotate(180deg);
+  }
+  @media (max-width: 768px) {
+    .hero-quote {
+      margin-top: 18px;
+      max-width: 100%;
+      padding-left: 12px;
+    }
+    .hero-quote-text { font-size: 13.5px; line-height: 1.6; }
+    .hero-quote-author { font-size: 11.5px; }
+  }
+
 </style>
 <link rel="stylesheet" href="site-fixes.css">
 </head>
@@ -441,6 +501,16 @@
   <div class="hero">
     <div class="eyebrow">Shenzhen Middle School</div>
     <h1><span class="line1"><span class="l1">深圳中学</span> <span class="l2">JazzTown</span></span><br><span class="l3">爵士乐俱乐部</span><span class="en">JAZZTOWN JAZZ CLUB OF SHENZHEN MIDDLE SCHOOL</span></h1>
+    <div class="hero-quote" aria-live="polite">
+      <p class="hero-quote-text" id="heroQuoteText">“不要害怕犯错。在爵士乐里根本没有错误这回事。”</p>
+      <div class="hero-quote-meta">
+        <span class="hero-quote-author" id="heroQuoteAuthor">— Miles Davis</span>
+        <button type="button" class="hero-quote-next" id="heroQuoteNext" aria-label="换一句大师金句" title="换一句">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 2v6h-6"/><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M3 22v-6h6"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/></svg>
+          换一句
+        </button>
+      </div>
+    </div>
   </div>
   <a href="intro.html" class="club-emblem" aria-label="深圳中学 JazzTown 爵士乐俱乐部徽标" title="深圳中学 JazzTown 爵士乐俱乐部">
     <img src="images/jazztown-emblem.png" alt="深圳中学 JazzTown 爵士乐俱乐部正式社徽">
@@ -484,6 +554,46 @@
         });
       }
     });
+    (function initHeroQuote() {
+      const QUOTES = [
+        { text: '“不要害怕犯错。在爵士乐里根本没有错误这回事。”', author: 'Miles Davis' },
+        { text: '“我花了一整辈子的时间，才学会哪些音不要去弹。”', author: 'Dizzy Gillespie' },
+        { text: '“如果你用恰当的自信弹出一个错音，它就是对的音。”', author: 'Thelonious Monk' },
+        { text: '“如果你非得问爵士乐到底是什么，那你永远也不会懂得它。”', author: 'Louis Armstrong' },
+        { text: '“熟练掌握你的乐器，吃透所有的乐理，然后把那些规矩全忘掉，痛快去吹吧。”', author: 'Charlie Parker' },
+        { text: '“爵士乐不在于你演奏了什么，而在于你如何将它演奏出来。”', author: 'Duke Ellington' },
+        { text: '“简约是最难企及的境界，因为那需要绝对的克制与自律。”', author: 'Bill Evans' },
+        { text: '“只要足够真诚，哪怕是一根鞋带你也能吹出音乐。”', author: 'John Coltrane' },
+        { text: '“所谓天才，就是最像他自己本色的人。”', author: 'Thelonious Monk' },
+        { text: '“爵士是唯一的音乐：同一个音符夜复一夜被奏响，每一次都焕发出不同的生命。”', author: 'Ornette Coleman' },
+        { text: '“爵士乐的全部意义，就在于全然活在当下这一刻。”', author: 'Herbie Hancock' },
+        { text: '“爵士乐不只是音乐，它是一种生活方式，一种存在的状态。”', author: 'Nina Simone' }
+      ];
+      const textEl = document.getElementById('heroQuoteText');
+      const authorEl = document.getElementById('heroQuoteAuthor');
+      const nextBtn = document.getElementById('heroQuoteNext');
+      if (!textEl || !authorEl || !nextBtn) return;
+
+      let idx = Math.floor(Math.random() * QUOTES.length);
+      textEl.textContent = QUOTES[idx].text;
+      authorEl.textContent = '— ' + QUOTES[idx].author;
+
+      nextBtn.addEventListener('click', () => {
+        let nextIdx;
+        do {
+          nextIdx = Math.floor(Math.random() * QUOTES.length);
+        } while (nextIdx === idx && QUOTES.length > 1);
+        idx = nextIdx;
+        textEl.style.opacity = '0';
+        authorEl.style.opacity = '0';
+        setTimeout(() => {
+          textEl.textContent = QUOTES[idx].text;
+          authorEl.textContent = '— ' + QUOTES[idx].author;
+          textEl.style.opacity = '1';
+          authorEl.style.opacity = '1';
+        }, 180);
+      });
+    })();
   </script>
 <script src="site-fixes.js"></script>
 </body>
