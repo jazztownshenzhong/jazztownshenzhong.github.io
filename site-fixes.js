@@ -5,26 +5,29 @@
     toggle.setAttribute('aria-controls', 'navLinks');
     toggle.setAttribute('aria-expanded', 'false');
     const sync = () => toggle.setAttribute('aria-expanded', String(links.classList.contains('open')));
-    toggle.addEventListener('click', sync);
-    links.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    const closeDrawer = () => {
       toggle.classList.remove('open');
       links.classList.remove('open');
       sync();
-    }));
+    };
+    toggle.addEventListener('click', sync);
+    links.querySelectorAll('a').forEach(link => link.addEventListener('click', closeDrawer));
+    document.addEventListener('click', event => {
+      if (!links.classList.contains('open')) return;
+      if (!event.target.closest('#navLinks') && !event.target.closest('#navToggle')) {
+        closeDrawer();
+      }
+    });
     document.addEventListener('keydown', event => {
       if (event.key === 'Escape') {
-        toggle.classList.remove('open');
-        links.classList.remove('open');
         document.querySelectorAll('.nav-item.dropdown-open').forEach(item => item.classList.remove('dropdown-open'));
         document.querySelectorAll('.nav-dropdown-btn').forEach(button => button.setAttribute('aria-expanded', 'false'));
-        sync();
+        closeDrawer();
       }
     });
     window.addEventListener('resize', () => {
       if (window.innerWidth > 768) {
-        toggle.classList.remove('open');
-        links.classList.remove('open');
-        sync();
+        closeDrawer();
       }
     });
   }

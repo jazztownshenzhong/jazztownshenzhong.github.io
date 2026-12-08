@@ -232,7 +232,7 @@
       background-attachment: scroll;        /* iOS 对 fixed 背景支持差 */
       background-position: 74% center;      /* 窄屏右移，露出部分照片墙 */
       align-items: flex-end;                /* 文字放下方，避开照片密集区 */
-      padding-bottom: 104px;
+      padding-bottom: 92px;
     }
     body::before {
       background: linear-gradient(180deg,
@@ -305,10 +305,11 @@
     .eyebrow { font-size: 12px; letter-spacing: .3em; margin-bottom: 14px; }
     h1 { font-size: clamp(26px, 7vw, 36px); }
     h1 .line1 { white-space: normal; }
-    h1 .l1, h1 .l2 { display: block; }      /* 手机端每段独立成行，避免溢出 */
+    h1 .l1, h1 .l2, h1 .l3 { display: block; }      /* 手机端每段独立成行，避免溢出 */
     h1 .l2 { margin: 2px 0; }
+    h1 br { display: none; }
     h1 .en { font-size: .36em; letter-spacing: .05em; margin-top: 14px; }
-    .credits { font-size: 10px; right: 12px; bottom: 8px; max-width: 78%; }
+    .credits { font-size: 9.5px; line-height: 1.35; left: 124px; right: 12px; bottom: 12px; max-width: none; }
   }
 
   /* 语言切换按钮 (中/EN) */
@@ -390,8 +391,8 @@
   @media (max-width: 768px) {
     .club-emblem {
       left: 16px;
-      bottom: 16px;
-      width: 112px;
+      bottom: 14px;
+      width: 96px;
       height: auto;
     }
   }
@@ -454,6 +455,7 @@
     }
     .hero-quote-text { font-size: 13.5px; line-height: 1.6; }
     .hero-quote-author { font-size: 11.5px; }
+    .hero-quote-next { padding: 6px 10px; margin: -6px -10px; min-height: 32px; }
   }
 
 </style>

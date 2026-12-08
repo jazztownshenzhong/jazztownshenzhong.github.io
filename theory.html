@@ -864,6 +864,21 @@
 
   /* 响应式适配 */
   @media (max-width: 768px) {
+    body {
+      background-attachment: scroll;
+      background-position: 74% center;
+    }
+    body::before {
+      background: linear-gradient(180deg,
+        rgba(4, 10, 26, .78) 0%,
+        rgba(4, 10, 26, .92) 55%,
+        rgba(4, 10, 26, .96) 100%);
+    }
+    .mode-pill-btn {
+      min-height: 36px;
+      display: inline-flex;
+      align-items: center;
+    }
     .theory-hero-card {
       padding: 20px 18px;
     }
@@ -1114,8 +1129,8 @@
         </ul>
       </li>
       <li class="nav-item"><a href="classes.html">社课记录</a></li>
-      <li class="nav-item has-dropdown dropdown-open">
-        <button class="nav-dropdown-btn active" aria-expanded="true"><span>爵士乐学习</span> <span class="dropdown-arrow"></span>
+      <li class="nav-item has-dropdown">
+        <button class="nav-dropdown-btn active" aria-expanded="false"><span>爵士乐学习</span> <span class="dropdown-arrow"></span>
         </button>
         <ul class="dropdown-menu">
           <li><a href="shares.html">爵士乐内容分享</a></li>
@@ -1396,7 +1411,7 @@
           <div class="theory-action-bar">
             <button class="play-prog-btn" id="btnPlayScale">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-              ▶ 试听爬升音阶 (Play Scale Ascending)
+              试听爬升音阶 (Play Scale Ascending)
             </button>
             <div class="theory-hint-text">金色节点为该调式的<strong>特征色彩音 (Color Note)</strong>，即兴演奏中重点强调该音可瞬间勾勒该调式独特的性格！</div>
           </div>
@@ -1964,7 +1979,7 @@
         tensions: "♭9, ♯9, ♯11, ♭13 (全变化组合)",
         avoid: "自然5度、自然9度",
         usage: "波普爵士高潮利器，通往主和弦的最强倾向声部",
-        midis: [48, 52, 54, 58, 61, 64] // C E Gb Bb Db Eb
+        midis: [48, 52, 54, 58, 61, 63] // C E Gb Bb Db Eb
       },
       {
         symbol: "Cmaj9",

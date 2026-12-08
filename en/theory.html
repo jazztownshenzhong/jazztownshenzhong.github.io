@@ -864,6 +864,21 @@
 
   /* 响应式适配 */
   @media (max-width: 768px) {
+    body {
+      background-attachment: scroll;
+      background-position: 74% center;
+    }
+    body::before {
+      background: linear-gradient(180deg,
+        rgba(4, 10, 26, .78) 0%,
+        rgba(4, 10, 26, .92) 55%,
+        rgba(4, 10, 26, .96) 100%);
+    }
+    .mode-pill-btn {
+      min-height: 36px;
+      display: inline-flex;
+      align-items: center;
+    }
     .theory-hero-card {
       padding: 20px 18px;
     }
@@ -1275,7 +1290,7 @@
           <div class="theory-action-bar">
             <button class="play-prog-btn" id="btnPlayProg251">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-              ▶ Play Full ii - V - I Progression
+              Play Full ii - V - I Progression
             </button>
             <div class="theory-hint-text">💡 Tip: Click any single chord card above to audition its voicing.</div>
           </div>
@@ -1398,7 +1413,7 @@
           <div class="theory-action-bar">
             <button class="play-prog-btn" id="btnPlayScale">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-              ▶ Play Ascending Scale
+              Play Ascending Scale
             </button>
             <div class="theory-hint-text">Gold nodes highlight the <strong>Characteristic Color Notes</strong> of each mode, essential for improvising distinctive jazz flavors!</div>
           </div>
@@ -1965,7 +1980,7 @@
         tensions: "♭9, ♯9, ♯11, ♭13 (all-altered)",
         avoid: "Natural 5th & Natural 9th",
         usage: "Bebop climax chord pulling strongly to the tonic.",
-        midis: [48, 52, 54, 58, 61, 64] // C E Gb Bb Db Eb
+        midis: [48, 52, 54, 58, 61, 63] // C E Gb Bb Db Eb
       },
       {
         symbol: "Cmaj9",
@@ -2191,7 +2206,7 @@
       const subListEl = document.getElementById('tritoneListSub');
       if (subListEl) {
         subListEl.innerHTML = `
-          <li><strong>Enharmonic Magic:</strong> <span class="sub-v-name">${data.vSubName}</span> contains <strong>${data.subTones}</strong> shares the exact same tritone as ${data.vStdName} —only their 3rd and ♭7th roles swap!</li>
+          <li><strong>Enharmonic Magic:</strong> <span class="sub-v-name">${data.vSubName}</span> contains <strong>${data.subTones}</strong>, sharing the exact same tritone as ${data.vStdName}—only their 3rd and ♭7th roles swap!</li>
           <li><strong>Bassline:</strong> ${data.bassSub}.</li>
           <li><strong>Style:</strong> A signature reharmonization technique of Bebop and Cool Jazz masters.</li>
         `;

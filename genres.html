@@ -622,6 +622,16 @@
 
   /* 响应式样式 */
   @media (max-width: 768px) {
+    body {
+      background-attachment: scroll;
+      background-position: 74% center;
+    }
+    body::before {
+      background: linear-gradient(180deg,
+        rgba(4, 10, 26, .78) 0%,
+        rgba(4, 10, 26, .92) 55%,
+        rgba(4, 10, 26, .96) 100%);
+    }
     .site-nav { padding: 18px 5vw; }
     .nav-toggle { display: flex; }
     .nav-links {
@@ -1313,8 +1323,8 @@
         </ul>
       </li>
       <li class="nav-item"><a href="classes.html">社课记录</a></li>
-      <li class="nav-item has-dropdown dropdown-open">
-        <button class="nav-dropdown-btn active" aria-expanded="true"><span>爵士乐学习</span> <span class="dropdown-arrow"></span>
+      <li class="nav-item has-dropdown">
+        <button class="nav-dropdown-btn active" aria-expanded="false"><span>爵士乐学习</span> <span class="dropdown-arrow"></span>
         </button>
         <ul class="dropdown-menu">
           <li><a href="shares.html">爵士乐内容分享</a></li>
