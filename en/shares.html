@@ -18,10 +18,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..600&display=swap" rel="stylesheet">
-<style>
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  html, body { min-height: 100%; }
-  body {
+<link rel="stylesheet" href="../site.css">
+<link rel="canonical" href="https://jazztownsms.de5.net/en/shares.html">
+<link rel="alternate" hreflang="zh-CN" href="https://jazztownsms.de5.net/shares.html">
+<link rel="alternate" hreflang="en" href="https://jazztownsms.de5.net/en/shares.html">
+<link rel="alternate" hreflang="x-default" href="https://jazztownsms.de5.net/shares.html">
+<style>* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { min-height: 100%; }
+body {
     background: #070f24 url("../background.jpg") no-repeat center center fixed;
     background-size: cover;
     color: #e8eefb;
@@ -29,7 +33,7 @@
     position: relative;
     overflow-x: hidden;
   }
-  body::before {
+body::before {
     content: "";
     position: fixed;
     inset: 0;
@@ -39,160 +43,7 @@
       rgba(4, 10, 26, .35) 100%);
     pointer-events: none;
   }
-
-  /* 顶部导航 */
-  .site-nav {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    z-index: 100;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 24px 6vw;
-    background: linear-gradient(180deg, rgba(4, 10, 26, .75) 0%, rgba(4, 10, 26, 0) 100%);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
-  }
-  .nav-brand {
-    font-size: 15px;
-    font-weight: 600;
-    letter-spacing: .15em;
-    color: #e8eefb;
-    text-decoration: none;
-    transition: opacity .2s;
-  }
-  .nav-brand:hover { opacity: .8; }
-  .nav-links {
-    display: flex;
-    align-items: center;
-    gap: 32px;
-    list-style: none;
-  }
-  .nav-item {
-    position: relative;
-  }
-  .nav-links a, .nav-dropdown-btn {
-    color: #c9d9f6;
-    text-decoration: none;
-    font-size: 14px;
-    letter-spacing: .08em;
-    padding: 8px 0;
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    position: relative;
-    transition: color .2s ease;
-    background: none;
-    border: none;
-    cursor: pointer;
-    font-family: inherit;
-  }
-  .nav-links a:hover, .nav-dropdown-btn:hover,
-  .nav-links a.active, .nav-dropdown-btn.active {
-    color: #ffffff;
-  }
-  .nav-links > li > a.active::after,
-  .nav-links > li > a:hover::after,
-  .nav-dropdown-btn.active::after,
-  .nav-dropdown-btn:hover::after {
-    content: "";
-    position: absolute;
-    bottom: 2px;
-    left: 0;
-    right: 0;
-    height: 2px;
-    background: #9db8e8;
-  }
-  .dropdown-arrow {
-    display: inline-block;
-    width: 0;
-    height: 0;
-    border-left: 4px solid transparent;
-    border-right: 4px solid transparent;
-    border-top: 5px solid currentColor;
-    transition: transform .25s ease;
-  }
-  .nav-item.dropdown-open .dropdown-arrow,
-  .nav-item:hover .dropdown-arrow {
-    transform: rotate(180deg);
-  }
-
-  /* 下拉菜单 */
-  .dropdown-menu {
-    position: absolute;
-    top: calc(100% + 8px);
-    left: 50%;
-    transform: translateX(-50%) translateY(8px);
-    background: rgba(7, 15, 36, .96);
-    border: 1px solid rgba(157, 184, 232, .25);
-    border-radius: 6px;
-    box-shadow: 0 12px 30px rgba(0, 0, 0, .55);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    list-style: none;
-    padding: 8px 0;
-    min-width: 140px;
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity .25s ease, transform .25s ease;
-  }
-  .nav-item:hover .dropdown-menu,
-  .nav-item.dropdown-open .dropdown-menu {
-    opacity: 1;
-    pointer-events: auto;
-    transform: translateX(-50%) translateY(0);
-  }
-  .dropdown-menu li {
-    width: 100%;
-  }
-  .dropdown-menu a {
-    display: block;
-    padding: 10px 18px;
-    font-size: 13px;
-    color: #c9d9f6;
-    white-space: nowrap;
-    text-align: center;
-    transition: background .2s ease, color .2s ease;
-  }
-  .dropdown-menu a:hover, .dropdown-menu a.active {
-    background: rgba(157, 184, 232, .15);
-    color: #ffffff;
-  }
-  .dropdown-menu a::after {
-    display: none !important;
-  }
-
-  /* 移动端汉堡按钮 */
-  .nav-toggle {
-    display: none;
-    background: none;
-    border: none;
-    cursor: pointer;
-    padding: 8px;
-    z-index: 110;
-  }
-  .nav-toggle span {
-    display: block;
-    width: 22px;
-    height: 2px;
-    background-color: #e8eefb;
-    margin: 5px 0;
-    transition: transform .3s ease, opacity .3s ease;
-  }
-  .nav-toggle.open span:nth-child(1) {
-    transform: translateY(7px) rotate(45deg);
-  }
-  .nav-toggle.open span:nth-child(2) {
-    opacity: 0;
-  }
-  .nav-toggle.open span:nth-child(3) {
-    transform: translateY(-7px) rotate(-45deg);
-  }
-
-  /* 页面主体 */
-  .page-container {
+.page-container {
     position: relative;
     z-index: 1;
     max-width: 860px;
@@ -203,38 +54,36 @@
     flex-direction: column;
     justify-content: flex-start;
   }
-  .page-tag {
+.page-tag {
     letter-spacing: .45em;
     font-size: 13px;
     color: #9db8e8;
     text-transform: uppercase;
     margin-bottom: 16px;
   }
-  h1 {
+h1 {
     font-size: clamp(32px, 5vw, 54px);
     font-weight: 700;
     letter-spacing: .02em;
     line-height: 1.2;
     margin-bottom: 24px;
   }
-  .en-sub {
+.en-sub {
     font-size: 14px;
     letter-spacing: .12em;
     color: #9db8e8;
     margin-bottom: 40px;
     text-transform: uppercase;
   }
-  .content-placeholder {
+.content-placeholder {
     padding: 30px 0 0;
     border-top: 1px solid rgba(157, 184, 232, .2);
     color: #d2e0fa;
   }
-
-  /* 专栏主容器与卡片通用 */
-  .article-section {
+.article-section {
     margin-bottom: 70px;
   }
-  .section-main-title {
+.section-main-title {
     font-size: 26px;
     font-weight: 700;
     color: #ffffff;
@@ -244,7 +93,7 @@
     align-items: center;
     gap: 12px;
   }
-  .section-main-title::before {
+.section-main-title::before {
     content: "";
     display: inline-block;
     width: 4px;
@@ -252,14 +101,13 @@
     background: #9db8e8;
     border-radius: 2px;
   }
-  .section-main-subtitle {
+.section-main-subtitle {
     color: #8da6c9;
     font-size: 14px;
     margin-bottom: 30px;
     letter-spacing: .05em;
   }
-
-  .feature-card {
+.feature-card {
     background: rgba(7, 15, 36, .68);
     border: 1px solid rgba(157, 184, 232, .22);
     border-radius: 8px;
@@ -272,7 +120,7 @@
     gap: 32px;
     align-items: flex-start;
   }
-  .feature-cover {
+.feature-cover {
     width: 170px;
     height: 220px;
     object-fit: cover;
@@ -281,56 +129,54 @@
     box-shadow: 0 8px 24px rgba(0, 0, 0, .45);
     flex-shrink: 0;
   }
-  .feature-cover.album-cover {
+.feature-cover.album-cover {
     width: 190px;
     height: 190px;
   }
-  .feature-content {
+.feature-content {
     flex: 1;
     min-width: 0;
   }
-  .feature-header {
+.feature-header {
     margin-bottom: 18px;
     padding-bottom: 14px;
     border-bottom: 1px solid rgba(157, 184, 232, .15);
   }
-  .feature-title {
+.feature-title {
     font-size: 21px;
     font-weight: 700;
     color: #ffffff;
     letter-spacing: .02em;
     margin-bottom: 6px;
   }
-  .feature-meta {
+.feature-meta {
     font-size: 13.5px;
     color: #9db8e8;
     letter-spacing: .04em;
   }
-
-  /* 三语分栏展示块 */
-  .lang-box {
+.lang-box {
     margin-bottom: 16px;
     padding: 14px 18px;
     border-radius: 6px;
     font-size: 14.5px;
     line-height: 1.85;
   }
-  .lang-box:last-child {
+.lang-box:last-child {
     margin-bottom: 0;
   }
-  .lang-box.wenyan {
+.lang-box.wenyan {
     background: rgba(157, 184, 232, .06);
     border-left: 3px solid #9db8e8;
     color: #e2edff;
     font-family: "Playfair Display", "Georgia", "Times New Roman", "PingFang SC", serif;
     letter-spacing: .03em;
   }
-  .lang-box.modern {
+.lang-box.modern {
     background: rgba(4, 10, 26, .45);
     border: 1px solid rgba(157, 184, 232, .15);
     color: #d2e0fa;
   }
-  .lang-box.english {
+.lang-box.english {
     background: rgba(4, 10, 26, .35);
     border: 1px solid rgba(157, 184, 232, .12);
     color: #b5cbe8;
@@ -338,7 +184,7 @@
     line-height: 1.7;
     font-style: normal;
   }
-  .lang-tag {
+.lang-tag {
     display: inline-block;
     font-size: 11px;
     font-weight: 600;
@@ -347,15 +193,14 @@
     color: #9db8e8;
     margin-bottom: 6px;
   }
-
-  .feature-actions {
+.feature-actions {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
     margin-top: 14px;
     align-items: center;
   }
-  .btn-action {
+.btn-action {
     display: inline-flex;
     align-items: center;
     gap: 7px;
@@ -367,47 +212,46 @@
     letter-spacing: .03em;
     transition: all .2s ease;
   }
-  .btn-youtube {
+.btn-youtube {
     background: rgba(255, 68, 68, .12);
     color: #ff8585;
     border: 1px solid rgba(255, 68, 68, .32);
     margin-top: 0;
   }
-  .btn-youtube:hover {
+.btn-youtube:hover {
     background: #ff3333;
     color: #ffffff;
     border-color: #ff3333;
     box-shadow: 0 4px 14px rgba(255, 51, 51, .35);
   }
-  .btn-wiki {
+.btn-wiki {
     background: rgba(157, 184, 232, .1);
     color: #c9dcff;
     border: 1px solid rgba(157, 184, 232, .28);
     margin-top: 0;
   }
-  .btn-wiki:hover {
+.btn-wiki:hover {
     background: rgba(157, 184, 232, .25);
     color: #ffffff;
     border-color: #9db8e8;
     box-shadow: 0 4px 14px rgba(157, 184, 232, .25);
   }
-
-  .resource-category {
+.resource-category {
     margin-bottom: 50px;
   }
-  .category-header {
+.category-header {
     margin-bottom: 20px;
     display: flex;
     align-items: center;
     gap: 12px;
   }
-  .category-title {
+.category-title {
     font-size: 22px;
     font-weight: 700;
     color: #ffffff;
     letter-spacing: .03em;
   }
-  .category-badge {
+.category-badge {
     font-size: 12px;
     color: #9db8e8;
     background: rgba(157, 184, 232, .12);
@@ -415,12 +259,12 @@
     border-radius: 4px;
     letter-spacing: .05em;
   }
-  .resource-grid {
+.resource-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
     gap: 16px;
   }
-  .resource-card {
+.resource-card {
     background: rgba(7, 15, 36, .65);
     border: 1px solid rgba(157, 184, 232, .2);
     border-radius: 6px;
@@ -433,26 +277,26 @@
     gap: 14px;
     transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
   }
-  .resource-card:hover {
+.resource-card:hover {
     transform: translateY(-2px);
     border-color: rgba(157, 184, 232, .45);
     box-shadow: 0 8px 24px rgba(0, 0, 0, .4);
   }
-  .resource-title {
+.resource-title {
     font-size: 15px;
     font-weight: 600;
     color: #e8eefb;
     line-height: 1.5;
     word-break: break-word;
   }
-  .resource-meta {
+.resource-meta {
     display: flex;
     align-items: center;
     justify-content: space-between;
     font-size: 12px;
     color: #8da6c9;
   }
-  .btn-download-pdf {
+.btn-download-pdf {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -466,276 +310,73 @@
     text-decoration: none;
     transition: all .2s ease;
   }
-  .btn-download-pdf:hover {
+.btn-download-pdf:hover {
     background: #9db8e8;
     color: #070f24;
     font-weight: 500;
     border-color: #9db8e8;
   }
-
-  @media (max-width: 768px) {
-    .feature-card {
+@media (max-width: 768px) {.feature-card {
       flex-direction: column;
       align-items: center;
       padding: 20px 18px;
       gap: 20px;
     }
-    .feature-cover, .feature-cover.album-cover {
+.feature-cover, .feature-cover.album-cover {
       width: 140px;
       height: 180px;
     }
-    .feature-cover.album-cover {
+.feature-cover.album-cover {
       height: 140px;
     }
-    .feature-header {
+.feature-header {
       text-align: center;
     }
-    body {
+body {
       background-attachment: scroll;
       background-position: 74% center;
     }
-    body::before {
+body::before {
       background: linear-gradient(180deg,
         rgba(4, 10, 26, .75) 0%,
         rgba(4, 10, 26, .90) 60%,
         rgba(4, 10, 26, .95) 100%);
     }
-    .site-nav {
-      padding: 18px 6vw;
-    }
-    .nav-toggle {
-      display: block;
-    }
-    .nav-links {
-      position: fixed;
-      top: 0;
-      right: 0;
-      width: 75%;
-      max-width: 300px;
-      height: 100vh;
-      background: rgba(7, 15, 36, .97);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      flex-direction: column;
-      align-items: flex-start;
-      padding: 90px 8vw 40px;
-      gap: 20px;
-      transform: translateX(100%);
-      transition: transform .3s ease;
-      box-shadow: -10px 0 30px rgba(0, 0, 0, .5);
-      overflow-y: auto;
-    }
-    .nav-links.open {
-      transform: translateX(0);
-    }
-    .nav-item {
-      width: 100%;
-    }
-    .nav-links a, .nav-dropdown-btn {
-      font-size: 16px;
-      padding: 8px 0;
-      width: 100%;
-      justify-content: space-between;
-    }
-    .dropdown-menu {
-      position: static;
-      transform: none !important;
-      opacity: 1;
-      pointer-events: auto;
-      background: rgba(13, 27, 61, .4);
-      border: none;
-      border-left: 2px solid #9db8e8;
-      border-radius: 0;
-      box-shadow: none;
-      padding: 4px 0 4px 16px;
-      margin-top: 6px;
-      display: none;
-      min-width: 0;
-      width: 100%;
-    }
-    .nav-item.dropdown-open .dropdown-menu {
-      display: block;
-    }
-    .dropdown-menu a {
-      text-align: left;
-      font-size: 15px;
-      padding: 8px 0;
-    }
-    .page-container {
+.page-container {
       padding: 110px 6vw 60px;
-    }
-  }
-
-  /* 语言切换按钮 (中/EN) */
-  .nav-lang-item {
-    display: flex;
-    align-items: center;
-    margin-left: 8px;
-  }
-  .lang-switch-box {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    background: rgba(13, 27, 61, 0.75);
-    border: 1px solid rgba(157, 184, 232, 0.35);
-    border-radius: 20px;
-    padding: 5px 12px;
-    font-size: 12.5px;
-    font-weight: 600;
-    letter-spacing: 0.04em;
-    backdrop-filter: blur(6px);
-  }
-  .lang-switch-box a.lang-opt {
-    color: #c9d9f6;
-    text-decoration: none;
-    opacity: 0.55;
-    padding: 0 !important;
-    transition: opacity 0.2s, color 0.2s;
-  }
-  .lang-switch-box a.lang-opt:hover {
-    opacity: 1;
-    color: #ffffff;
-  }
-  .lang-switch-box a.lang-opt.active {
-    opacity: 1;
-    color: #ffcc66 !important;
-    font-weight: 700;
-  }
-  .lang-switch-box a.lang-opt::after {
-    display: none !important;
-  }
-  .lang-switch-box .lang-sep {
-    color: #8da4cf;
-    opacity: 0.4;
-    font-weight: 400;
-  }
-  @media (max-width: 768px) {
-    .nav-lang-item {
-      margin-left: 0;
-      margin-top: 14px;
-    }
-    .lang-switch-box {
-      padding: 8px 16px;
-      font-size: 14px;
-    }
-  }
-
-
-  /* 统一页脚与返回顶部按钮 */
-  .site-footer {
-    position: relative;
-    z-index: 2;
-    margin-top: 64px;
-    padding: 36px 6vw 44px;
-    background: linear-gradient(180deg, rgba(7, 15, 36, 0.55) 0%, rgba(4, 10, 26, 0.92) 100%);
-    border-top: 1px solid rgba(157, 184, 232, 0.16);
-    text-align: center;
-    color: #8ea5ce;
-    font-size: 13px;
-    line-height: 1.8;
-  }
-  .site-footer-brand {
-    font-size: 14px;
-    font-weight: 600;
-    letter-spacing: 0.14em;
-    color: #e8eefb;
-    margin-bottom: 6px;
-  }
-  .site-footer-links {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 18px;
-    margin: 12px 0 10px;
-  }
-  .site-footer-links a {
-    color: #9db8e8;
-    text-decoration: none;
-    transition: color 0.2s;
-  }
-  .site-footer-links a:hover {
-    color: #ffcc66;
-  }
-  .site-footer-copy {
-    font-size: 12px;
-    color: #6f86b2;
-  }
-  .back-to-top {
-    position: fixed;
-    right: 26px;
-    bottom: 28px;
-    z-index: 95;
-    width: 44px;
-    height: 44px;
-    border-radius: 50%;
-    background: rgba(13, 27, 61, 0.88);
-    border: 1px solid rgba(157, 184, 232, 0.35);
-    color: #e8eefb;
-    font-size: 18px;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    backdrop-filter: blur(8px);
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
-    opacity: 0;
-    pointer-events: none;
-    transform: translateY(12px);
-    transition: opacity 0.25s ease, transform 0.25s ease, border-color 0.2s, color 0.2s;
-  }
-  .back-to-top.visible {
-    opacity: 1;
-    pointer-events: auto;
-    transform: translateY(0);
-  }
-  .back-to-top:hover {
-    border-color: #ffcc66;
-    color: #ffcc66;
-    transform: translateY(-2px);
-  }
-  @media (max-width: 768px) {
-    .back-to-top {
-      right: 16px;
-      bottom: 20px;
-      width: 40px;
-      height: 40px;
-    }
-  }
-
-
-  /* 大师入门歌单 */
-  .starter-playlist {
+    }}
+.starter-playlist {
     margin-bottom: 16px;
     padding: 14px 18px;
     background: rgba(157, 184, 232, .055);
     border: 1px solid rgba(157, 184, 232, .16);
     border-radius: 6px;
   }
-  .starter-playlist-title {
+.starter-playlist-title {
     margin-bottom: 8px;
     color: #c9d9f6;
     font-size: 13px;
     font-weight: 600;
     letter-spacing: .05em;
   }
-  .starter-track-list {
+.starter-track-list {
     padding-left: 22px;
     color: #b8cbe8;
     font-size: 13.5px;
     line-height: 1.85;
   }
-  .starter-track-list li {
+.starter-track-list li {
     padding-left: 3px;
     overflow-wrap: anywhere;
   }
-  .starter-track-list a {
+.starter-track-list a {
     color: #e2edff;
     text-decoration: underline;
     text-decoration-color: rgba(157, 184, 232, .45);
     text-underline-offset: 3px;
   }
-  .starter-track-list a:hover { color: #ffffff; }
-  .key-badge {
+.starter-track-list a:hover { color: #ffffff; }
+.key-badge {
     display: inline-block;
     margin-left: 6px;
     padding: 1px 6px;
@@ -747,23 +388,16 @@
     vertical-align: 1px;
     white-space: nowrap;
   }
-  @media (max-width: 768px) {
-    .starter-playlist { padding: 12px 14px; text-align: left; }
-    .starter-playlist-title { font-size: 12.5px; }
-    .starter-track-list { font-size: 12.5px; padding-left: 20px; }
-  }
-
-</style>
-<link rel="stylesheet" href="../site-fixes.css">
+@media (max-width: 768px) {.starter-playlist { padding: 12px 14px; text-align: left; }
+.starter-playlist-title { font-size: 12.5px; }
+.starter-track-list { font-size: 12.5px; padding-left: 20px; }}</style>
 </head>
 <body>
-    <nav class="site-nav">
-    <a href="index.html" class="nav-brand">JAZZTOWN</a>
+    <nav class="site-nav" data-shared-component="nav">
+    <a href="../index.html" class="nav-brand">JAZZTOWN</a>
     <ul class="nav-links" id="navLinks">
       <li class="nav-item has-dropdown">
-        <button class="nav-dropdown-btn" aria-expanded="false">
-          Vision & About <span class="dropdown-arrow"></span>
-        </button>
+        <button class="nav-dropdown-btn" aria-expanded="false" type="button"><span>Vision & About</span> <span class="dropdown-arrow"></span></button>
         <ul class="dropdown-menu">
           <li><a href="vision.html">Club Vision</a></li>
           <li><a href="intro.html">About Us & Members</a></li>
@@ -772,9 +406,7 @@
       </li>
       <li class="nav-item"><a href="classes.html">Club Classes</a></li>
       <li class="nav-item has-dropdown">
-        <button class="nav-dropdown-btn active" aria-expanded="false">
-          Jazz Studies <span class="dropdown-arrow"></span>
-        </button>
+        <button class="nav-dropdown-btn active" aria-expanded="false" type="button"><span>Jazz Studies</span> <span class="dropdown-arrow"></span></button>
         <ul class="dropdown-menu">
           <li><a href="shares.html" class="active">Music Shares & Artists</a></li>
           <li><a href="genres.html">Genres & Culture</a></li>
@@ -791,11 +423,7 @@
       </li>
     </ul>
   </nav>
-  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
+  <button class="nav-toggle" id="navToggle" type="button" aria-label="切换菜单"><span></span><span></span><span></span></button>
 
   <main class="page-container">
     <div class="page-tag">Jazz Insights & Archive</div>
@@ -823,13 +451,13 @@
               </ol>
             </div>
             </div>
-            
-            
 
-            
+
+
+
 
             <div class="lang-box english">
-              
+
               Miles Davis was an American trumpeter, bandleader, and composer widely regarded as one of the most influential figures in the history of jazz. Renowned for his melancholic tone, masterly use of space, and visionary evolution, Davis continuously spearheaded major jazz developments across five decades.
             </div>
 
@@ -862,13 +490,13 @@
               </ol>
             </div>
             </div>
-            
-            
 
-            
+
+
+
 
             <div class="lang-box english">
-              
+
               Bill Evans was an iconic American jazz pianist and composer whose use of impressionist harmony, inventive interpretation of traditional jazz repertoire, and block chord passages revolutionized modern jazz piano and trio dynamics.
             </div>
 
@@ -901,13 +529,13 @@
               </ol>
             </div>
             </div>
-            
-            
 
-            
+
+
+
 
             <div class="lang-box english">
-              
+
               Thelonious Monk was an American jazz pianist and composer celebrated for his unique improvisational style and iconic compositions. His unorthodox approach featuring percussive attacks, unexpected silences, and dramatic dissonance cemented his legacy as a true jazz visionary.
             </div>
 
@@ -940,13 +568,13 @@
               </ol>
             </div>
             </div>
-            
-            
 
-            
+
+
+
 
             <div class="lang-box english">
-              
+
               Charlie "Bird" Parker was an American jazz saxophonist and composer who transformed the musical landscape as a pioneer of bebop. Introducing lightning-fast tempos, sophisticated harmonic ideas, and virtuosic improvisation, Parker remains one of music's supreme innovators.
             </div>
 
@@ -979,13 +607,13 @@
               </ol>
             </div>
             </div>
-            
-            
 
-            
+
+
+
 
             <div class="lang-box english">
-              
+
               John Coltrane was an American jazz saxophonist and composer among the most iconic figures in music history. Pioneering the intense "sheets of sound" technique and exploring spiritual jazz, Coltrane continuously expanded the boundaries of musical expression.
             </div>
 
@@ -1018,13 +646,13 @@
               </ol>
             </div>
             </div>
-            
-            
 
-            
+
+
+
 
             <div class="lang-box english">
-              
+
               Edward Kennedy "Duke" Ellington was an American composer, pianist, and leader of a jazz orchestra for five decades. Widely considered one of jazz's greatest composers, Ellington elevated jazz to an orchestral art form with timeless masterpieces.
             </div>
 
@@ -1057,13 +685,13 @@
               </ol>
             </div>
             </div>
-            
-            
 
-            
+
+
+
 
             <div class="lang-box english">
-              
+
               Louis Armstrong was an American trumpeter and vocalist who was among the most influential figures in jazz. His charismatic gravelly voice, inventive trumpet solos, and infectious swing rhythms shifted jazz's focus from collective improvisation to solo virtuosity.
             </div>
 
@@ -1096,13 +724,13 @@
               </ol>
             </div>
             </div>
-            
-            
 
-            
+
+
+
 
             <div class="lang-box english">
-              
+
               Chet Baker was an American jazz trumpeter and vocalist acclaimed as a leading figure in West Coast cool jazz. Known for his fragile, intimate tone and melancholic lyricism, Baker created some of the most hauntingly tender music in the jazz canon.
             </div>
 
@@ -1133,13 +761,13 @@
               <h3 class="feature-title">Kind of Blue</h3>
               <div class="feature-meta">Miles Davis · Columbia Records · 1959 · Pinnacle of Modal Jazz</div>
             </div>
-            
-            
 
-            
+
+
+
 
             <div class="lang-box english">
-              
+
               Released in 1959, Miles Davis’s *Kind of Blue* stands as the best-selling and most celebrated jazz album of all time. Departing from complex chord sequences toward modal improvisation, this masterpiece brought together legends John Coltrane and Bill Evans to create an enduring sonic monument.
             </div>
 
@@ -1164,13 +792,13 @@
               <h3 class="feature-title">A Love Supreme</h3>
               <div class="feature-meta">John Coltrane · Impulse! Records · 1965 · Immortal Spiritual Jazz Suite</div>
             </div>
-            
-            
 
-            
+
+
+
 
             <div class="lang-box english">
-              
+
               Recorded in 1964 and released in 1965, John Coltrane's four-part suite *A Love Supreme* is widely hailed as a spiritual jazz tour de force. Serving as an expression of personal devotion and gratitude, Coltrane channeled his fiery improvisations into an unparalleled transcendental musical prayer.
             </div>
 
@@ -1195,13 +823,13 @@
               <h3 class="feature-title">Blue Train</h3>
               <div class="feature-meta">John Coltrane · Blue Note Records · 1957 · Quintessential Hard Bop Classic</div>
             </div>
-            
-            
 
-            
+
+
+
 
             <div class="lang-box english">
-              
+
               Recorded in 1957, *Blue Train* is John Coltrane's sole album as a leader for Blue Note Records and a certified hard bop cornerstone. Driven by fiery horn interplay with Lee Morgan and Curtis Fuller, the album showcases Coltrane's blossoming genius as a formidable composer and soloist.
             </div>
 
@@ -1226,13 +854,13 @@
               <h3 class="feature-title">Somethin' Else</h3>
               <div class="feature-meta">Cannonball Adderley · Blue Note Records · 1958 · Cool & Hard Bop Masterpiece</div>
             </div>
-            
-            
 
-            
+
+
+
 
             <div class="lang-box english">
-              
+
               Released in 1958 on Blue Note, *Somethin' Else* features alto sax giant Cannonball Adderley in a thrilling collaboration with Miles Davis. Their immortal rendition of "Autumn Leaves," pairing Davis's haunting muted trumpet with Adderley's blues-drenched warmth, is among the pinnacle moments in jazz.
             </div>
 
@@ -1257,13 +885,13 @@
               <h3 class="feature-title">Waltz for Debby</h3>
               <div class="feature-meta">Bill Evans Trio · Riverside Records · 1961 · Pinnacle of Live Piano Trio</div>
             </div>
-            
-            
 
-            
+
+
+
 
             <div class="lang-box english">
-              
+
               Recorded live at the Village Vanguard in 1961, *Waltz for Debby* captured the Bill Evans Trio at their telepathic best. The ambient clinking of glasses enhances the poetic intimacy between Evans and bassist Scott LaFaro, who tragically died in a car crash days later, rendering this session an irreplaceable legend.
             </div>
 
@@ -1288,13 +916,13 @@
               <h3 class="feature-title">Mingus Ah Um</h3>
               <div class="feature-meta">Charles Mingus · Columbia Records · 1959 · Post-Bop & Gospel Rhapsody</div>
             </div>
-            
-            
 
-            
+
+
+
 
             <div class="lang-box english">
-              
+
               Released in 1959, Charles Mingus’s *Mingus Ah Um* is an electrifying masterpiece combining gospel fervor, hard-driving blues, and intricate composition. Featuring timeless tracks like "Goodbye Pork Pie Hat" and the politically charged "Fables of Faubus," it showcases Mingus at the height of his genius.
             </div>
 
@@ -1319,13 +947,13 @@
               <h3 class="feature-title">Maiden Voyage</h3>
               <div class="feature-meta">Herbie Hancock · Blue Note Records · 1965 · Modal Post-Bop Concept Album</div>
             </div>
-            
-            
 
-            
+
+
+
 
             <div class="lang-box english">
-              
+
               Recorded in 1965 on Blue Note, Herbie Hancock’s *Maiden Voyage* is a celebrated oceanic concept album and a pinnacle of modal post-bop. Utilizing sus chords and expansive textures, Hancock captured the wonder and majesty of the sea in one of jazz's defining statements.
             </div>
 
@@ -1550,72 +1178,13 @@
     </div>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer" data-shared-component="footer">
     <div class="site-footer-brand">JAZZTOWN JAZZ CLUB OF SHENZHEN MIDDLE SCHOOL</div>
-    <div class="site-footer-links">
-      <a href="vision.html">Club Vision</a>
-      <a href="intro.html">About Us</a>
-      <a href="classes.html">Club Classes</a>
-      <a href="shares.html">Music Shares</a>
-      <a href="genres.html">Genres &amp; Culture</a>
-      <a href="theory.html">Theory Lab</a>
-      <a href="contact.html">Contact Us</a>
-    </div>
+
+    <div class="site-footer-links"><a href="vision.html">Club Vision</a><a href="intro.html">About Us</a><a href="classes.html">Club Classes</a><a href="shares.html">Music Shares</a><a href="genres.html">Genres &amp; Culture</a><a href="theory.html">Theory Lab</a><a href="contact.html">Contact Us</a></div>
     <div class="site-footer-copy">© 2026 JazzTown Jazz Club of Shenzhen Middle School</div>
   </footer>
-
-  <button class="back-to-top" id="backToTopBtn" aria-label="Back to top" title="Back to top">↑</button>
-
-  <script>
-    const navToggle = document.getElementById('navToggle');
-    const navLinks = document.getElementById('navLinks');
-    const dropdownButtons = document.querySelectorAll('.nav-dropdown-btn');
-    const dropdownItems = document.querySelectorAll('.nav-item.has-dropdown');
-
-    navToggle.addEventListener('click', () => {
-      navToggle.classList.toggle('open');
-      navLinks.classList.toggle('open');
-    });
-
-    dropdownButtons.forEach((dropdownBtn) => {
-      dropdownBtn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        const dropdownItem = dropdownBtn.parentElement;
-        const willOpen = !dropdownItem.classList.contains('dropdown-open');
-
-        dropdownItems.forEach((item) => {
-          item.classList.remove('dropdown-open');
-          item.querySelector('.nav-dropdown-btn').setAttribute('aria-expanded', 'false');
-        });
-
-        if (willOpen) {
-          dropdownItem.classList.add('dropdown-open');
-          dropdownBtn.setAttribute('aria-expanded', 'true');
-        }
-      });
-    });
-
-    document.addEventListener('click', (e) => {
-      if (!e.target.closest('.nav-item.has-dropdown') && window.innerWidth > 768) {
-        dropdownItems.forEach((item) => {
-          item.classList.remove('dropdown-open');
-          item.querySelector('.nav-dropdown-btn').setAttribute('aria-expanded', 'false');
-        });
-      }
-    });
-  
-  (function initBackToTop() {
-    const btn = document.getElementById('backToTopBtn');
-    if (!btn) return;
-    window.addEventListener('scroll', () => {
-      btn.classList.toggle('visible', window.scrollY > 360);
-    }, { passive: true });
-    btn.addEventListener('click', () => {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-  })();
-
-  </script>
-<script src="../site-fixes.js"></script>
+<button class="back-to-top" id="backToTopBtn" aria-label="Back to top" title="Back to top">↑</button>
+<script src="../site.js"></script>
 </body>
 </html>
