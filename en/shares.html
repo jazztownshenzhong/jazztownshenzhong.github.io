@@ -3,9 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<meta http-equiv="Pragma" content="no-cache">
-<meta http-equiv="Expires" content="0">
 <title>Jazz Music Shares & Artist Profiles - JazzTown Jazz Club of Shenzhen Middle School</title>
 <meta name="description" content="Jazz Music Shares & Artist Profiles - JazzTown Jazz Club of Shenzhen Middle School">
 <link rel="icon" type="image/png" href="../favicon.png?v=4">
@@ -13,388 +10,22 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Jazz Music Shares & Artist Profiles - JazzTown Jazz Club of Shenzhen Middle School">
 <meta property="og:description" content="Jazz Music Shares & Artist Profiles - JazzTown Jazz Club of Shenzhen Middle School">
-<meta property="og:image" content="https://jazztownsms.de5.net/background.jpg">
+<meta property="og:image" content="https://jazztownsms.de5.net/images/background.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../site.css">
+<meta property="og:url" content="https://jazztownsms.de5.net/en/shares.html">
 <link rel="canonical" href="https://jazztownsms.de5.net/en/shares.html">
 <link rel="alternate" hreflang="zh-CN" href="https://jazztownsms.de5.net/shares.html">
 <link rel="alternate" hreflang="en" href="https://jazztownsms.de5.net/en/shares.html">
 <link rel="alternate" hreflang="x-default" href="https://jazztownsms.de5.net/shares.html">
-<style>* { margin: 0; padding: 0; box-sizing: border-box; }
-html, body { min-height: 100%; }
-body {
-    background: #070f24 url("../background.jpg") no-repeat center center fixed;
-    background-size: cover;
-    color: #e8eefb;
-    font-family: "Playfair Display", "Georgia", "Times New Roman", "PingFang SC", serif;
-    position: relative;
-    overflow-x: hidden;
-  }
-body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    background: linear-gradient(90deg,
-      rgba(4, 10, 26, .85) 0%,
-      rgba(4, 10, 26, .65) 45%,
-      rgba(4, 10, 26, .35) 100%);
-    pointer-events: none;
-  }
-.page-container {
-    position: relative;
-    z-index: 1;
-    max-width: 860px;
-    margin: 0 auto;
-    padding: 140px 6vw 80px;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-  }
-.page-tag {
-    letter-spacing: .45em;
-    font-size: 13px;
-    color: #9db8e8;
-    text-transform: uppercase;
-    margin-bottom: 16px;
-  }
-h1 {
-    font-size: clamp(32px, 5vw, 54px);
-    font-weight: 700;
-    letter-spacing: .02em;
-    line-height: 1.2;
-    margin-bottom: 24px;
-  }
-.en-sub {
-    font-size: 14px;
-    letter-spacing: .12em;
-    color: #9db8e8;
-    margin-bottom: 40px;
-    text-transform: uppercase;
-  }
-.content-placeholder {
-    padding: 30px 0 0;
-    border-top: 1px solid rgba(157, 184, 232, .2);
-    color: #d2e0fa;
-  }
-.article-section {
-    margin-bottom: 70px;
-  }
-.section-main-title {
-    font-size: 26px;
-    font-weight: 700;
-    color: #ffffff;
-    letter-spacing: .04em;
-    margin-bottom: 8px;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-  }
-.section-main-title::before {
-    content: "";
-    display: inline-block;
-    width: 4px;
-    height: 22px;
-    background: #9db8e8;
-    border-radius: 2px;
-  }
-.section-main-subtitle {
-    color: #8da6c9;
-    font-size: 14px;
-    margin-bottom: 30px;
-    letter-spacing: .05em;
-  }
-.feature-card {
-    background: rgba(7, 15, 36, .68);
-    border: 1px solid rgba(157, 184, 232, .22);
-    border-radius: 8px;
-    padding: 30px;
-    margin-bottom: 36px;
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, .4);
-    display: flex;
-    gap: 32px;
-    align-items: flex-start;
-  }
-.feature-cover {
-    width: 170px;
-    height: 220px;
-    object-fit: cover;
-    border-radius: 6px;
-    border: 1px solid rgba(157, 184, 232, .25);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, .45);
-    flex-shrink: 0;
-  }
-.feature-cover.album-cover {
-    width: 190px;
-    height: 190px;
-  }
-.feature-content {
-    flex: 1;
-    min-width: 0;
-  }
-.feature-header {
-    margin-bottom: 18px;
-    padding-bottom: 14px;
-    border-bottom: 1px solid rgba(157, 184, 232, .15);
-  }
-.feature-title {
-    font-size: 21px;
-    font-weight: 700;
-    color: #ffffff;
-    letter-spacing: .02em;
-    margin-bottom: 6px;
-  }
-.feature-meta {
-    font-size: 13.5px;
-    color: #9db8e8;
-    letter-spacing: .04em;
-  }
-.lang-box {
-    margin-bottom: 16px;
-    padding: 14px 18px;
-    border-radius: 6px;
-    font-size: 14.5px;
-    line-height: 1.85;
-  }
-.lang-box:last-child {
-    margin-bottom: 0;
-  }
-.lang-box.wenyan {
-    background: rgba(157, 184, 232, .06);
-    border-left: 3px solid #9db8e8;
-    color: #e2edff;
-    font-family: "Playfair Display", "Georgia", "Times New Roman", "PingFang SC", serif;
-    letter-spacing: .03em;
-  }
-.lang-box.modern {
-    background: rgba(4, 10, 26, .45);
-    border: 1px solid rgba(157, 184, 232, .15);
-    color: #d2e0fa;
-  }
-.lang-box.english {
-    background: rgba(4, 10, 26, .35);
-    border: 1px solid rgba(157, 184, 232, .12);
-    color: #b5cbe8;
-    font-size: 13.5px;
-    line-height: 1.7;
-    font-style: normal;
-  }
-.lang-tag {
-    display: inline-block;
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: .08em;
-    text-transform: uppercase;
-    color: #9db8e8;
-    margin-bottom: 6px;
-  }
-.feature-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 14px;
-    align-items: center;
-  }
-.btn-action {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    border-radius: 4px;
-    padding: 6px 14px;
-    font-size: 13px;
-    font-weight: 500;
-    text-decoration: none;
-    letter-spacing: .03em;
-    transition: all .2s ease;
-  }
-.btn-youtube {
-    background: rgba(255, 68, 68, .12);
-    color: #ff8585;
-    border: 1px solid rgba(255, 68, 68, .32);
-    margin-top: 0;
-  }
-.btn-youtube:hover {
-    background: #ff3333;
-    color: #ffffff;
-    border-color: #ff3333;
-    box-shadow: 0 4px 14px rgba(255, 51, 51, .35);
-  }
-.btn-wiki {
-    background: rgba(157, 184, 232, .1);
-    color: #c9dcff;
-    border: 1px solid rgba(157, 184, 232, .28);
-    margin-top: 0;
-  }
-.btn-wiki:hover {
-    background: rgba(157, 184, 232, .25);
-    color: #ffffff;
-    border-color: #9db8e8;
-    box-shadow: 0 4px 14px rgba(157, 184, 232, .25);
-  }
-.resource-category {
-    margin-bottom: 50px;
-  }
-.category-header {
-    margin-bottom: 20px;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-  }
-.category-title {
-    font-size: 22px;
-    font-weight: 700;
-    color: #ffffff;
-    letter-spacing: .03em;
-  }
-.category-badge {
-    font-size: 12px;
-    color: #9db8e8;
-    background: rgba(157, 184, 232, .12);
-    padding: 3px 8px;
-    border-radius: 4px;
-    letter-spacing: .05em;
-  }
-.resource-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-    gap: 16px;
-  }
-.resource-card {
-    background: rgba(7, 15, 36, .65);
-    border: 1px solid rgba(157, 184, 232, .2);
-    border-radius: 6px;
-    padding: 18px 20px;
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 14px;
-    transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
-  }
-.resource-card:hover {
-    transform: translateY(-2px);
-    border-color: rgba(157, 184, 232, .45);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, .4);
-  }
-.resource-title {
-    font-size: 15px;
-    font-weight: 600;
-    color: #e8eefb;
-    line-height: 1.5;
-    word-break: break-word;
-  }
-.resource-meta {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    font-size: 12px;
-    color: #8da6c9;
-  }
-.btn-download-pdf {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    background: rgba(157, 184, 232, .12);
-    color: #c9d9f6;
-    border: 1px solid rgba(157, 184, 232, .28);
-    border-radius: 4px;
-    padding: 7px 12px;
-    font-size: 13px;
-    text-decoration: none;
-    transition: all .2s ease;
-  }
-.btn-download-pdf:hover {
-    background: #9db8e8;
-    color: #070f24;
-    font-weight: 500;
-    border-color: #9db8e8;
-  }
-@media (max-width: 768px) {.feature-card {
-      flex-direction: column;
-      align-items: center;
-      padding: 20px 18px;
-      gap: 20px;
-    }
-.feature-cover, .feature-cover.album-cover {
-      width: 140px;
-      height: 180px;
-    }
-.feature-cover.album-cover {
-      height: 140px;
-    }
-.feature-header {
-      text-align: center;
-    }
-body {
-      background-attachment: scroll;
-      background-position: 74% center;
-    }
-body::before {
-      background: linear-gradient(180deg,
-        rgba(4, 10, 26, .75) 0%,
-        rgba(4, 10, 26, .90) 60%,
-        rgba(4, 10, 26, .95) 100%);
-    }
-.page-container {
-      padding: 110px 6vw 60px;
-    }}
-.starter-playlist {
-    margin-bottom: 16px;
-    padding: 14px 18px;
-    background: rgba(157, 184, 232, .055);
-    border: 1px solid rgba(157, 184, 232, .16);
-    border-radius: 6px;
-  }
-.starter-playlist-title {
-    margin-bottom: 8px;
-    color: #c9d9f6;
-    font-size: 13px;
-    font-weight: 600;
-    letter-spacing: .05em;
-  }
-.starter-track-list {
-    padding-left: 22px;
-    color: #b8cbe8;
-    font-size: 13.5px;
-    line-height: 1.85;
-  }
-.starter-track-list li {
-    padding-left: 3px;
-    overflow-wrap: anywhere;
-  }
-.starter-track-list a {
-    color: #e2edff;
-    text-decoration: underline;
-    text-decoration-color: rgba(157, 184, 232, .45);
-    text-underline-offset: 3px;
-  }
-.starter-track-list a:hover { color: #ffffff; }
-.key-badge {
-    display: inline-block;
-    margin-left: 6px;
-    padding: 1px 6px;
-    border: 1px solid rgba(157, 184, 232, .3);
-    border-radius: 3px;
-    color: #9db8e8;
-    font-size: 10.5px;
-    line-height: 1.5;
-    vertical-align: 1px;
-    white-space: nowrap;
-  }
-@media (max-width: 768px) {.starter-playlist { padding: 12px 14px; text-align: left; }
-.starter-playlist-title { font-size: 12.5px; }
-.starter-track-list { font-size: 12.5px; padding-left: 20px; }}</style>
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="../styles/shares.css">
 </head>
 <body>
     <nav class="site-nav" data-shared-component="nav">
-    <a href="../index.html" class="nav-brand">JAZZTOWN</a>
+    <a href="index.html" class="nav-brand">JAZZTOWN</a>
     <ul class="nav-links" id="navLinks">
       <li class="nav-item has-dropdown">
         <button class="nav-dropdown-btn" aria-expanded="false" type="button"><span>Vision & About</span> <span class="dropdown-arrow"></span></button>
@@ -423,7 +54,7 @@ body::before {
       </li>
     </ul>
   </nav>
-  <button class="nav-toggle" id="navToggle" type="button" aria-label="切换菜单"><span></span><span></span><span></span></button>
+  <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle menu"><span></span><span></span><span></span></button>
 
   <main class="page-container">
     <div class="page-tag">Jazz Insights & Archive</div>
@@ -451,10 +82,6 @@ body::before {
               </ol>
             </div>
             </div>
-
-
-
-
 
             <div class="lang-box english">
 
@@ -491,10 +118,6 @@ body::before {
             </div>
             </div>
 
-
-
-
-
             <div class="lang-box english">
 
               Bill Evans was an iconic American jazz pianist and composer whose use of impressionist harmony, inventive interpretation of traditional jazz repertoire, and block chord passages revolutionized modern jazz piano and trio dynamics.
@@ -529,10 +152,6 @@ body::before {
               </ol>
             </div>
             </div>
-
-
-
-
 
             <div class="lang-box english">
 
@@ -569,10 +188,6 @@ body::before {
             </div>
             </div>
 
-
-
-
-
             <div class="lang-box english">
 
               Charlie "Bird" Parker was an American jazz saxophonist and composer who transformed the musical landscape as a pioneer of bebop. Introducing lightning-fast tempos, sophisticated harmonic ideas, and virtuosic improvisation, Parker remains one of music's supreme innovators.
@@ -607,10 +222,6 @@ body::before {
               </ol>
             </div>
             </div>
-
-
-
-
 
             <div class="lang-box english">
 
@@ -647,10 +258,6 @@ body::before {
             </div>
             </div>
 
-
-
-
-
             <div class="lang-box english">
 
               Edward Kennedy "Duke" Ellington was an American composer, pianist, and leader of a jazz orchestra for five decades. Widely considered one of jazz's greatest composers, Ellington elevated jazz to an orchestral art form with timeless masterpieces.
@@ -685,10 +292,6 @@ body::before {
               </ol>
             </div>
             </div>
-
-
-
-
 
             <div class="lang-box english">
 
@@ -725,10 +328,6 @@ body::before {
             </div>
             </div>
 
-
-
-
-
             <div class="lang-box english">
 
               Chet Baker was an American jazz trumpeter and vocalist acclaimed as a leading figure in West Coast cool jazz. Known for his fragile, intimate tone and melancholic lyricism, Baker created some of the most hauntingly tender music in the jazz canon.
@@ -748,7 +347,6 @@ body::before {
         </article>
       </section>
 
-
       <!-- 专栏二：名盘传世录 -->
       <section class="article-section">
         <h2 class="section-main-title">Column 2: Landmark Classic Albums</h2>
@@ -761,10 +359,6 @@ body::before {
               <h3 class="feature-title">Kind of Blue</h3>
               <div class="feature-meta">Miles Davis · Columbia Records · 1959 · Pinnacle of Modal Jazz</div>
             </div>
-
-
-
-
 
             <div class="lang-box english">
 
@@ -793,10 +387,6 @@ body::before {
               <div class="feature-meta">John Coltrane · Impulse! Records · 1965 · Immortal Spiritual Jazz Suite</div>
             </div>
 
-
-
-
-
             <div class="lang-box english">
 
               Recorded in 1964 and released in 1965, John Coltrane's four-part suite *A Love Supreme* is widely hailed as a spiritual jazz tour de force. Serving as an expression of personal devotion and gratitude, Coltrane channeled his fiery improvisations into an unparalleled transcendental musical prayer.
@@ -823,10 +413,6 @@ body::before {
               <h3 class="feature-title">Blue Train</h3>
               <div class="feature-meta">John Coltrane · Blue Note Records · 1957 · Quintessential Hard Bop Classic</div>
             </div>
-
-
-
-
 
             <div class="lang-box english">
 
@@ -855,10 +441,6 @@ body::before {
               <div class="feature-meta">Cannonball Adderley · Blue Note Records · 1958 · Cool & Hard Bop Masterpiece</div>
             </div>
 
-
-
-
-
             <div class="lang-box english">
 
               Released in 1958 on Blue Note, *Somethin' Else* features alto sax giant Cannonball Adderley in a thrilling collaboration with Miles Davis. Their immortal rendition of "Autumn Leaves," pairing Davis's haunting muted trumpet with Adderley's blues-drenched warmth, is among the pinnacle moments in jazz.
@@ -885,10 +467,6 @@ body::before {
               <h3 class="feature-title">Waltz for Debby</h3>
               <div class="feature-meta">Bill Evans Trio · Riverside Records · 1961 · Pinnacle of Live Piano Trio</div>
             </div>
-
-
-
-
 
             <div class="lang-box english">
 
@@ -917,10 +495,6 @@ body::before {
               <div class="feature-meta">Charles Mingus · Columbia Records · 1959 · Post-Bop & Gospel Rhapsody</div>
             </div>
 
-
-
-
-
             <div class="lang-box english">
 
               Released in 1959, Charles Mingus’s *Mingus Ah Um* is an electrifying masterpiece combining gospel fervor, hard-driving blues, and intricate composition. Featuring timeless tracks like "Goodbye Pork Pie Hat" and the politically charged "Fables of Faubus," it showcases Mingus at the height of his genius.
@@ -948,10 +522,6 @@ body::before {
               <div class="feature-meta">Herbie Hancock · Blue Note Records · 1965 · Modal Post-Bop Concept Album</div>
             </div>
 
-
-
-
-
             <div class="lang-box english">
 
               Recorded in 1965 on Blue Note, Herbie Hancock’s *Maiden Voyage* is a celebrated oceanic concept album and a pinnacle of modal post-bop. Utilizing sus chords and expansive textures, Hancock captured the wonder and majesty of the sea in one of jazz's defining statements.
@@ -971,7 +541,6 @@ body::before {
         </article>
       </section>
 
-
       <!-- 原有资源分类：教材与乐谱资源库 -->
       <section class="article-section">
         <h2 class="section-main-title">Column 3: Sheet Music & Textbooks Library</h2>
@@ -986,7 +555,7 @@ body::before {
           <div class="resource-card">
             <div class="resource-title">The Real Book (5th Edition)</div>
             <div class="resource-meta"><span>PDF E-Book</span><span>54.4 MB</span></div>
-            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Real-Book.pdf" class="btn-download-pdf" target="_blank" download>
+            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Real-Book.pdf" class="btn-download-pdf" target="_blank" download rel="noopener noreferrer">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
               Download PDF (54.4MB)
             </a>
@@ -995,7 +564,7 @@ body::before {
           <div class="resource-card">
             <div class="resource-title">The New Real Book Vol. 1</div>
             <div class="resource-meta"><span>Ed. Chuck Sher</span><span>48.3 MB</span></div>
-            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/The-New-Real-Book-Vol.1.pdf" class="btn-download-pdf" target="_blank" download>
+            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/The-New-Real-Book-Vol.1.pdf" class="btn-download-pdf" target="_blank" download rel="noopener noreferrer">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
               Download PDF (48.3MB)
             </a>
@@ -1004,7 +573,7 @@ body::before {
           <div class="resource-card">
             <div class="resource-title">The New Real Book Vol. 2</div>
             <div class="resource-meta"><span>Ed. Chuck Sher</span><span>44.7 MB</span></div>
-            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/The-New-Real-Book-Vol.2.pdf" class="btn-download-pdf" target="_blank" download>
+            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/The-New-Real-Book-Vol.2.pdf" class="btn-download-pdf" target="_blank" download rel="noopener noreferrer">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
               Download PDF (44.7MB)
             </a>
@@ -1013,7 +582,7 @@ body::before {
           <div class="resource-card">
             <div class="resource-title">The New Real Book Vol. 3</div>
             <div class="resource-meta"><span>Ed. Chuck Sher</span><span>42.7 MB</span></div>
-            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/The-New-Real-Book-Vol.3.pdf" class="btn-download-pdf" target="_blank" download>
+            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/The-New-Real-Book-Vol.3.pdf" class="btn-download-pdf" target="_blank" download rel="noopener noreferrer">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
               Download PDF (42.7MB)
             </a>
@@ -1022,7 +591,7 @@ body::before {
           <div class="resource-card">
             <div class="resource-title">The Real Bebop Book</div>
             <div class="resource-meta"><span>Bebop Collection</span><span>44.4 MB</span></div>
-            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/The-Real-Bebop-Book.pdf" class="btn-download-pdf" target="_blank" download>
+            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/The-Real-Bebop-Book.pdf" class="btn-download-pdf" target="_blank" download rel="noopener noreferrer">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
               Download PDF (44.4MB)
             </a>
@@ -1031,7 +600,7 @@ body::before {
           <div class="resource-card">
             <div class="resource-title">The Standards Real Book</div>
             <div class="resource-meta"><span>C Concert Standards</span><span>52.8 MB</span></div>
-            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/The-Standards-Real-Book.pdf" class="btn-download-pdf" target="_blank" download>
+            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/The-Standards-Real-Book.pdf" class="btn-download-pdf" target="_blank" download rel="noopener noreferrer">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
               Download PDF (52.8MB)
             </a>
@@ -1049,7 +618,7 @@ body::before {
           <div class="resource-card">
             <div class="resource-title">Real Book Vol. 1 - Bb Edition</div>
             <div class="resource-meta"><span>Tenor Sax / Trumpet</span><span>76.7 MB</span></div>
-            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Volume-1-Bb.pdf" class="btn-download-pdf" target="_blank" download>
+            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Volume-1-Bb.pdf" class="btn-download-pdf" target="_blank" download rel="noopener noreferrer">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
               Download PDF (76.7MB)
             </a>
@@ -1058,7 +627,7 @@ body::before {
           <div class="resource-card">
             <div class="resource-title">Real Book Vol. 1 - Eb Edition</div>
             <div class="resource-meta"><span>Alto Sax</span><span>77.2 MB</span></div>
-            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Volume-1-Eb.pdf" class="btn-download-pdf" target="_blank" download>
+            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Volume-1-Eb.pdf" class="btn-download-pdf" target="_blank" download rel="noopener noreferrer">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
               Download PDF (77.2MB)
             </a>
@@ -1067,7 +636,7 @@ body::before {
           <div class="resource-card">
             <div class="resource-title">Real Book Vol. 1 - Bass Clef Edition</div>
             <div class="resource-meta"><span>Contrebasse / Bass</span><span>55.4 MB</span></div>
-            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Volume-1-contrebasse.pdf" class="btn-download-pdf" target="_blank" download>
+            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Volume-1-contrebasse.pdf" class="btn-download-pdf" target="_blank" download rel="noopener noreferrer">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
               Download PDF (55.4MB)
             </a>
@@ -1076,7 +645,7 @@ body::before {
           <div class="resource-card">
             <div class="resource-title">Real Book Vol. 2 - C Edition</div>
             <div class="resource-meta"><span>Piano / Guitar / Flute</span><span>55.6 MB</span></div>
-            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Volume-2-C.pdf" class="btn-download-pdf" target="_blank" download>
+            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Volume-2-C.pdf" class="btn-download-pdf" target="_blank" download rel="noopener noreferrer">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
               Download PDF (55.6MB)
             </a>
@@ -1085,7 +654,7 @@ body::before {
           <div class="resource-card">
             <div class="resource-title">Real Book Vol. 2 - Bb Edition</div>
             <div class="resource-meta"><span>Tenor Sax / Trumpet</span><span>73.1 MB</span></div>
-            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Volume-2-Bb.pdf" class="btn-download-pdf" target="_blank" download>
+            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Volume-2-Bb.pdf" class="btn-download-pdf" target="_blank" download rel="noopener noreferrer">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
               Download PDF (73.1MB)
             </a>
@@ -1094,7 +663,7 @@ body::before {
           <div class="resource-card">
             <div class="resource-title">Real Book Vol. 2 - Eb Edition</div>
             <div class="resource-meta"><span>Alto Sax</span><span>64.7 MB</span></div>
-            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Volume-2-Eb.pdf" class="btn-download-pdf" target="_blank" download>
+            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Volume-2-Eb.pdf" class="btn-download-pdf" target="_blank" download rel="noopener noreferrer">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
               Download PDF (64.7MB)
             </a>
@@ -1103,7 +672,7 @@ body::before {
           <div class="resource-card">
             <div class="resource-title">Real Book Vol. 2 - Bass Clef Edition</div>
             <div class="resource-meta"><span>Contrebasse / Bass</span><span>63.2 MB</span></div>
-            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Volume-2-contrebasse.pdf" class="btn-download-pdf" target="_blank" download>
+            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Volume-2-contrebasse.pdf" class="btn-download-pdf" target="_blank" download rel="noopener noreferrer">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
               Download PDF (63.2MB)
             </a>
@@ -1112,7 +681,7 @@ body::before {
           <div class="resource-card">
             <div class="resource-title">Real Book Vol. 3 - C Edition</div>
             <div class="resource-meta"><span>Piano / Guitar / Flute</span><span>29.7 MB</span></div>
-            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Volume-3-C.pdf" class="btn-download-pdf" target="_blank" download>
+            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Volume-3-C.pdf" class="btn-download-pdf" target="_blank" download rel="noopener noreferrer">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
               Download PDF (29.7MB)
             </a>
@@ -1121,7 +690,7 @@ body::before {
           <div class="resource-card">
             <div class="resource-title">Real Book Vol. 3 - Bb Edition</div>
             <div class="resource-meta"><span>Tenor Sax / Trumpet</span><span>42.2 MB</span></div>
-            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Volume-3-Bb.pdf" class="btn-download-pdf" target="_blank" download>
+            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Volume-3-Bb.pdf" class="btn-download-pdf" target="_blank" download rel="noopener noreferrer">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
               Download PDF (42.2MB)
             </a>
@@ -1139,7 +708,7 @@ body::before {
           <div class="resource-card">
             <div class="resource-title">28 Modern Jazz Trumpet Solos</div>
             <div class="resource-meta"><span>Classic Solo Transcriptions</span><span>6.6 MB</span></div>
-            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/28-Modern-Jazz-Trumpet-Solos.pdf" class="btn-download-pdf" target="_blank" download>
+            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/28-Modern-Jazz-Trumpet-Solos.pdf" class="btn-download-pdf" target="_blank" download rel="noopener noreferrer">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
               Download PDF (6.6MB)
             </a>
@@ -1148,7 +717,7 @@ body::before {
           <div class="resource-card">
             <div class="resource-title">Jazz Grammar (Chinese Edition)</div>
             <div class="resource-meta"><span>By Ding Ni / Essential Theory</span><span>78.4 MB</span></div>
-            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Jazz-Grammar-DingNi.pdf" class="btn-download-pdf" target="_blank" download>
+            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Jazz-Grammar-DingNi.pdf" class="btn-download-pdf" target="_blank" download rel="noopener noreferrer">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
               Download PDF (78.4MB)
             </a>
@@ -1157,7 +726,7 @@ body::before {
           <div class="resource-card">
             <div class="resource-title">Jazz Theory & Performance Techniques</div>
             <div class="resource-meta"><span>Improvisation Theory Textbook</span><span>77.5 MB</span></div>
-            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Jazz-Music-Theory-And-Techniques.pdf" class="btn-download-pdf" target="_blank" download>
+            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Jazz-Music-Theory-And-Techniques.pdf" class="btn-download-pdf" target="_blank" download rel="noopener noreferrer">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
               Download PDF (77.5MB)
             </a>
@@ -1166,7 +735,7 @@ body::before {
           <div class="resource-card">
             <div class="resource-title">Jazz: America's Classical Music · Modern Jazz</div>
             <div class="resource-meta"><span>General Jazz History & Appreciation</span><span>25.0 MB</span></div>
-            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Jazz-American-Classical-Music.pdf" class="btn-download-pdf" target="_blank" download>
+            <a href="https://github.com/jazztownshenzhong/jazztownshenzhong.github.io/releases/download/v1.0-resources/Jazz-American-Classical-Music.pdf" class="btn-download-pdf" target="_blank" download rel="noopener noreferrer">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
               Download PDF (25.0MB)
             </a>

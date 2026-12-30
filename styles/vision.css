@@ -1,0 +1,46 @@
+.content-placeholder {
+  padding: 40px 0;
+  border-top: 1px solid rgba(157, 184, 232, .2);
+  color: #d2e0fa;
+  font-size: 16.5px;
+  line-height: 2.05;
+  letter-spacing: .02em;
+  font-weight: 350;
+}
+
+.vision-lead {
+  font-size: 19px;
+  font-weight: 500;
+  color: #ffffff;
+  line-height: 1.8;
+  margin-bottom: 28px;
+  padding-left: 18px;
+  border-left: 3px solid #9db8e8;
+}
+
+.content-placeholder p {
+  margin-bottom: 22px;
+  text-align: justify;
+}
+
+.content-placeholder p:last-child {
+  margin-bottom: 0;
+}
+
+.vision-image-wrapper {
+  margin-top: 48px;
+  padding-top: 36px;
+  border-top: 1px solid rgba(157, 184, 232, .18);
+  display: flex;
+  justify-content: center;
+}
+
+.vision-image {
+  max-width: 480px;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, .45);
+  border: 1px solid rgba(157, 184, 232, .2);
+  display: block;
+}
