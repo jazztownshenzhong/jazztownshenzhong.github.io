@@ -1,4 +1,4 @@
-/* JazzTown 流派黑话、金句与标准曲速查脚本（中英文共用） */
+/* JazzTown 流派黑话与标准曲速查脚本（中英文共用） */
 (() => {
   const isEn = document.documentElement.lang.toLowerCase().startsWith('en');
 
@@ -19,56 +19,7 @@
     });
   });
 
-  // 2. 随机金句生成器
-  const QUOTES_ZH = [
-      { text: "Do not fear mistakes. There are none.（不要害怕犯错。在爵士乐里根本没有错误这回事。）", author: "Miles Davis (迈尔斯·戴维斯)" },
-      { text: "It's taken me all my life to learn what not to play.（我花了一整辈子的时间，才学会哪些音不要去弹。）", author: "Dizzy Gillespie (迪齐·吉莱斯皮)" },
-      { text: "The wrong note played right is a right note.（如果你用恰当的自信弹出一个错音，它就是对的音。）", author: "Thelonious Monk (塞隆尼斯·蒙克)" },
-      { text: "If you have to ask what jazz is, you'll never know.（如果你非得问爵士乐到底是什么，那你永远也不会懂得它。）", author: "Louis Armstrong (路易斯·阿姆斯特朗)" },
-      { text: "Master your instrument, master the music, and then forget all that crap and just play.（熟练掌握你的乐器，吃透所有的乐理，然后把那些规矩全忘掉，痛快去吹吧。）", author: "Charlie Parker (查理·帕克)" },
-      { text: "Jazz is not what you play, it's how you play it.（爵士乐不在于你演奏了什么，而在于你如何将它演奏出来。）", author: "Duke Ellington (杜克·埃灵顿)" },
-      { text: "Simplicity is the most difficult thing to secure in that it requires absolute discipline.（简约是最难企及的境界，因为那需要绝对的克制与自律。）", author: "Bill Evans (比尔·埃文斯)" },
-      { text: "Jazz is the only music in which the same note can be played night after night but differently each time.（爵士是唯一的这样一种音乐：同一个音符夜复一夜被奏响，却每一次都焕发出截然不同的生命。）", author: "Ornette Coleman (奥奈特·科尔曼)" },
-      { text: "A genius is the one most like himself.（所谓天才，就是最像他自己本色的人。）", author: "Thelonious Monk (塞隆尼斯·蒙克)" }
-    ];
-  const QUOTES_EN = [
-      { text: "Do not fear mistakes. There are none.", author: "Miles Davis " },
-      { text: "It's taken me all my life to learn what not to play.", author: "Dizzy Gillespie " },
-      { text: "The wrong note played right is a right note.", author: "Thelonious Monk " },
-      { text: "If you have to ask what jazz is, you'll never know.", author: "Louis Armstrong " },
-      { text: "Master your instrument, master the music, and then forget all that crap and just play.", author: "Charlie Parker " },
-      { text: "Jazz is not what you play, it's how you play it.", author: "Duke Ellington " },
-      { text: "Simplicity is the most difficult thing to secure in that it requires absolute discipline.", author: "Bill Evans " },
-      { text: "Jazz is the only music in which the same note can be played night after night but differently each time.", author: "Ornette Coleman " },
-      { text: "A genius is the one most like himself.", author: "Thelonious Monk " }
-    ];
-  const QUOTES = isEn ? QUOTES_EN : QUOTES_ZH;
-
-  let currentQuoteIdx = 0;
-  const displayQuoteText = document.getElementById('displayQuoteText');
-  const displayQuoteAuthor = document.getElementById('displayQuoteAuthor');
-  const btnNextQuote = document.getElementById('btnNextQuote');
-
-  if (btnNextQuote && displayQuoteText && displayQuoteAuthor && QUOTES.length) {
-    btnNextQuote.addEventListener('click', () => {
-      let newIdx;
-      do {
-        newIdx = Math.floor(Math.random() * QUOTES.length);
-      } while (newIdx === currentQuoteIdx && QUOTES.length > 1);
-      currentQuoteIdx = newIdx;
-
-      displayQuoteText.style.opacity = '0';
-      displayQuoteAuthor.style.opacity = '0';
-      setTimeout(() => {
-        displayQuoteText.textContent = `"${QUOTES[currentQuoteIdx].text}"`;
-        displayQuoteAuthor.textContent = `— ${QUOTES[currentQuoteIdx].author}`;
-        displayQuoteText.style.opacity = '1';
-        displayQuoteAuthor.style.opacity = '1';
-      }, 200);
-    });
-  }
-
-  // 3. 标准曲速查雷达
+  // 2. 标准曲速查雷达
   const STANDARDS_ZH = [
       {
         name: "Autumn Leaves (秋叶)",
